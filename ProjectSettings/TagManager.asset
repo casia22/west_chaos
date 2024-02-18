@@ -8,6 +8,8 @@ TagManager:
   - obj
   - scene
   - human
+  - Undefined
+  - bullet
   layers:
   - Default
   - TransparentFX

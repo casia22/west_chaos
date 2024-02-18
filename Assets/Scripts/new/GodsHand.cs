@@ -468,7 +468,7 @@ public class GodsHand : MonoBehaviour
     }
     private void Start()
     {
-        StartCoroutine(DelayedStart(20)); 
+        StartCoroutine(DelayedStart(1)); // 游戏在启动后等待1秒后再开始请求NPC行为 
         
     }
 

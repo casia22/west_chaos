@@ -12,7 +12,7 @@ public class PlayerControl : MonoBehaviour
         private Vector2 lastpos;*/
     public bool isPlayer;
     public Text nameTxt;
-    //±³°üÏµÍ³
+    //ï¿½ï¿½ï¿½ï¿½ÏµÍ³
     public GameObject mybag;
 
     bool isBagOpen;
@@ -121,9 +121,9 @@ public class PlayerControl : MonoBehaviour
     }
 /*    float Speed()
     {        
-        curpos = transform.position;//µ±Ç°µã
-        float _speed = (Vector3.Magnitude(curpos - lastpos) / Time.deltaTime);//ÓëÉÏÒ»¸öµã×ö¼ÆËã³ýÈ¥µ±Ç°Ö¡»¨µÄÊ±¼ä¡£
-        lastpos = curpos;//°Ñµ±Ç°µã±£´æÏÂÒ»´ÎÓÃ
+        curpos = transform.position;//ï¿½ï¿½Ç°ï¿½ï¿½
+        float _speed = (Vector3.Magnitude(curpos - lastpos) / Time.deltaTime);//ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½È¥ï¿½ï¿½Ç°Ö¡ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ä¡£
+        lastpos = curpos;//ï¿½Ñµï¿½Ç°ï¿½ã±£ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½
         return _speed;
     }*/
 

@@ -12,7 +12,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{738a379f-6914-438b-c9a2-17b1da73a0fd}</ProjectGuid>
+    <ProjectGuid>{9ce32260-bf0a-a629-fabd-43baf81d76e1}</ProjectGuid>
     <ProjectTypeGuids>{E097FAD1-6243-4DAD-9C02-E9B9EFC3FFC1};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
@@ -44,7 +44,6 @@
      <Compile Include="Assets/Scripts/General.cs" />
      <Compile Include="Assets/Scripts/new/movements/HealthCtrl.cs" />
      <Compile Include="Assets/Scripts/new/scene_control/PathFinderCtrl.cs" />
-     <Compile Include="Assets/Scripts/nuwa/NuwaManager.cs" />
      <Compile Include="Assets/Scripts/mm.cs" />
      <Compile Include="Assets/Scripts/dialog_ctrl.cs" />
      <Compile Include="Assets/Scripts/new/room_person/Speaker.cs" />
@@ -69,15 +68,27 @@
      <Compile Include="Assets/Scripts/TalkButton.cs" />
      <Compile Include="Assets/Scripts/new/room_person/RoomMaker.cs" />
      <Compile Include="Assets/Scripts/new/room_person/PlayerSpeaker.cs" />
+     <Compile Include="Assets/Scripts/npc/DeathByBullet.cs" />
+     <Compile Include="Assets/Scripts/GUI/GUIManager.cs" />
+     <Compile Include="Assets/Scripts/new/scene_control/SwitchScene.cs" />
+     <Compile Include="Assets/Scripts/Ending/EndingManager.cs" />
+     <Compile Include="Assets/Scripts/Ending/Ending.cs" />
      <Folder Include="Assets" />
      <Folder Include="Assets/Sprites/interior_stuff" />
+     <Folder Include="Assets/Scripts/npc" />
+     <None Include="Assets/TextMesh Pro/Shaders/TMPro.cginc" />
      <Folder Include="Assets/Resources/modern_interiors/Characters" />
+     <None Include="Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader" />
+     <Folder Include="Assets/TextMesh Pro/Sprites" />
      <Folder Include="Assets/Resources/West Graphicis/FX" />
      <Folder Include="Assets/Tiles/Palette" />
      <Folder Include="Assets/Resources/bar/tavern/individual-floor-tiles" />
+     <Folder Include="Assets/TextMesh Pro/Resources/Sprite Assets" />
      <Folder Include="Assets/Scripts/new/movements" />
      <Folder Include="Assets/Resources/West Graphicis" />
+     <Folder Include="Assets/Scripts/Ending" />
      <Folder Include="Assets/Resources/modern_interiors/Characters/MV_Character_Generator/MV_Eyes" />
+     <None Include="Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader" />
      <Folder Include="Assets/Sprites/Room_Builder_subfiles" />
      <Folder Include="Assets/UI" />
      <Folder Include="Assets/Resources/West Graphicis/Mobs" />
@@ -86,15 +97,21 @@
      <None Include="Assets/Resources/modern_interiors/IMPORT MANUAL.txt" />
      <Folder Include="Assets/Resources/modern_interiors/Animated_Objects" />
      <Folder Include="Assets/Resources/bar/tavern/individual-medium-props" />
+     <Folder Include="Assets/TextMesh Pro/Resources/Fonts &amp; Materials" />
      <Folder Include="Assets/Resources/bar/tavern/aseprite" />
      <Folder Include="Assets/Resources/bar/tavern/sprite-sheets" />
      <Folder Include="Assets/Resources/bar/tavern/individual-walls" />
+     <None Include="Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc" />
+     <None Include="Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader" />
+     <Folder Include="Assets/TextMesh Pro/Resources" />
      <Folder Include="Assets/Resources/West Graphicis/Font" />
      <Folder Include="Assets/Resources/modern_interiors/Characters/MV_Character_Generator/MV_Accessories" />
      <Folder Include="Assets/Resources/modern_interiors/Interiors/Theme_Sorter_MV" />
      <None Include="Assets/Resources/modern_interiors/COLLISSION PLUGINS.txt" />
      <Folder Include="Assets/Resources/West Graphicis/NPC" />
+     <None Include="Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader" />
      <Folder Include="Assets/Character/Cactus" />
+     <Folder Include="Assets/TextMesh Pro" />
      <Folder Include="Assets/Sprites/bank" />
      <Folder Include="Assets/Resources/modern_interiors/Others" />
      <Folder Include="Assets/Character/Adventurer" />
@@ -109,43 +126,63 @@
      <None Include="Assets/Character/traveller/public-license.txt" />
      <Folder Include="Assets/Resources/modern_interiors/Interiors" />
      <Folder Include="Assets/Resources/modern_interiors/Characters/single characters (old)" />
+     <None Include="Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader" />
      <Folder Include="Assets/Character/Coyote" />
+     <None Include="Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt" />
+     <None Include="Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader" />
      <Folder Include="Assets/Resources/modern_interiors/Others/Tilesets" />
+     <None Include="Assets/TextMesh Pro/Shaders/TMP_SDF.shader" />
      <Folder Include="Assets/Scripts/new" />
      <Folder Include="Assets/AnimatorCtrl" />
+     <None Include="Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader" />
+     <None Include="Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt" />
      <Folder Include="Assets/Resources/modern_interiors" />
+     <None Include="Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc" />
      <Folder Include="Assets/Resources/West Graphicis/Mobs/Coyote" />
      <Folder Include="Assets/Character/male" />
      <Folder Include="Assets/Resources/West Graphicis/Buildings" />
+     <None Include="Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc" />
+     <Folder Include="Assets/TextMesh Pro/Shaders" />
      <None Include="Assets/Character/traveller/nfo.txt" />
+     <Folder Include="Assets/TextMesh Pro/Resources/Style Sheets" />
+     <Folder Include="Assets/TextMesh Pro/Fonts" />
      <Folder Include="Assets/Resources/modern_interiors/Characters/MV_Character_Generator" />
      <None Include="Assets/Resources/bar/tavern/README.txt" />
      <Folder Include="Assets/Resources/Attack" />
      <Folder Include="Assets/Resources/West Graphicis/Mobs/Coffin" />
-     <Folder Include="Assets/Scripts/nuwa" />
+     <None Include="Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt" />
      <Folder Include="Assets/Resources/bar/tavern/individual-small-props" />
      <Folder Include="Assets/Prefabs" />
      <Folder Include="Assets/Character/Coffin" />
      <Folder Include="Assets/Scripts/object" />
+     <None Include="Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader" />
      <Folder Include="Assets/Resources/bar/tavern/individual-big-tables" />
      <Folder Include="Assets/Scripts/new/room_person" />
      <Folder Include="Assets/Resources/modern_interiors/Interiors/Update order_unsorted (LEGACY)" />
      <Folder Include="Assets/Resources" />
      <Folder Include="Assets/UI/Materials" />
+     <Folder Include="Assets/Scripts/GUI" />
      <Folder Include="Assets/Resources/bar" />
      <Folder Include="Assets/Resources/West Graphicis/Player" />
      <Folder Include="Assets/Resources/bar/tavern" />
+     <None Include="Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader" />
+     <None Include="Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader" />
      <Folder Include="Assets/Character/NPC" />
+     <None Include="Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt" />
      <Folder Include="Assets/Tiles" />
      <Folder Include="Assets/Tools" />
+     <Folder Include="Assets/TextMesh Pro/Documentation" />
      <Folder Include="Assets/Character/female" />
      <Folder Include="Assets/Scripts/player_input" />
      <Folder Include="Assets/Scenes" />
+     <None Include="Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader" />
      <Folder Include="Assets/Resources/modern_interiors/Characters/MV_Character_Generator/MV_Outfits" />
      <Folder Include="Assets/Tiles/Assets" />
      <Folder Include="Assets/Resources/modern_interiors/Characters/MV_Character_Generator/MV_Hairstyles" />
      <Folder Include="Assets/Resources/West Graphicis/Mobs/Cactus" />
      <Folder Include="Assets/Character/Indian" />
+     <None Include="Assets/TextMesh Pro/Sprites/EmojiOne.json" />
+     <None Include="Assets/TextMesh Pro/Shaders/TMP_Sprite.shader" />
      <Reference Include="UnityEngine">
      <HintPath>/Applications/Unity/Unity.app/Contents/Managed/UnityEngine/UnityEngine.dll</HintPath>
      </Reference>
@@ -372,7 +409,7 @@
      <HintPath>/Applications/Unity/Unity.app/Contents/Managed/UnityEngine/UnityEditor.UnityConnectModule.dll</HintPath>
      </Reference>
      <Reference Include="Pathfinding.Ionic.Zip.Reduced">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Assets/AstarPathfindingProject/Plugins/DotNetZip/Pathfinding.Ionic.Zip.Reduced.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Assets/AstarPathfindingProject/Plugins/DotNetZip/Pathfinding.Ionic.Zip.Reduced.dll</HintPath>
      </Reference>
      <Reference Include="mscorlib">
      <HintPath>/Applications/Unity/Unity.app/Contents/MonoBleedingEdge/lib/mono/4.7.1-api/mscorlib.dll</HintPath>
@@ -723,86 +760,86 @@
      <HintPath>/Applications/Unity/Unity.app/Contents/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/netstandard.dll</HintPath>
      </Reference>
      <Reference Include="Unity.2D.IK.Runtime">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.2D.IK.Runtime.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.2D.IK.Runtime.dll</HintPath>
      </Reference>
      <Reference Include="Unity.2D.Animation.Editor">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.2D.Animation.Editor.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.2D.Animation.Editor.dll</HintPath>
      </Reference>
      <Reference Include="Unity.InternalAPIEngineBridge.001">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.001.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.001.dll</HintPath>
      </Reference>
      <Reference Include="Unity.VSCode.Editor">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.VSCode.Editor.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.VSCode.Editor.dll</HintPath>
      </Reference>
      <Reference Include="Unity.2D.Tilemap.Editor">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.2D.Tilemap.Editor.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.2D.Tilemap.Editor.dll</HintPath>
      </Reference>
      <Reference Include="Unity.2D.Animation.Triangle.Editor">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.2D.Animation.Triangle.Editor.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.2D.Animation.Triangle.Editor.dll</HintPath>
      </Reference>
      <Reference Include="Unity.TextMeshPro.Editor">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.TextMeshPro.Editor.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.TextMeshPro.Editor.dll</HintPath>
      </Reference>
      <Reference Include="Unity.VisualStudio.Editor">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.VisualStudio.Editor.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.VisualStudio.Editor.dll</HintPath>
      </Reference>
      <Reference Include="Unity.2D.Animation.Runtime">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.2D.Animation.Runtime.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.2D.Animation.Runtime.dll</HintPath>
      </Reference>
      <Reference Include="Unity.Timeline.Editor">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.Timeline.Editor.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.Timeline.Editor.dll</HintPath>
      </Reference>
      <Reference Include="Unity.Timeline">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.Timeline.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.Timeline.dll</HintPath>
      </Reference>
      <Reference Include="Unity.TextMeshPro">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.TextMeshPro.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.TextMeshPro.dll</HintPath>
      </Reference>
      <Reference Include="Unity.Mathematics.Editor">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.Mathematics.Editor.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.Mathematics.Editor.dll</HintPath>
      </Reference>
      <Reference Include="Unity.2D.Common.Runtime">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.2D.Common.Runtime.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.2D.Common.Runtime.dll</HintPath>
      </Reference>
      <Reference Include="Unity.2D.IK.Editor">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.2D.IK.Editor.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.2D.IK.Editor.dll</HintPath>
      </Reference>
      <Reference Include="Unity.2D.Sprite.Editor">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.2D.Sprite.Editor.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.2D.Sprite.Editor.dll</HintPath>
      </Reference>
      <Reference Include="Unity.InternalAPIEditorBridge.001">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.InternalAPIEditorBridge.001.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.InternalAPIEditorBridge.001.dll</HintPath>
      </Reference>
      <Reference Include="UnityEditor.UI">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/UnityEditor.UI.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/UnityEditor.UI.dll</HintPath>
      </Reference>
      <Reference Include="Unity.PlasticSCM.Editor">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.PlasticSCM.Editor.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.PlasticSCM.Editor.dll</HintPath>
      </Reference>
      <Reference Include="Unity.Rider.Editor">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.Rider.Editor.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.Rider.Editor.dll</HintPath>
      </Reference>
      <Reference Include="Unity.2D.Common.Editor">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.2D.Common.Editor.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.2D.Common.Editor.dll</HintPath>
      </Reference>
      <Reference Include="UnityEngine.UI">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/UnityEngine.UI.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/UnityEngine.UI.dll</HintPath>
      </Reference>
      <Reference Include="Unity.Mathematics">
-     <HintPath>/Users/mac/code/unity/ai-town/WestChaos/WestChaos1119/Library/ScriptAssemblies/Unity.Mathematics.dll</HintPath>
+     <HintPath>/Users/mac/code/unity/ai-town/WestChaosGitVer/west_chaos/Library/ScriptAssemblies/Unity.Mathematics.dll</HintPath>
      </Reference>
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="AstarPathfindingProject.csproj">
-      <Project>{7d308de1-fed9-562f-8480-4940b384313d}</Project>
+      <Project>{3b815db3-c10b-a4de-88bc-b6c1476472f3}</Project>
       <Name>AstarPathfindingProject</Name>
     </ProjectReference>
     <ProjectReference Include="PackageToolsEditor.csproj">
-      <Project>{1e8de721-f573-3836-efe6-1c3a518807f7}</Project>
+      <Project>{f0817760-70ae-774a-a0c1-ad4caab124ba}</Project>
       <Name>PackageToolsEditor</Name>
     </ProjectReference>
     <ProjectReference Include="AstarPathfindingProjectEditor.csproj">
-      <Project>{015d0bde-eaaf-ba0f-0226-58b728f0a565}</Project>
+      <Project>{840a8efe-dfbc-596f-6266-e49c45ba4d9b}</Project>
       <Name>AstarPathfindingProjectEditor</Name>
     </ProjectReference>
   </ItemGroup>
