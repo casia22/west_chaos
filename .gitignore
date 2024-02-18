@@ -1,0 +1,72 @@
+# Unity specific
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Ll]ibrary/
+sysinfo.txt
+*.apk
+*.unitypackage
+*.log
+
+# Visual Studio / MonoDevelop / Rider specific
+[Ee]xported[Oo]bj/
+.vs/
+/*.suo
+/*.user
+/*.userprefs
+/*.pidb
+/*.pdb
+/*.mdb
+/*.opendb
+/*.VC.db
+
+# Gradle specific
+.gradle/
+/gradle/
+
+# Android Studio
+/*/out/
+/*/gradle/
+/*/build/
+
+# Crashlytics generated file
+com_crashlytics_export_strings.xml
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Linux
+*~
+
+# Rider
+.idea/
+*.sln.iml
+
+# Remove # to ignore the revision file as well
+#*.sln.docstates
+
+# File-based database
+*.sqlite
+
+# Exclude temp XML files
+*.xml
+
+# Unity3D generated meta files
+*.pidb.meta
+
+# Unity3D Generated File On Crash Reports
+sysinfo.txt
+
+# Builds
+*.apk
+*.unitypackage
+
+# Crashlytics generated file
+com_crashlytics_export_strings.xml
+
