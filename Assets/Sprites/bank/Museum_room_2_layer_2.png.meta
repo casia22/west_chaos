@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: a6ed767fb67be4a17a62e80a688f9f88
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3946462427213358098
+    second: Museum_room_2_layer_2_0
+  - first:
+      213: -2874881735903305228
+    second: Museum_room_2_layer_2_1
+  - first:
+      213: -5533759704963289991
+    second: Museum_room_2_layer_2_2
+  - first:
+      213: -3615060965320015300
+    second: Museum_room_2_layer_2_3
+  - first:
+      213: -6806945941687180606
+    second: Museum_room_2_layer_2_4
+  - first:
+      213: -6703241770188964954
+    second: Museum_room_2_layer_2_5
+  - first:
+      213: -8727573889274783679
+    second: Museum_room_2_layer_2_6
+  - first:
+      213: -246118927899321300
+    second: Museum_room_2_layer_2_7
+  - first:
+      213: 363304104203253816
+    second: Museum_room_2_layer_2_8
+  - first:
+      213: 3027433294433947435
+    second: Museum_room_2_layer_2_9
+  - first:
+      213: 4755288109876700523
+    second: Museum_room_2_layer_2_10
+  - first:
+      213: 7585174351485165945
+    second: Museum_room_2_layer_2_11
+  - first:
+      213: -6997634904428376819
+    second: Museum_room_2_layer_2_12
+  - first:
+      213: -4052093987332226509
+    second: Museum_room_2_layer_2_13
+  - first:
+      213: -7893713340412875185
+    second: Museum_room_2_layer_2_14
+  - first:
+      213: -7582254147741619983
+    second: Museum_room_2_layer_2_15
+  - first:
+      213: -3375462673933664065
+    second: Museum_room_2_layer_2_16
+  - first:
+      213: 5965753892328414645
+    second: Museum_room_2_layer_2_17
+  - first:
+      213: 7734143538339648732
+    second: Museum_room_2_layer_2_18
+  - first:
+      213: 6260495936361860988
+    second: Museum_room_2_layer_2_19
+  - first:
+      213: 7543821308372907462
+    second: Museum_room_2_layer_2_20
+  - first:
+      213: 3691946647281321577
+    second: Museum_room_2_layer_2_21
+  - first:
+      213: -5583060564131199424
+    second: Museum_room_2_layer_2_22
+  - first:
+      213: -7343205695808976158
+    second: Museum_room_2_layer_2_23
+  - first:
+      213: 4020752028896045186
+    second: Museum_room_2_layer_2_24
+  - first:
+      213: 1334247665200971082
+    second: Museum_room_2_layer_2_25
+  - first:
+      213: -1485710829329433566
+    second: Museum_room_2_layer_2_26
+  - first:
+      213: 3140824268921857470
+    second: Museum_room_2_layer_2_27
+  - first:
+      213: -6538263729416625688
+    second: Museum_room_2_layer_2_28
+  - first:
+      213: -3461595750518523770
+    second: Museum_room_2_layer_2_29
+  - first:
+      213: 8289785464014121269
+    second: Museum_room_2_layer_2_30
+  - first:
+      213: -7447206777939292611
+    second: Museum_room_2_layer_2_31
+  - first:
+      213: -5157257141333885638
+    second: Museum_room_2_layer_2_32
+  - first:
+      213: -9011106510994682460
+    second: Museum_room_2_layer_2_33
+  - first:
+      213: -2432744246570315077
+    second: Museum_room_2_layer_2_34
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_0
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 464
+        width: 145
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2146a751ba6a4c630800000000000000
+      internalID: 3946462427213358098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_1
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 425
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f1a9300b4e5a18d0800000000000000
+      internalID: -2874881735903305228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_2
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 416
+        width: 32
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97cea411ed22433b0800000000000000
+      internalID: -5533759704963289991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_3
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 416
+        width: 32
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3248b89439b4ddc0800000000000000
+      internalID: -3615060965320015300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_4
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 425
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c2e2741bbed881a0800000000000000
+      internalID: -6806945941687180606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_5
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 400
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ab7354102d49f2a0800000000000000
+      internalID: -6703241770188964954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_6
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 400
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1485dc2d9cd61e680800000000000000
+      internalID: -8727573889274783679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_7
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 337
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2c9f0a932c959cf0800000000000000
+      internalID: -246118927899321300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_8
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 336
+        width: 26
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 838f97c6827ba0500800000000000000
+      internalID: 363304104203253816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_9
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 336
+        width: 27
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2f0def8a8a930a20800000000000000
+      internalID: 3027433294433947435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_10
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 337
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b65e6d1675d2ef140800000000000000
+      internalID: 4755288109876700523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_11
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 246
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9716dab72e3f34960800000000000000
+      internalID: 7585174351485165945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_12
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 265
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0d0ca5212863ee90800000000000000
+      internalID: -6997634904428376819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_13
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 265
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3320198ccf114c7c0800000000000000
+      internalID: -4052093987332226509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_14
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 265
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4eade12a85e37290800000000000000
+      internalID: -7893713340412875185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_15
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 265
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f8e02f660c66c690800000000000000
+      internalID: -7582254147741619983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_16
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 246
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb0089ff492f721d0800000000000000
+      internalID: -3375462673933664065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_17
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 241
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bd93a1ae8d9ac250800000000000000
+      internalID: 5965753892328414645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_18
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 241
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd41e942292355b60800000000000000
+      internalID: 7734143538339648732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_19
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 213
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7f00a472efb1e650800000000000000
+      internalID: 6260495936361860988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_20
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 213
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c5f696d28901b860800000000000000
+      internalID: 7543821308372907462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_21
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 201
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 966c5e83aed6c3330800000000000000
+      internalID: 3691946647281321577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_22
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 201
+        width: 46
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 046c77b4ffbf482b0800000000000000
+      internalID: -5583060564131199424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_23
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 213
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ea4eac5351b71a90800000000000000
+      internalID: -7343205695808976158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_24
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 165
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 288a74cdaa49cc730800000000000000
+      internalID: 4020752028896045186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_25
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 165
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4db2beae23348210800000000000000
+      internalID: 1334247665200971082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_26
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 153
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22c3ed25fd1b16be0800000000000000
+      internalID: -1485710829329433566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_27
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 153
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb563032803769b20800000000000000
+      internalID: 3140824268921857470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_28
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 165
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e12d4087cb6345a0800000000000000
+      internalID: -6538263729416625688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_29
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 165
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68877565101f5ffc0800000000000000
+      internalID: -3461595750518523770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_30
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 54
+        width: 79
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53922c655fb3b0370800000000000000
+      internalID: 8289785464014121269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_31
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 100
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3e0c0874e436a890800000000000000
+      internalID: -7447206777939292611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_32
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 16
+        width: 93
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3d727b44fdbd68b0800000000000000
+      internalID: -5157257141333885638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_33
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 65
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4adc3f20f5e12f280800000000000000
+      internalID: -9011106510994682460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Museum_room_2_layer_2_34
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 15
+        width: 104
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb21dc93ff72d3ed0800000000000000
+      internalID: -2432744246570315077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: c55eb28cabcd14a39960ad9fe894a756
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

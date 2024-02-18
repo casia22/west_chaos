@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: "cactus\u65B0"
+  m_Controller: {fileID: 9100000, guid: 23ccf6b44bb79b34e99e6916a0fde8f7, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: c893087de5cee874a96c0d785471169c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 3ce9d6cb1c4c74628a40446f014153c1, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 08d7075afc8344544b75eadc2115deae, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8f20d1cc2e37744b898a15078e57bc4a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 77b826f421294b644a46abdbfc0da8a4, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: ba3c0978ac6754ac0a718ba52a5dc63e, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: a68bf8f806e4f9e4e944c6b76b328fa8, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8de5a7ca14cc049a292a2512e539204a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 291e66744673e104bbb6c72b66e1648c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: eb18aa9e3cf014bcabdff8c1f3f847ef, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c755c9c7b3c3b1a4e9033ec529811d4a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 2b7ecabbf8059436da11e3224b0ea377, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: f83ccd4ee5baee9449ffcd1e45de33bb, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: cfd66bed395864056982ff70a0ac753c, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 912d7ac002c410647952ac1cd15fe12d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: db1ff6e73bdce481ab32c37dc775e2a3, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c20b0ecc7805f41cfa8d878c7f9667b6, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 38641be4c21e74eb28ad6c87d4913381, type: 2}

@@ -1,0 +1,1045 @@
+fileFormatVersion: 2
+guid: fc63ce23f8f92468496fc18e713ec0d0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8773571497962775168
+    second: Coffin Side Sheet_left_0
+  - first:
+      213: -1645316568983194120
+    second: Coffin Side Sheet_left_1
+  - first:
+      213: 1947993050867814797
+    second: Coffin Side Sheet_left_2
+  - first:
+      213: -2313810990582510628
+    second: Coffin Side Sheet_left_3
+  - first:
+      213: -4917250537138055519
+    second: Coffin Side Sheet_left_4
+  - first:
+      213: -8653228683020548044
+    second: Coffin Side Sheet_left_5
+  - first:
+      213: -5770832022341656779
+    second: Coffin Side Sheet_left_6
+  - first:
+      213: -4156000524781593892
+    second: Coffin Side Sheet_left_7
+  - first:
+      213: -4318398667252989284
+    second: Coffin Side Sheet_left_8
+  - first:
+      213: -5402700407315102662
+    second: Coffin Side Sheet_left_9
+  - first:
+      213: 3750820864908282630
+    second: Coffin Side Sheet_left_10
+  - first:
+      213: 2279056819926643382
+    second: Coffin Side Sheet_left_11
+  - first:
+      213: 6241037363166021787
+    second: Coffin Side Sheet_left_12
+  - first:
+      213: -8959030084565151248
+    second: Coffin Side Sheet_left_13
+  - first:
+      213: 4782430196552333137
+    second: Coffin Side Sheet_left_14
+  - first:
+      213: -1232065768937620591
+    second: Coffin Side Sheet_left_15
+  - first:
+      213: 2026172022679965583
+    second: Coffin Side Sheet_left_16
+  - first:
+      213: 6748997100875820616
+    second: Coffin Side Sheet_left_17
+  - first:
+      213: -5442257634617755687
+    second: Coffin Side Sheet_left_18
+  - first:
+      213: 5511178601990600699
+    second: Coffin Side Sheet_left_19
+  - first:
+      213: 4192374990548931397
+    second: Coffin Side Sheet_left_20
+  - first:
+      213: 8701198965923713605
+    second: Coffin Side Sheet_left_21
+  - first:
+      213: 6771359856238984451
+    second: Coffin Side Sheet_left_22
+  - first:
+      213: -626746681983782767
+    second: Coffin Side Sheet_left_23
+  - first:
+      213: 4975634096080960804
+    second: Coffin Side Sheet_left_24
+  - first:
+      213: -2393711737710827281
+    second: Coffin Side Sheet_left_25
+  - first:
+      213: -2872291877265027707
+    second: Coffin Side Sheet_left_26
+  - first:
+      213: -6927508378549192764
+    second: Coffin Side Sheet_left_27
+  - first:
+      213: -1111194426311844663
+    second: Coffin Side Sheet_left_28
+  - first:
+      213: -8502131611120832071
+    second: Coffin Side Sheet_left_29
+  - first:
+      213: -675210926138474618
+    second: Coffin Side Sheet_left_30
+  - first:
+      213: -2612055296812230865
+    second: Coffin Side Sheet_left_31
+  - first:
+      213: 6358554692840141902
+    second: Coffin Side Sheet_left_32
+  - first:
+      213: 3417234497740331677
+    second: Coffin Side Sheet_left_33
+  - first:
+      213: -5587206413507359190
+    second: Coffin Side Sheet_left_34
+  - first:
+      213: 3112481855866657054
+    second: Coffin Side Sheet_left_35
+  - first:
+      213: -7244815784769818546
+    second: Coffin Side Sheet_left_36
+  - first:
+      213: 6177094288676702127
+    second: Coffin Side Sheet_left_37
+  - first:
+      213: 2754465524468627138
+    second: Coffin Side Sheet_left_38
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_0
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 227
+        width: 30
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08220930bccf1c970800000000000000
+      internalID: 8773571497962775168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_1
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 227
+        width: 30
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f531ba3c49aa29e0800000000000000
+      internalID: -1645316568983194120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_2
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 227
+        width: 30
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d81d7eddb59a80b10800000000000000
+      internalID: 1947993050867814797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_3
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 227
+        width: 30
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdb4fe4c921b3efd0800000000000000
+      internalID: -2313810990582510628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_4
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 227
+        width: 30
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a6994e60ba62cbb0800000000000000
+      internalID: -4917250537138055519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_5
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 227
+        width: 30
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 438c65c0c5e89e780800000000000000
+      internalID: -8653228683020548044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_6
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 157
+        width: 31
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53f50e1d9d2e9efa0800000000000000
+      internalID: -5770832022341656779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_7
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 157
+        width: 31
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cda5e0aca8be256c0800000000000000
+      internalID: -4156000524781593892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_8
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 157
+        width: 31
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c928ddfba47f114c0800000000000000
+      internalID: -4318398667252989284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_9
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 157
+        width: 31
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a340022ba90c505b0800000000000000
+      internalID: -5402700407315102662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_10
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 157
+        width: 30
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60b4bf434b79d0430800000000000000
+      internalID: 3750820864908282630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_11
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 157
+        width: 30
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b2b8ae4a16d0af10800000000000000
+      internalID: 2279056819926643382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_12
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 157
+        width: 31
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9883755a6e9c9650800000000000000
+      internalID: 6241037363166021787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_13
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 157
+        width: 31
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f1d475ea912ba380800000000000000
+      internalID: -8959030084565151248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_14
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 157
+        width: 31
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1577a94ecea9e5240800000000000000
+      internalID: 4782430196552333137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_15
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 157
+        width: 31
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19bfd8ef5b2d6eee0800000000000000
+      internalID: -1232065768937620591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_16
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 157
+        width: 31
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8f8ca138b86e1c10800000000000000
+      internalID: 2026172022679965583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_17
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 157
+        width: 31
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84e28d30b1149ad50800000000000000
+      internalID: 6748997100875820616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_18
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 157
+        width: 31
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d7737004873974b0800000000000000
+      internalID: -5442257634617755687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_19
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 157
+        width: 31
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf732613db3ab7c40800000000000000
+      internalID: 5511178601990600699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_20
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 87
+        width: 30
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54396ec77de4e2a30800000000000000
+      internalID: 4192374990548931397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_21
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 87
+        width: 30
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54211ebcb5ed0c870800000000000000
+      internalID: 8701198965923713605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_22
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 87
+        width: 30
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30df67db9e3b8fd50800000000000000
+      internalID: 6771359856238984451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_23
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 87
+        width: 30
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 190b330a6395d47f0800000000000000
+      internalID: -626746681983782767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_24
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 87
+        width: 30
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42d3a3d29d00d0540800000000000000
+      internalID: 4975634096080960804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_25
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 87
+        width: 30
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe820136bd3d7ced0800000000000000
+      internalID: -2393711737710827281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_26
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 87
+        width: 22
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58dc06471c19328d0800000000000000
+      internalID: -2872291877265027707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_27
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 87
+        width: 22
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c7780e45db8cdf90800000000000000
+      internalID: -6927508378549192764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_28
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 87
+        width: 31
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ccd94f7e8e3490f0800000000000000
+      internalID: -1111194426311844663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_29
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 87
+        width: 38
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b1f58d885c520a80800000000000000
+      internalID: -8502131611120832071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_30
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 87
+        width: 38
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68fbd077d3b21a6f0800000000000000
+      internalID: -675210926138474618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_31
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 87
+        width: 38
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2754dbfb8d10cbd0800000000000000
+      internalID: -2612055296812230865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_32
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 87
+        width: 38
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4431a7ddcf1e3850800000000000000
+      internalID: 6358554692840141902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_33
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 87
+        width: 39
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9ad500aba47c6f20800000000000000
+      internalID: 3417234497740331677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_34
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 87
+        width: 45
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2e0c148e514672b0800000000000000
+      internalID: -5587206413507359190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_35
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 87
+        width: 32
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e19d7ccd1c1c13b20800000000000000
+      internalID: 3112481855866657054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_36
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 87
+        width: 31
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e40f6adad6e357b90800000000000000
+      internalID: -7244815784769818546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_37
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 87
+        width: 31
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa74ba4278279b550800000000000000
+      internalID: 6177094288676702127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coffin Side Sheet_left_38
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 17
+        width: 34
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c6330cfcc3d93620800000000000000
+      internalID: 2754465524468627138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 8ad7863512d0b486d8a1db5d98af78a4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

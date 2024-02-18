@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: 1988016cfd105914097e27205e32b238
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8692200151119100004
+    second: rock_auto_0
+  - first:
+      213: -1433152131393667887
+    second: rock_auto_1
+  - first:
+      213: 3616953517739725903
+    second: rock_auto_2
+  - first:
+      213: -1790683346813652504
+    second: rock_auto_3
+  - first:
+      213: -1004097125324470201
+    second: rock_auto_4
+  - first:
+      213: 1072892765755229126
+    second: rock_auto_5
+  - first:
+      213: -1870041433468442718
+    second: rock_auto_6
+  - first:
+      213: -4528627576183202603
+    second: rock_auto_7
+  - first:
+      213: -525107098641703751
+    second: rock_auto_8
+  - first:
+      213: 2539810541656053293
+    second: rock_auto_9
+  - first:
+      213: -5504812154562491419
+    second: rock_auto_10
+  - first:
+      213: -5545194690999497430
+    second: rock_auto_11
+  - first:
+      213: -6113916520898797248
+    second: rock_auto_12
+  - first:
+      213: 574447229505998004
+    second: rock_auto_13
+  - first:
+      213: 5191806143698636883
+    second: rock_auto_14
+  - first:
+      213: 1342786492579349945
+    second: rock_auto_15
+  - first:
+      213: -1256494673477604284
+    second: rock_auto_16
+  - first:
+      213: 5649946106508465119
+    second: rock_auto_17
+  - first:
+      213: 9089229106362600757
+    second: rock_auto_18
+  - first:
+      213: -7239756327215008872
+    second: rock_auto_19
+  - first:
+      213: 7021762394460338946
+    second: rock_auto_20
+  - first:
+      213: 499212241358397896
+    second: rock_auto_21
+  - first:
+      213: 8053511398184607736
+    second: rock_auto_22
+  - first:
+      213: -1189764630407115877
+    second: rock_auto_23
+  - first:
+      213: 1501201553836770232
+    second: rock_auto_24
+  - first:
+      213: 7528780208929042675
+    second: rock_auto_25
+  - first:
+      213: -6006604951815825251
+    second: rock_auto_26
+  - first:
+      213: -1270987884245212067
+    second: rock_auto_27
+  - first:
+      213: -6806608875857399753
+    second: rock_auto_28
+  - first:
+      213: 1062425658961439085
+    second: rock_auto_29
+  - first:
+      213: 7215252362410992423
+    second: rock_auto_30
+  - first:
+      213: -1850473301193893017
+    second: rock_auto_31
+  - first:
+      213: 2555494472701031267
+    second: rock_auto_32
+  - first:
+      213: 3456699739252470946
+    second: rock_auto_33
+  - first:
+      213: -8648980755988741888
+    second: rock_auto_34
+  - first:
+      213: 4189493662026686830
+    second: rock_auto_35
+  - first:
+      213: -8206248432548217890
+    second: rock_auto_36
+  - first:
+      213: -5096163272127916582
+    second: rock_auto_37
+  - first:
+      213: 8653586752975045134
+    second: rock_auto_38
+  - first:
+      213: 1680221316817705146
+    second: rock_auto_39
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rock_auto_0
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 109
+        width: 11
+        height: 9
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 468fc04fbf5e0a870800000000000000
+      internalID: 8692200151119100004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_1
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 110
+        width: 12
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dcbf2bcabb6c1ce0800000000000000
+      internalID: -1433152131393667887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_2
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 92
+        width: 16
+        height: 12
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f44d9f99f00023230800000000000000
+      internalID: 3616953517739725903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_3
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 91
+        width: 26
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e1f6f7cbf63627e0800000000000000
+      internalID: -1790683346813652504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_4
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 78
+        width: 32
+        height: 27
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: 16, y: -6.5}
+        - {x: 13, y: -12.5}
+        - {x: 2, y: -13.5}
+        - {x: -11, y: -9.5}
+        - {x: -15, y: -4.5}
+        - {x: -15, y: 2.5}
+        - {x: -5, y: 10.5}
+        - {x: 2, y: 13.5}
+        - {x: 10, y: 9.5}
+        - {x: 16, y: 4.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7484b050cfab012f0800000000000000
+      internalID: -1004097125324470201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_5
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 91
+        width: 9
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c34de8394ea3ee00800000000000000
+      internalID: 1072892765755229126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_6
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 94
+        width: 11
+        height: 11
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a7e9d269374c06e0800000000000000
+      internalID: -1870041433468442718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_7
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 91
+        width: 16
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dcdf8196351721c0800000000000000
+      internalID: -4528627576183202603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_8
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 75
+        width: 30
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bcdc6c30e176b8f0800000000000000
+      internalID: -525107098641703751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_9
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 93
+        width: 14
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d26933c2b383f3320800000000000000
+      internalID: 2539810541656053293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_10
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 93
+        width: 11
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ebcc0cd28afa93b0800000000000000
+      internalID: -5504812154562491419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_11
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 76
+        width: 16
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2dc798eec28b03b0800000000000000
+      internalID: -5545194690999497430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_12
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 79
+        width: 13
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0416f613151072ba0800000000000000
+      internalID: -6113916520898797248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_13
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 75
+        width: 15
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bc89e036b8d8f700800000000000000
+      internalID: 574447229505998004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_14
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 59
+        width: 26
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35019d92e200d0840800000000000000
+      internalID: 5191806143698636883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_15
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 59
+        width: 16
+        height: 12
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b5826b533982a210800000000000000
+      internalID: 1342786492579349945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_16
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 60
+        width: 16
+        height: 12
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44c623d60c8009ee0800000000000000
+      internalID: -1256494673477604284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_17
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 59
+        width: 26
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd3d9869c04a86e40800000000000000
+      internalID: 5649946106508465119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_18
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 44
+        width: 32
+        height: 27
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53d42e627bd632e70800000000000000
+      internalID: 9089229106362600757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_19
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 16
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89376ff6af7378b90800000000000000
+      internalID: -7239756327215008872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_20
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 43
+        width: 15
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20b3103e1bf427160800000000000000
+      internalID: 7021762394460338946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_21
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 46
+        width: 13
+        height: 11
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c1a1b973ee8de600800000000000000
+      internalID: 499212241358397896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_22
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 43
+        width: 16
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ff5a5382f1d3cf60800000000000000
+      internalID: 8053511398184607736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_23
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 44
+        width: 16
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9b824e4f5b1d7fe0800000000000000
+      internalID: -1189764630407115877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_24
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 47
+        width: 13
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b384b80cd655d410800000000000000
+      internalID: 1501201553836770232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_25
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 43
+        width: 15
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f0f439f5b99b7860800000000000000
+      internalID: 7528780208929042675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_26
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 11
+        width: 14
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d985ae4ee9044aca0800000000000000
+      internalID: -6006604951815825251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_27
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 28
+        width: 9
+        height: 12
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d542db5d04b8c5ee0800000000000000
+      internalID: -1270987884245212067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_28
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 28
+        width: 13
+        height: 13
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 730bf755a411a81a0800000000000000
+      internalID: -6806608875857399753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_29
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 11
+        width: 15
+        height: 28
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6928a2028e7ebe00800000000000000
+      internalID: 1062425658961439085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_30
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 27
+        width: 32
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7232e4aabc9b12460800000000000000
+      internalID: 7215252362410992423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_31
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 28
+        width: 14
+        height: 12
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76b5ef7365cc156e0800000000000000
+      internalID: -1850473301193893017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_32
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 27
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 363b1deeea0f67320800000000000000
+      internalID: 2555494472701031267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_33
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 11
+        width: 14
+        height: 11
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a43455391aa8ff20800000000000000
+      internalID: 3456699739252470946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_34
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 11
+        width: 16
+        height: 13
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0010a12a3d5a8f780800000000000000
+      internalID: -8648980755988741888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_35
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 11
+        width: 15
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e61e9d9e942142a30800000000000000
+      internalID: 4189493662026686830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_36
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 12
+        width: 16
+        height: 10
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edb7b57778c8d1e80800000000000000
+      internalID: -8206248432548217890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_37
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 14
+        width: 10
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad55c6f218ac649b0800000000000000
+      internalID: -5096163272127916582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_38
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 13
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e028a1c9d47b71870800000000000000
+      internalID: 8653586752975045134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_auto_39
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 11
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab855fca268515710800000000000000
+      internalID: 1680221316817705146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 4e576324831380943be58bc232caa62b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

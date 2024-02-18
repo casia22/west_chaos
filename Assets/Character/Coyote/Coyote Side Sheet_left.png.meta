@@ -1,0 +1,1237 @@
+fileFormatVersion: 2
+guid: 07e51340bde404a92a10ae1df5e9547a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 388657763708668290
+    second: Coyote Side Sheet_left_0
+  - first:
+      213: 2500850951922701084
+    second: Coyote Side Sheet_left_1
+  - first:
+      213: 4262343611300004362
+    second: Coyote Side Sheet_left_2
+  - first:
+      213: 3495994541038495950
+    second: Coyote Side Sheet_left_3
+  - first:
+      213: -4534164147353405839
+    second: Coyote Side Sheet_left_4
+  - first:
+      213: 7211951199655975382
+    second: Coyote Side Sheet_left_5
+  - first:
+      213: -1987729220191481507
+    second: Coyote Side Sheet_left_6
+  - first:
+      213: -6421008938549368623
+    second: Coyote Side Sheet_left_7
+  - first:
+      213: 7058449282448958159
+    second: Coyote Side Sheet_left_8
+  - first:
+      213: 3453572677821313733
+    second: Coyote Side Sheet_left_9
+  - first:
+      213: -4692332984423917626
+    second: Coyote Side Sheet_left_10
+  - first:
+      213: -8907348942958119357
+    second: Coyote Side Sheet_left_11
+  - first:
+      213: 4019857378082953733
+    second: Coyote Side Sheet_left_12
+  - first:
+      213: 3594383818259661684
+    second: Coyote Side Sheet_left_13
+  - first:
+      213: 8427931808169565103
+    second: Coyote Side Sheet_left_14
+  - first:
+      213: 7118525805162755101
+    second: Coyote Side Sheet_left_15
+  - first:
+      213: -1852320800108321671
+    second: Coyote Side Sheet_left_16
+  - first:
+      213: 3320028820579522236
+    second: Coyote Side Sheet_left_17
+  - first:
+      213: -1169914194902037605
+    second: Coyote Side Sheet_left_18
+  - first:
+      213: -8909838725581931993
+    second: Coyote Side Sheet_left_19
+  - first:
+      213: 7739830949812697965
+    second: Coyote Side Sheet_left_20
+  - first:
+      213: 8737053760001346923
+    second: Coyote Side Sheet_left_21
+  - first:
+      213: 5324077506895689944
+    second: Coyote Side Sheet_left_22
+  - first:
+      213: 6163475600315693891
+    second: Coyote Side Sheet_left_23
+  - first:
+      213: 6843944909155404471
+    second: Coyote Side Sheet_left_24
+  - first:
+      213: -1089728810876327388
+    second: Coyote Side Sheet_left_25
+  - first:
+      213: -6388515185243125058
+    second: Coyote Side Sheet_left_26
+  - first:
+      213: 1046749360488129576
+    second: Coyote Side Sheet_left_27
+  - first:
+      213: 2122647075841844225
+    second: Coyote Side Sheet_left_28
+  - first:
+      213: -1746017325243842185
+    second: Coyote Side Sheet_left_29
+  - first:
+      213: 273821727563005499
+    second: Coyote Side Sheet_left_30
+  - first:
+      213: 7077166355883545686
+    second: Coyote Side Sheet_left_31
+  - first:
+      213: 6880159220324423823
+    second: Coyote Side Sheet_left_32
+  - first:
+      213: -7124928376449201001
+    second: Coyote Side Sheet_left_33
+  - first:
+      213: -6126266849049750930
+    second: Coyote Side Sheet_left_34
+  - first:
+      213: 5380870825960639629
+    second: Coyote Side Sheet_left_35
+  - first:
+      213: -3740166202205015720
+    second: Coyote Side Sheet_left_36
+  - first:
+      213: -3281467400024274556
+    second: Coyote Side Sheet_left_37
+  - first:
+      213: 6521373607146839033
+    second: Coyote Side Sheet_left_38
+  - first:
+      213: -6008978198885210331
+    second: Coyote Side Sheet_left_39
+  - first:
+      213: 2471600418423313321
+    second: Coyote Side Sheet_left_40
+  - first:
+      213: -5649769985494404300
+    second: Coyote Side Sheet_left_41
+  - first:
+      213: 1642172144075176639
+    second: Coyote Side Sheet_left_42
+  - first:
+      213: -2904417264460668794
+    second: Coyote Side Sheet_left_43
+  - first:
+      213: -4159754536424430066
+    second: Coyote Side Sheet_left_44
+  - first:
+      213: 582338627232444002
+    second: Coyote Side Sheet_left_45
+  - first:
+      213: 1872338866828038785
+    second: Coyote Side Sheet_left_46
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_0
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 231
+        width: 26
+        height: 33
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2898d094d2ac46500800000000000000
+      internalID: 388657763708668290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_1
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 231
+        width: 26
+        height: 34
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c13dc81d0bec4b220800000000000000
+      internalID: 2500850951922701084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_2
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 231
+        width: 26
+        height: 34
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a02413e7ee2e62b30800000000000000
+      internalID: 4262343611300004362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_3
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 231
+        width: 26
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec8ed433384448030800000000000000
+      internalID: 3495994541038495950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_4
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 231
+        width: 26
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17630b32bb96311c0800000000000000
+      internalID: -4534164147353405839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_5
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 231
+        width: 26
+        height: 34
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d952f0d76ff51460800000000000000
+      internalID: 7211951199655975382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_6
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 231
+        width: 26
+        height: 33
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5192d04eca2a64e0800000000000000
+      internalID: -1987729220191481507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_7
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 161
+        width: 26
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d8282ee36ef3e6a0800000000000000
+      internalID: -6421008938549368623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_8
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 161
+        width: 26
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc22b71a936a4f160800000000000000
+      internalID: 7058449282448958159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_9
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 161
+        width: 26
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c2b88b7d0e8def20800000000000000
+      internalID: 3453572677821313733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_10
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 161
+        width: 26
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c7509ff20c71eeb0800000000000000
+      internalID: -4692332984423917626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_11
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 161
+        width: 26
+        height: 34
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 346b78c545db26480800000000000000
+      internalID: -8907348942958119357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_12
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 161
+        width: 26
+        height: 34
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50a1e5cbcf669c730800000000000000
+      internalID: 4019857378082953733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_13
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 161
+        width: 26
+        height: 33
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47387c1f901d1e130800000000000000
+      internalID: 3594383818259661684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_14
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 161
+        width: 26
+        height: 33
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fab9921935706f470800000000000000
+      internalID: 8427931808169565103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_15
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 161
+        width: 26
+        height: 33
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d147d2511851ac260800000000000000
+      internalID: 7118525805162755101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_16
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 161
+        width: 26
+        height: 33
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 974e97bdb0c3b46e0800000000000000
+      internalID: -1852320800108321671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_17
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 161
+        width: 26
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb693be3f9c131e20800000000000000
+      internalID: 3320028820579522236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_18
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 161
+        width: 26
+        height: 34
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9b4d2bfc31a3cfe0800000000000000
+      internalID: -1169914194902037605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_19
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 161
+        width: 26
+        height: 34
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72a7baba2e4e95480800000000000000
+      internalID: -8909838725581931993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_20
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 161
+        width: 26
+        height: 33
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6bf821dd37696b60800000000000000
+      internalID: 7739830949812697965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_21
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 91
+        width: 26
+        height: 34
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6d0f549a10404970800000000000000
+      internalID: 8737053760001346923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_22
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 91
+        width: 27
+        height: 36
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d83a2bc84ce2e940800000000000000
+      internalID: 5324077506895689944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_23
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 91
+        width: 35
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34bba9a2760198550800000000000000
+      internalID: 6163475600315693891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_24
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 91
+        width: 36
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ba0d8452a39afe50800000000000000
+      internalID: 6843944909155404471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_25
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 91
+        width: 36
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42a253e8b6180e0f0800000000000000
+      internalID: -1089728810876327388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_26
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 91
+        width: 36
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eba056d694f6757a0800000000000000
+      internalID: -6388515185243125058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_27
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 101
+        width: 11
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82423c85ffcc68e00800000000000000
+      internalID: 1046749360488129576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_28
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 91
+        width: 46
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 104231be448257d10800000000000000
+      internalID: 2122647075841844225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_29
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 91
+        width: 36
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 771c9255e76e4c7e0800000000000000
+      internalID: -1746017325243842185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_30
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 91
+        width: 28
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3e3d23196fccc300800000000000000
+      internalID: 273821727563005499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_31
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 91
+        width: 26
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 654d8c2ed45273260800000000000000
+      internalID: 7077166355883545686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_32
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 91
+        width: 26
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f88d095bb5c3b7f50800000000000000
+      internalID: 6880159220324423823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_33
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 91
+        width: 27
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79c05af146b2f1d90800000000000000
+      internalID: -7124928376449201001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_34
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 91
+        width: 27
+        height: 36
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e62532752c02bfaa0800000000000000
+      internalID: -6126266849049750930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_35
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 91
+        width: 28
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8c85a3d181bcaa40800000000000000
+      internalID: 5380870825960639629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_36
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 91
+        width: 26
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 851f5a4c7a2481cc0800000000000000
+      internalID: -3740166202205015720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_37
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 91
+        width: 26
+        height: 36
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 489478f19c2e572d0800000000000000
+      internalID: -3281467400024274556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_38
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 91
+        width: 26
+        height: 34
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fb58957eb2908a50800000000000000
+      internalID: 6521373607146839033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_39
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 91
+        width: 26
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52761604a22db9ca0800000000000000
+      internalID: -6008978198885210331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_40
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 91
+        width: 26
+        height: 36
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a314d64c73ec4220800000000000000
+      internalID: 2471600418423313321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_41
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 91
+        width: 26
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43331f7c12cf791b0800000000000000
+      internalID: -5649769985494404300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_42
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 91
+        width: 26
+        height: 36
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fba74ab4dda2ac610800000000000000
+      internalID: 1642172144075176639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_43
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 91
+        width: 26
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6806f40e2ef61b7d0800000000000000
+      internalID: -2904417264460668794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_44
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 91
+        width: 26
+        height: 34
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e062a97d9459546c0800000000000000
+      internalID: -4159754536424430066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_45
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 91
+        width: 26
+        height: 33
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26ead2765e1e41800800000000000000
+      internalID: 582338627232444002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coyote Side Sheet_left_46
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 23
+        width: 37
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18251708742ebf910800000000000000
+      internalID: 1872338866828038785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 89136f623170942c2897404d8b353f3a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

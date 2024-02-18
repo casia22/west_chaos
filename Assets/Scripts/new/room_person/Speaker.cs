@@ -1,0 +1,107 @@
+﻿using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class Speaker : MonoBehaviour
+{
+
+    public string name = "";
+    public Text tx = null;
+    [DisplayOnly]
+    public string preWords;
+    [DisplayOnly]
+    public string scene;
+    [DisplayOnly]
+    public string location;
+    [DisplayOnly]
+    public string convID;
+    [DisplayOnly]
+    public string currentState = "";
+    [DisplayOnly]
+    public ObservationFormat observation = new ObservationFormat
+    {
+
+        people = new List<string>(),
+        items = new List<string>(),
+        locations = new List<string>(),
+    };
+    [DisplayOnly]
+    public float speakPriority;
+    [DisplayOnly]
+    public float stuckTime = 0f;
+    
+
+    //信号变量(状态变量)
+    [DisplayOnly]
+    public bool wanaChat=true;//控制是否可以碰撞生成动态房间
+    [DisplayOnly]
+    public bool allowActDirectly=true;//控制是否接收action方面传来的动作
+    [DisplayOnly]
+    public bool inRoom;
+    [DisplayOnly]
+    public ChatRoom room = null;
+    [DisplayOnly]
+    public bool onSpeaking;
+
+
+    //动作
+    [DisplayOnly]
+    public bool needWakeUp = true;
+    [DisplayOnly]
+    public bool flag_GetAction = false;
+    //[DisplayOnly]
+    public string action="";
+    //[DisplayOnly]
+    public string actionObject;//作用的目标(单一)
+    [DisplayOnly]
+    public List<string> actionArgs;//动作的参数
+    [DisplayOnly]
+    public string actionStatus;//动作完成状态: nothing to do, acting, fail, done
+    [DisplayOnly]
+    public string actionFeedback;//动作完成反馈(原因)
+
+
+    private bool pre_wanaChat;
+    private string pre_action;
+    private string pre_object;
+    private List<string> pre_args;
+
+    // Start is called before the first frame update
+    void Start()
+    {
+        speakPriority = (float)(General.random.NextDouble());
+        if (name == "") name = transform.root.gameObject.name;
+        pre_action = action;
+        pre_object = actionObject;
+        pre_args = actionArgs;
+        preWords = tx.text;
+        //test
+        needWakeUp = false;
+    }
+
+    void close_speaking_state()
+    {
+        onSpeaking = false;
+    }
+
+    private void Update()
+    {
+        this.convID = this.location; //temp
+        if (action == "" || action == null) actionStatus = "nothing to do";
+        if ((pre_action != action) || (pre_object != actionObject) || (pre_args != actionArgs)) flag_GetAction = true;//手工修改时
+        else flag_GetAction = false;
+        //if (wanaChat && pre_wanaChat != wanaChat && room) room.delayed_request(0f); //向房间发送一个启动对话包//先不考虑这个旁听后又插话的情况。可能后面专门放一个函数
+        if (tx.text != preWords)
+        {
+            CancelInvoke("close_speaking_state");
+            Invoke("close_speaking_state", 2f);
+        }
+        pre_action = action;
+        pre_object = actionObject;
+        pre_args = actionArgs;
+        pre_wanaChat = wanaChat;
+        preWords = tx.text;
+    }
+    
+}

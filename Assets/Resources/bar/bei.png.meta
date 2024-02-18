@@ -1,0 +1,3037 @@
+fileFormatVersion: 2
+guid: c7a00b61fc601264f85fd53414505ed9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5770756276947259495
+    second: bei_0
+  - first:
+      213: 2248478520527133290
+    second: bei_1
+  - first:
+      213: -1819090206447645226
+    second: bei_2
+  - first:
+      213: 5772023535072506626
+    second: bei_3
+  - first:
+      213: 670026229659074307
+    second: bei_4
+  - first:
+      213: 593638901569544973
+    second: bei_5
+  - first:
+      213: 174552683307177614
+    second: bei_6
+  - first:
+      213: 9221927385188103515
+    second: bei_7
+  - first:
+      213: 6714724850642655871
+    second: bei_8
+  - first:
+      213: -9110720753165740611
+    second: bei_9
+  - first:
+      213: -488218408760355631
+    second: bei_10
+  - first:
+      213: -5593419008778969263
+    second: bei_11
+  - first:
+      213: 694639753518584953
+    second: bei_12
+  - first:
+      213: 1908419125073878389
+    second: bei_13
+  - first:
+      213: -4384627103782713496
+    second: bei_14
+  - first:
+      213: -7975976513687057565
+    second: bei_15
+  - first:
+      213: 1577535923112175325
+    second: bei_16
+  - first:
+      213: -7362626859424080771
+    second: bei_17
+  - first:
+      213: 5194716080132914145
+    second: bei_18
+  - first:
+      213: -2404630594591406295
+    second: bei_19
+  - first:
+      213: 9042085925181952457
+    second: bei_20
+  - first:
+      213: 6971746300276540456
+    second: bei_21
+  - first:
+      213: 5228376792615800762
+    second: bei_22
+  - first:
+      213: -1406010668935576737
+    second: bei_23
+  - first:
+      213: 8030156081453511972
+    second: bei_24
+  - first:
+      213: 3992773830568082266
+    second: bei_25
+  - first:
+      213: 5744089945971019792
+    second: bei_26
+  - first:
+      213: -7174154382215871671
+    second: bei_27
+  - first:
+      213: -8763514275361239080
+    second: bei_28
+  - first:
+      213: -6509775938943539892
+    second: bei_29
+  - first:
+      213: 643297508512548949
+    second: bei_30
+  - first:
+      213: 3099768160943401277
+    second: bei_31
+  - first:
+      213: -5048130924361246813
+    second: bei_32
+  - first:
+      213: 759806961561954565
+    second: bei_33
+  - first:
+      213: 2333239260384592066
+    second: bei_34
+  - first:
+      213: -1047457554932192059
+    second: bei_35
+  - first:
+      213: 516169215544551233
+    second: bei_36
+  - first:
+      213: -5436760010579817359
+    second: bei_37
+  - first:
+      213: 980714805985638931
+    second: bei_38
+  - first:
+      213: -1793441862003095400
+    second: bei_39
+  - first:
+      213: -6478630134069838228
+    second: bei_40
+  - first:
+      213: -2702877826069298017
+    second: bei_41
+  - first:
+      213: 8915606332017490242
+    second: bei_42
+  - first:
+      213: 1399233402305003547
+    second: bei_43
+  - first:
+      213: 2170173959785913197
+    second: bei_44
+  - first:
+      213: 3703269170926693735
+    second: bei_45
+  - first:
+      213: -8926068801728602473
+    second: bei_46
+  - first:
+      213: 1509364469301190956
+    second: bei_47
+  - first:
+      213: -7287545550913532520
+    second: bei_48
+  - first:
+      213: -7835624004387309518
+    second: bei_49
+  - first:
+      213: 4032696147397231804
+    second: bei_50
+  - first:
+      213: 5622267276988827872
+    second: bei_51
+  - first:
+      213: 3979888727726564108
+    second: bei_52
+  - first:
+      213: 3077493211802732333
+    second: bei_53
+  - first:
+      213: 651287174668637406
+    second: bei_54
+  - first:
+      213: 963709722447965671
+    second: bei_55
+  - first:
+      213: -2897056747732552791
+    second: bei_56
+  - first:
+      213: 722492906762304638
+    second: bei_57
+  - first:
+      213: -3012291636767307741
+    second: bei_58
+  - first:
+      213: -514959674560897697
+    second: bei_59
+  - first:
+      213: -1069111825101847769
+    second: bei_60
+  - first:
+      213: -7811069298907914042
+    second: bei_61
+  - first:
+      213: 7650782781843122680
+    second: bei_62
+  - first:
+      213: 7467642895382236473
+    second: bei_63
+  - first:
+      213: 3995549826344437090
+    second: bei_64
+  - first:
+      213: -905627294758058084
+    second: bei_65
+  - first:
+      213: 1613645541390545345
+    second: bei_66
+  - first:
+      213: -6999108594299965416
+    second: bei_67
+  - first:
+      213: 1440925128915738805
+    second: bei_68
+  - first:
+      213: 5921267471094135994
+    second: bei_69
+  - first:
+      213: 6608196010567914497
+    second: bei_70
+  - first:
+      213: 5058060662337710207
+    second: bei_71
+  - first:
+      213: -7579153795605393848
+    second: bei_72
+  - first:
+      213: 3229506307914434061
+    second: bei_73
+  - first:
+      213: -7045564856561264182
+    second: bei_74
+  - first:
+      213: 6076551443139120279
+    second: bei_75
+  - first:
+      213: 4336293670869742270
+    second: bei_76
+  - first:
+      213: -5433049570417413063
+    second: bei_77
+  - first:
+      213: -5383569743316914340
+    second: bei_78
+  - first:
+      213: -6392302814395421573
+    second: bei_79
+  - first:
+      213: 5062322809034966423
+    second: bei_80
+  - first:
+      213: 8461066199466660994
+    second: bei_81
+  - first:
+      213: -5614347873674720915
+    second: bei_82
+  - first:
+      213: 7744329202624674265
+    second: bei_83
+  - first:
+      213: 2050368053265552844
+    second: bei_84
+  - first:
+      213: 3615121907033160024
+    second: bei_85
+  - first:
+      213: 1100727945962225958
+    second: bei_86
+  - first:
+      213: -3811934896908808236
+    second: bei_87
+  - first:
+      213: -1533300776352400546
+    second: bei_88
+  - first:
+      213: 5395383622711818859
+    second: bei_89
+  - first:
+      213: 6107651006159991168
+    second: bei_90
+  - first:
+      213: -6669772958177481530
+    second: bei_91
+  - first:
+      213: -5634113102040243020
+    second: bei_92
+  - first:
+      213: 6655722533105265019
+    second: bei_93
+  - first:
+      213: 5514092309379911529
+    second: bei_94
+  - first:
+      213: 4371236073855034858
+    second: bei_95
+  - first:
+      213: 5441670852043332785
+    second: bei_96
+  - first:
+      213: 7949250251724209595
+    second: bei_97
+  - first:
+      213: -3159085191651121610
+    second: bei_98
+  - first:
+      213: 811558117394676661
+    second: bei_99
+  - first:
+      213: 2106031517258855314
+    second: bei_100
+  - first:
+      213: -3505033682955016527
+    second: bei_101
+  - first:
+      213: -1130240469945972226
+    second: bei_102
+  - first:
+      213: -4276742039026909796
+    second: bei_103
+  - first:
+      213: 7209040498678876233
+    second: bei_104
+  - first:
+      213: 3258542225803802323
+    second: bei_105
+  - first:
+      213: -4564742076311509597
+    second: bei_106
+  - first:
+      213: 7773130969236993596
+    second: bei_107
+  - first:
+      213: 6069890052139335360
+    second: bei_108
+  - first:
+      213: 4999745884629645138
+    second: bei_109
+  - first:
+      213: -3132763355959420799
+    second: bei_110
+  - first:
+      213: -8159942075302264681
+    second: bei_111
+  - first:
+      213: 619538906616482877
+    second: bei_112
+  - first:
+      213: -7272553757043037381
+    second: bei_113
+  - first:
+      213: 623704170441886317
+    second: bei_114
+  - first:
+      213: -6106715337854128584
+    second: bei_115
+  - first:
+      213: 4360490089796380854
+    second: bei_116
+  - first:
+      213: 212503319888538006
+    second: bei_117
+  - first:
+      213: 988407661874804840
+    second: bei_118
+  - first:
+      213: -7720965955285113641
+    second: bei_119
+  - first:
+      213: -3705070665504772634
+    second: bei_120
+  - first:
+      213: 6590192324573415045
+    second: bei_121
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bei_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 388
+        width: 17
+        height: 27
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99fe33badb72aefa0800000000000000
+      internalID: -5770756276947259495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_1
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 388
+        width: 17
+        height: 27
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6a9d1d2d43343f10800000000000000
+      internalID: 2248478520527133290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 388
+        width: 17
+        height: 27
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ddcb4e581b41c6e0800000000000000
+      internalID: -1819090206447645226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_3
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 388
+        width: 17
+        height: 27
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 203f03bd2d85a1050800000000000000
+      internalID: 5772023535072506626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_4
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 388
+        width: 17
+        height: 27
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30ff5015e496c4900800000000000000
+      internalID: 670026229659074307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_5
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 388
+        width: 17
+        height: 27
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d03e7ec8f670d3800800000000000000
+      internalID: 593638901569544973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_6
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 388
+        width: 17
+        height: 27
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e869d1b9db22c6200800000000000000
+      internalID: 174552683307177614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_7
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 388
+        width: 17
+        height: 27
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b557592d81edaff70800000000000000
+      internalID: 9221927385188103515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_8
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 388
+        width: 17
+        height: 27
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7a1b0fecae7f2d50800000000000000
+      internalID: 6714724850642655871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_9
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 388
+        width: 17
+        height: 27
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db5d6c3eeb7309180800000000000000
+      internalID: -9110720753165740611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_10
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 356
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d45805a1ff7939f0800000000000000
+      internalID: -488218408760355631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_11
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 356
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15fdfc5fb0f2062b0800000000000000
+      internalID: -5593419008778969263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_12
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 356
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 974175bec2bd3a900800000000000000
+      internalID: 694639753518584953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_13
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 356
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57d179045111c7a10800000000000000
+      internalID: 1908419125073878389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_14
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 356
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8674b7e31eca623c0800000000000000
+      internalID: -4384627103782713496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_15
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 356
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36b03dc8e93af4190800000000000000
+      internalID: -7975976513687057565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_16
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 356
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd6e48d509884e510800000000000000
+      internalID: 1577535923112175325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_17
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 356
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7c174651e1b2d990800000000000000
+      internalID: -7362626859424080771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_18
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 356
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ebf45980c6571840800000000000000
+      internalID: 5194716080132914145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_19
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 356
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 927c759e63901aed0800000000000000
+      internalID: -2404630594591406295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_20
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 324
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c1970fed31fb7d70800000000000000
+      internalID: 9042085925181952457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_21
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 324
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 824802c725e90c060800000000000000
+      internalID: 6971746300276540456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_22
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 324
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abfc2c3edfcee8840800000000000000
+      internalID: 5228376792615800762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_23
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 324
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f538fa7feb8dc7ce0800000000000000
+      internalID: -1406010668935576737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_24
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 324
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 425baf51968d07f60800000000000000
+      internalID: 8030156081453511972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_25
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 324
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5b7c7fe4ae296730800000000000000
+      internalID: 3992773830568082266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_26
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 324
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 010de735f5b17bf40800000000000000
+      internalID: 5744089945971019792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_27
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 324
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94306348998407c90800000000000000
+      internalID: -7174154382215871671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_28
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 324
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8df4709923eb16680800000000000000
+      internalID: -8763514275361239080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_29
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 324
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c45a2e71641a8a5a0800000000000000
+      internalID: -6509775938943539892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_30
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 292
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 558c8c7fca37de800800000000000000
+      internalID: 643297508512548949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_31
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 292
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d39e81718b6940b20800000000000000
+      internalID: 3099768160943401277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_32
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 292
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a798c1abaf61f9b0800000000000000
+      internalID: -5048130924361246813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_33
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 292
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 509e4c9e7606b8a00800000000000000
+      internalID: 759806961561954565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_34
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 292
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c0083bceb4516020800000000000000
+      internalID: 2333239260384592066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_35
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 292
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cca7f847eea671f0800000000000000
+      internalID: -1047457554932192059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_36
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 292
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1476680ba2dc92700800000000000000
+      internalID: 516169215544551233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_37
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 292
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17c4758539fbc84b0800000000000000
+      internalID: -5436760010579817359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_38
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 292
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31a7db48be23c9d00800000000000000
+      internalID: 980714805985638931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_39
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 292
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8988df9e02a6c17e0800000000000000
+      internalID: -1793441862003095400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_40
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 260
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6e30a3e7384716a0800000000000000
+      internalID: -6478630134069838228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_41
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 260
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f940cd900f27d7ad0800000000000000
+      internalID: -2702877826069298017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_42
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 260
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2493029d8b89abb70800000000000000
+      internalID: 8915606332017490242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_43
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 260
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b10404ead531b6310800000000000000
+      internalID: 1399233402305003547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_44
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 260
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6b97d5e7b10e1e10800000000000000
+      internalID: 2170173959785913197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_45
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 260
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76dadb0b0b7a46330800000000000000
+      internalID: 3703269170926693735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_46
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 260
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79e154897bb302480800000000000000
+      internalID: -8926068801728602473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_47
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 260
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c212b45ecf652f410800000000000000
+      internalID: 1509364469301190956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_48
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 260
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89d0259beef6dda90800000000000000
+      internalID: -7287545550913532520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_49
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 260
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23878f0ab75424390800000000000000
+      internalID: -7835624004387309518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_50
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 228
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb4c2b8a7c307f730800000000000000
+      internalID: 4032696147397231804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_51
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 228
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e8c835ec4e460e40800000000000000
+      internalID: 5622267276988827872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_52
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 228
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0329b526b76b3730800000000000000
+      internalID: 3979888727726564108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_53
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 228
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d278d2855c375ba20800000000000000
+      internalID: 3077493211802732333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_54
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 228
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed454e41c36d90900800000000000000
+      internalID: 651287174668637406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_55
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 228
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ede919f2e8cf5d00800000000000000
+      internalID: 963709722447965671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_56
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 228
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a3b049bc369bc7d0800000000000000
+      internalID: -2897056747732552791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_57
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 228
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7c7e44887fc60a00800000000000000
+      internalID: 722492906762304638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_58
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 228
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 328ca9657b03236d0800000000000000
+      internalID: -3012291636767307741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_59
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 228
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5d952487ee7ad8f0800000000000000
+      internalID: -514959674560897697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_60
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 196
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72382af9570c921f0800000000000000
+      internalID: -1069111825101847769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_61
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 196
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c062a28bd1899390800000000000000
+      internalID: -7811069298907914042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_62
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 164
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f92f6d876a0d2a60800000000000000
+      internalID: 7650782781843122680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_63
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 164
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93d4ab8e5a562a760800000000000000
+      internalID: 7467642895382236473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_64
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 164
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26542a1d56b037730800000000000000
+      internalID: 3995549826344437090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_65
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 164
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c974c0d06c09e63f0800000000000000
+      internalID: -905627294758058084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_66
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 164
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c1f9f70212d46610800000000000000
+      internalID: 1613645541390545345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_67
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 164
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 810fd5cf0db2ede90800000000000000
+      internalID: -6999108594299965416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_68
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 164
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b0e4f835c13ff310800000000000000
+      internalID: 1440925128915738805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_69
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 164
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abc34aa84619c2250800000000000000
+      internalID: 5921267471094135994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_70
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 164
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 104dd08824705bb50800000000000000
+      internalID: 6608196010567914497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_71
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 164
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f782407af57d13640800000000000000
+      internalID: 5058060662337710207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_72
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 132
+        width: 17
+        height: 26
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84e03ea67cf61d690800000000000000
+      internalID: -7579153795605393848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_73
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 132
+        width: 17
+        height: 26
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d068f1b50e281dc20800000000000000
+      internalID: 3229506307914434061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_74
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 132
+        width: 17
+        height: 26
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac990ba8710293e90800000000000000
+      internalID: -7045564856561264182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_75
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 132
+        width: 17
+        height: 26
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79cc1b3b75f345450800000000000000
+      internalID: 6076551443139120279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_76
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 132
+        width: 17
+        height: 26
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb237f57e1c9d2c30800000000000000
+      internalID: 4336293670869742270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_77
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 132
+        width: 17
+        height: 26
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9347e24833ee994b0800000000000000
+      internalID: -5433049570417413063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_78
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 132
+        width: 17
+        height: 26
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5fed0287d7b945b0800000000000000
+      internalID: -5383569743316914340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_79
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 132
+        width: 17
+        height: 26
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7c2b3b457af947a0800000000000000
+      internalID: -6392302814395421573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_80
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 132
+        width: 17
+        height: 26
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79503e206cbf04640800000000000000
+      internalID: 5062322809034966423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_81
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 132
+        width: 17
+        height: 26
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 284564831eebb6570800000000000000
+      internalID: 8461066199466660994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_82
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 100
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d690620ea54d512b0800000000000000
+      internalID: -5614347873674720915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_83
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 100
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d9b02ae062697b60800000000000000
+      internalID: 7744329202624674265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_84
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 100
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc5d3b191ee547c10800000000000000
+      internalID: 2050368053265552844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_85
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 100
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 859b170883e7b2230800000000000000
+      internalID: 3615121907033160024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_86
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 100
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6218c652c32964f00800000000000000
+      internalID: 1100727945962225958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_87
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 100
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dfc5d26869491bc0800000000000000
+      internalID: -3811934896908808236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_88
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 100
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5b3fa3511f98bae0800000000000000
+      internalID: -1533300776352400546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_89
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 100
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6ab2b2a1d040ea40800000000000000
+      internalID: 5395383622711818859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_90
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 100
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 081393afa3cb2c450800000000000000
+      internalID: 6107651006159991168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_91
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 100
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cc235f15d43073a0800000000000000
+      internalID: -6669772958177481530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_92
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 68
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b464880cfb9fc1b0800000000000000
+      internalID: -5634113102040243020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_93
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 68
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b796d4d5160ed5c50800000000000000
+      internalID: 6655722533105265019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_94
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 68
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96f8d4f8dbdf58c40800000000000000
+      internalID: 5514092309379911529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_95
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 68
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae5a083ac00c9ac30800000000000000
+      internalID: 4371236073855034858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_96
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 68
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bcd3a80fc2b48b40800000000000000
+      internalID: 5441670852043332785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_97
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 68
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbdb4bcacf8615e60800000000000000
+      internalID: 7949250251724209595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_98
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 68
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 636207871cca824d0800000000000000
+      internalID: -3159085191651121610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_99
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 68
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bbf4e5decb334b00800000000000000
+      internalID: 811558117394676661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_100
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 68
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 293bdf7b1802a3d10800000000000000
+      internalID: 2106031517258855314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_101
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 68
+        width: 17
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b6efa19f6e9b5fc0800000000000000
+      internalID: -3505033682955016527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_102
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 36
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef98916e7449050f0800000000000000
+      internalID: -1130240469945972226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_103
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 36
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9d32df46c5f5a4c0800000000000000
+      internalID: -4276742039026909796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_104
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 36
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 948c82f6328ab0460800000000000000
+      internalID: 7209040498678876233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_105
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 36
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d675aec3eaa83d20800000000000000
+      internalID: 3258542225803802323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_106
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 36
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a56c224447c6a0c0800000000000000
+      internalID: -4564742076311509597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_107
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 36
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3675f5ce65bfdb60800000000000000
+      internalID: 7773130969236993596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_108
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 36
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ce317fb7d49c3450800000000000000
+      internalID: 6069890052139335360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_109
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 36
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 257329c646aa26540800000000000000
+      internalID: 4999745884629645138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_110
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 36
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1889daa63503684d0800000000000000
+      internalID: -3132763355959420799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_111
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 36
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79048dd6aef02ce80800000000000000
+      internalID: -8159942075302264681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_112
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 4
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3cc8656a5b099800800000000000000
+      internalID: 619538906616482877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_113
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 4
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3b648db3e2b21b90800000000000000
+      internalID: -7272553757043037381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_114
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 4
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6a4e1473a7d7a800800000000000000
+      internalID: 623704170441886317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_115
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 4
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83e66c641c6904ba0800000000000000
+      internalID: -6106715337854128584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_116
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 4
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b8ace042a2938c30800000000000000
+      internalID: 4360490089796380854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_117
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 4
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6992c8fb4a6f2f200800000000000000
+      internalID: 212503319888538006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_118
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 4
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 868725b188787bd00800000000000000
+      internalID: 988407661874804840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_119
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 4
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d4a8500f5e99d490800000000000000
+      internalID: -7720965955285113641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_120
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 4
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ed2eda2cd1f49cc0800000000000000
+      internalID: -3705070665504772634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bei_121
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 4
+        width: 17
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58644bbb001157b50800000000000000
+      internalID: 6590192324573415045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 14d954b710790154aa8d41e8dfb59a73
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
