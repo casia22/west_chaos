@@ -4,9 +4,9 @@ using UnityEngine;
 
 public class AttackByClick : MonoBehaviour
 {
-    public GameObject bulletPrefab; // ×Óµ¯Ô¤ÖÆÌå
-    public float bulletSpeed = 10f; // ×Óµ¯ËÙ¶È
-
+    public GameObject bulletPrefab; // å­å¼¹é¢„åˆ¶ä½“
+    public float bulletSpeed = 10f; // å­å¼¹é€Ÿåº¦
+    public AudioSource shotSound; // å‡ºå‚éŸ³æ•ˆ
     PlayerKey plk;
 
     private void Awake()
@@ -16,26 +16,30 @@ public class AttackByClick : MonoBehaviour
 
     void Update()
     {
-        // ¼ì²âÊó±êµã»÷
+        // æ›´æ–°æ¯å¸§
         if (!plk.isPaused && Input.GetMouseButtonDown(0))
         {
-            // »ñÈ¡Êó±êµã»÷Î»ÖÃ
+            // è·å–é¼ æ ‡ä½ç½®
             Vector3 mousePosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
             mousePosition.z = 0f;
 
-            // ´´½¨×Óµ¯
+            // åˆ›å»ºå­å¼¹
             GameObject bullet = Instantiate(bulletPrefab, transform.position, Quaternion.identity);
 
-            // ¼ÆËã×Óµ¯·½Ïò
+            // è®¡ç®—å­å¼¹æ–¹å‘
             Vector3 direction = (mousePosition - transform.position).normalized;
 
             Rigidbody2D bulletRb = bullet.GetComponent<Rigidbody2D>();
-            // ÉèÖÃ×Óµ¯ËÙ¶ÈºÍ·½Ïò
+            // è®¾ç½®å­å¼¹é€Ÿåº¦å’Œæ–¹å‘
             bulletRb.velocity = direction * bulletSpeed;
 
-            // ¼ÆËã×Óµ¯µÄĞı×ª½Ç¶È²¢Ó¦ÓÃ
+            // æ ¹æ®æ–¹å‘è®¡ç®—å­å¼¹æ—‹è½¬è§’åº¦
             float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
-            bulletRb.rotation = angle-90f;
+            bulletRb.rotation = angle - 90f;
+            
+            // æ’­æ”¾å°„å‡»éŸ³æ•ˆ// å£°éŸ³ä¸å¯ä»¥åœæ­¢
+            shotSound.Play();
         }
+        
     }
 }

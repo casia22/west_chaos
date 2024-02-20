@@ -44,9 +44,13 @@
      <Compile Include="Assets/Scripts/General.cs" />
      <Compile Include="Assets/Scripts/new/movements/HealthCtrl.cs" />
      <Compile Include="Assets/Scripts/new/scene_control/PathFinderCtrl.cs" />
+     <Compile Include="Assets/Scripts/npc/DeathByBullet.cs" />
+     <Compile Include="Assets/Scripts/GUI/GUIManager.cs" />
      <Compile Include="Assets/Scripts/mm.cs" />
+     <Compile Include="Assets/Scripts/Ending/EndingManager.cs" />
      <Compile Include="Assets/Scripts/dialog_ctrl.cs" />
      <Compile Include="Assets/Scripts/new/room_person/Speaker.cs" />
+     <Compile Include="Assets/Scripts/new/scene_control/SwitchScene.cs" />
      <Compile Include="Assets/Scripts/new/movements/Anchor.cs" />
      <Compile Include="Assets/Scripts/new/GodsHand.cs" />
      <Compile Include="Assets/Scripts/new/movements/AttackByClick.cs" />
@@ -57,6 +61,7 @@
      <Compile Include="Assets/Scripts/new/scene_control/DrownOld_ShowNew.cs" />
      <Compile Include="Assets/Scripts/runServer.cs" />
      <Compile Include="Assets/Scripts/new/scene_control/GameStart.cs" />
+     <Compile Include="Assets/Scripts/Ending/Ending.cs" />
      <Compile Include="Assets/Scripts/object/SimpleInfo.cs" />
      <Compile Include="Assets/Scripts/player_input/PlayerKey.cs" />
      <Compile Include="Assets/Scripts/new/UDP.cs" />
@@ -68,11 +73,9 @@
      <Compile Include="Assets/Scripts/TalkButton.cs" />
      <Compile Include="Assets/Scripts/new/room_person/RoomMaker.cs" />
      <Compile Include="Assets/Scripts/new/room_person/PlayerSpeaker.cs" />
-     <Compile Include="Assets/Scripts/npc/DeathByBullet.cs" />
-     <Compile Include="Assets/Scripts/GUI/GUIManager.cs" />
-     <Compile Include="Assets/Scripts/new/scene_control/SwitchScene.cs" />
-     <Compile Include="Assets/Scripts/Ending/EndingManager.cs" />
-     <Compile Include="Assets/Scripts/Ending/Ending.cs" />
+     <Compile Include="Assets/Scripts/object/SelfDestroy.cs" />
+     <Compile Include="Assets/Scripts/object/ObjectHit.cs" />
+     <Compile Include="Assets/Scripts/object/BulletDestroyOnSlow.cs" />
      <Folder Include="Assets" />
      <Folder Include="Assets/Sprites/interior_stuff" />
      <Folder Include="Assets/Scripts/npc" />
@@ -106,6 +109,7 @@
      <Folder Include="Assets/TextMesh Pro/Resources" />
      <Folder Include="Assets/Resources/West Graphicis/Font" />
      <Folder Include="Assets/Resources/modern_interiors/Characters/MV_Character_Generator/MV_Accessories" />
+     <Folder Include="Assets/Sprites/PPTs/KillerEndingPPTs" />
      <Folder Include="Assets/Resources/modern_interiors/Interiors/Theme_Sorter_MV" />
      <None Include="Assets/Resources/modern_interiors/COLLISSION PLUGINS.txt" />
      <Folder Include="Assets/Resources/West Graphicis/NPC" />
@@ -126,6 +130,7 @@
      <None Include="Assets/Character/traveller/public-license.txt" />
      <Folder Include="Assets/Resources/modern_interiors/Interiors" />
      <Folder Include="Assets/Resources/modern_interiors/Characters/single characters (old)" />
+     <Folder Include="Assets/Audio" />
      <None Include="Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader" />
      <Folder Include="Assets/Character/Coyote" />
      <None Include="Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt" />
@@ -134,6 +139,7 @@
      <None Include="Assets/TextMesh Pro/Shaders/TMP_SDF.shader" />
      <Folder Include="Assets/Scripts/new" />
      <Folder Include="Assets/AnimatorCtrl" />
+     <Folder Include="Assets/Audio/hit" />
      <None Include="Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader" />
      <None Include="Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt" />
      <Folder Include="Assets/Resources/modern_interiors" />
@@ -148,10 +154,12 @@
      <Folder Include="Assets/TextMesh Pro/Fonts" />
      <Folder Include="Assets/Resources/modern_interiors/Characters/MV_Character_Generator" />
      <None Include="Assets/Resources/bar/tavern/README.txt" />
+     <Folder Include="Assets/Sprites/PPTs/StartPPTs" />
      <Folder Include="Assets/Resources/Attack" />
      <Folder Include="Assets/Resources/West Graphicis/Mobs/Coffin" />
      <None Include="Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt" />
      <Folder Include="Assets/Resources/bar/tavern/individual-small-props" />
+     <Folder Include="Assets/Sprites/PPTs" />
      <Folder Include="Assets/Prefabs" />
      <Folder Include="Assets/Character/Coffin" />
      <Folder Include="Assets/Scripts/object" />
