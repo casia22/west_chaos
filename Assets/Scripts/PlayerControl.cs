@@ -102,8 +102,8 @@ public class PlayerControl : MonoBehaviour
         else if (anim)
         {
             if (pre_animx > 0) anim.SetInteger("moveType", 4);
-            if (pre_animx < 0) anim.SetInteger("moveType", 3);
-            if (pre_animy > 0) anim.SetInteger("moveType", 2);
+            if (pre_animx < -0.001f) anim.SetInteger("moveType", 3);
+            if (pre_animy > 0.001f) anim.SetInteger("moveType", 2);
             if (pre_animy < 0) anim.SetInteger("moveType", 1);
         }
         pre_animx = anim_x;
