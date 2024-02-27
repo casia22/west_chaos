@@ -46,6 +46,79 @@
     <ImplicitlyExpandNETStandardFacades>false</ImplicitlyExpandNETStandardFacades>
     <ImplicitlyExpandDesignTimeFacades>false</ImplicitlyExpandDesignTimeFacades>
   </PropertyGroup>
+  <PropertyGroup>
+    <ProjectTypeGuids>{E097FAD1-6243-4DAD-9C02-E9B9EFC3FFC1};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <UnityProjectGenerator>Package</UnityProjectGenerator>
+    <UnityProjectGeneratorVersion>2.0.18</UnityProjectGeneratorVersion>
+    <UnityProjectType>Game:1</UnityProjectType>
+    <UnityBuildTarget>StandaloneWindows64:19</UnityBuildTarget>
+    <UnityVersion>2020.3.48f1</UnityVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Assets\Scripts\General.cs" />
+    <Compile Include="Assets\Scripts\new\movements\HealthCtrl.cs" />
+    <Compile Include="Assets\Scripts\new\scene_control\PathFinderCtrl.cs" />
+    <Compile Include="Assets\Scripts\npc\DeathByBullet.cs" />
+    <Compile Include="Assets\Scripts\GUI\GUIManager.cs" />
+    <Compile Include="Assets\Scripts\mm.cs" />
+    <Compile Include="Assets\Scripts\Ending\EndingManager.cs" />
+    <Compile Include="Assets\Scripts\dialog_ctrl.cs" />
+    <Compile Include="Assets\Scripts\new\room_person\Speaker.cs" />
+    <Compile Include="Assets\Scripts\new\scene_control\SwitchScene.cs" />
+    <Compile Include="Assets\Scripts\object\BulletDestroyOnSlow.cs" />
+    <Compile Include="Assets\Scripts\object\SelfDestroy.cs" />
+    <Compile Include="Assets\Scripts\new\movements\Anchor.cs" />
+    <Compile Include="Assets\Scripts\new\GodsHand.cs" />
+    <Compile Include="Assets\Scripts\new\movements\AttackByClick.cs" />
+    <Compile Include="Assets\Scripts\new\movements\AttackCtrl.cs" />
+    <Compile Include="Assets\Scripts\new\room_person\ChatRoom.cs" />
+    <Compile Include="Assets\Scripts\object\test.cs" />
+    <Compile Include="Assets\Scripts\player_input\PlayerSpeachInput.cs" />
+    <Compile Include="Assets\Scripts\new\scene_control\DrownOld_ShowNew.cs" />
+    <Compile Include="Assets\Scripts\runServer.cs" />
+    <Compile Include="Assets\Scripts\object\ObjectHit.cs" />
+    <Compile Include="Assets\Scripts\new\scene_control\GameStart.cs" />
+    <Compile Include="Assets\Scripts\Ending\Ending.cs" />
+    <Compile Include="Assets\Scripts\object\SimpleInfo.cs" />
+    <Compile Include="Assets\Scripts\player_input\PlayerKey.cs" />
+    <Compile Include="Assets\Scripts\new\UDP.cs" />
+    <Compile Include="Assets\Scripts\PlayerControl.cs" />
+    <Compile Include="Assets\Scripts\new\movements\ActionControl.cs" />
+    <Compile Include="Assets\Scripts\new\room_person\Observer.cs" />
+    <Compile Include="Assets\Scripts\new\movements\SeekerCtrl.cs" />
+    <Compile Include="Assets\Scripts\object\ObjDictInfo.cs" />
+    <Compile Include="Assets\Scripts\TalkButton.cs" />
+    <Compile Include="Assets\Scripts\new\room_person\RoomMaker.cs" />
+    <Compile Include="Assets\Scripts\new\room_person\PlayerSpeaker.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Overlay.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap.shader" />
+    <None Include="Assets\Resources\modern_interiors\IMPORT MANUAL.txt" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMPro_Mobile.cginc" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF SSD.shader" />
+    <None Include="Assets\Resources\modern_interiors\COLLISSION PLUGINS.txt" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface-Mobile.shader" />
+    <None Include="Assets\Character\traveller\public-license.txt" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface.shader" />
+    <None Include="Assets\TextMesh Pro\Sprites\EmojiOne Attribution.txt" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Custom-Atlas.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile SSD.shader" />
+    <None Include="Assets\TextMesh Pro\Resources\LineBreaking Leading Characters.txt" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMPro_Properties.cginc" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMPro_Surface.cginc" />
+    <None Include="Assets\Character\traveller\nfo.txt" />
+    <None Include="Assets\Resources\bar\tavern\README.txt" />
+    <None Include="Assets\TextMesh Pro\Resources\LineBreaking Following Characters.txt" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Masking.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF Overlay.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Mobile.shader" />
+    <None Include="Assets\TextMesh Pro\Fonts\LiberationSans - OFL.txt" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_Sprite.shader" />
+  </ItemGroup>
   <ItemGroup>
      <Compile Include="Assets\Scripts\General.cs" />
      <Compile Include="Assets\Scripts\new\movements\HealthCtrl.cs" />
@@ -822,6 +895,7 @@
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="GenerateTargetFrameworkMonikerAttribute" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
        Other similar extension points exist, see Microsoft.Common.targets.
   <Target Name="BeforeBuild">
