@@ -11,7 +11,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{8F26F73E-3D08-4025-B068-A5F96900A158}</ProjectGuid>
+    <ProjectGuid>{B8ABFB8E-1696-7CE6-170F-1592CA796FB6}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.2D.IK.Editor</AssemblyName>
@@ -288,22 +288,22 @@
  <HintPath>/Applications/Unity/Hub/Editor/2020.3.48f1/Unity.app/Contents/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll</HintPath>
  </Reference>
  <Reference Include="Unity.Plastic.Newtonsoft.Json">
- <HintPath>/Users/linsir/Downloads/THU/CogniMatrix/WestChaos/Library/PackageCache/com.unity.collab-proxy@2.0.4/Lib/Editor/PlasticSCM/Unity.Plastic.Newtonsoft.Json.dll</HintPath>
+ <HintPath>/Users/linsir/Files/THU/CogniMatrix/Demo/west_chaos/Library/PackageCache/com.unity.collab-proxy@2.0.4/Lib/Editor/PlasticSCM/Unity.Plastic.Newtonsoft.Json.dll</HintPath>
  </Reference>
  <Reference Include="Unity.Plastic.Antlr3.Runtime">
- <HintPath>/Users/linsir/Downloads/THU/CogniMatrix/WestChaos/Library/PackageCache/com.unity.collab-proxy@2.0.4/Lib/Editor/PlasticSCM/Unity.Plastic.Antlr3.Runtime.dll</HintPath>
+ <HintPath>/Users/linsir/Files/THU/CogniMatrix/Demo/west_chaos/Library/PackageCache/com.unity.collab-proxy@2.0.4/Lib/Editor/PlasticSCM/Unity.Plastic.Antlr3.Runtime.dll</HintPath>
  </Reference>
  <Reference Include="unityplastic">
- <HintPath>/Users/linsir/Downloads/THU/CogniMatrix/WestChaos/Library/PackageCache/com.unity.collab-proxy@2.0.4/Lib/Editor/PlasticSCM/unityplastic.dll</HintPath>
+ <HintPath>/Users/linsir/Files/THU/CogniMatrix/Demo/west_chaos/Library/PackageCache/com.unity.collab-proxy@2.0.4/Lib/Editor/PlasticSCM/unityplastic.dll</HintPath>
  </Reference>
  <Reference Include="Pathfinding.Ionic.Zip.Reduced">
- <HintPath>/Users/linsir/Downloads/THU/CogniMatrix/WestChaos/Assets/AstarPathfindingProject/Plugins/DotNetZip/Pathfinding.Ionic.Zip.Reduced.dll</HintPath>
+ <HintPath>/Users/linsir/Files/THU/CogniMatrix/Demo/west_chaos/Assets/AstarPathfindingProject/Plugins/DotNetZip/Pathfinding.Ionic.Zip.Reduced.dll</HintPath>
  </Reference>
  <Reference Include="log4netPlastic">
- <HintPath>/Users/linsir/Downloads/THU/CogniMatrix/WestChaos/Library/PackageCache/com.unity.collab-proxy@2.0.4/Lib/Editor/PlasticSCM/log4netPlastic.dll</HintPath>
+ <HintPath>/Users/linsir/Files/THU/CogniMatrix/Demo/west_chaos/Library/PackageCache/com.unity.collab-proxy@2.0.4/Lib/Editor/PlasticSCM/log4netPlastic.dll</HintPath>
  </Reference>
  <Reference Include="nunit.framework">
- <HintPath>/Users/linsir/Downloads/THU/CogniMatrix/WestChaos/Library/PackageCache/com.unity.ext.nunit@1.0.6/net35/unity-custom/nunit.framework.dll</HintPath>
+ <HintPath>/Users/linsir/Files/THU/CogniMatrix/Demo/west_chaos/Library/PackageCache/com.unity.ext.nunit@1.0.6/net35/unity-custom/nunit.framework.dll</HintPath>
  </Reference>
  <Reference Include="mscorlib">
  <HintPath>/Applications/Unity/Hub/Editor/2020.3.48f1/Unity.app/Contents/MonoBleedingEdge/lib/mono/4.7.1-api/mscorlib.dll</HintPath>
@@ -656,52 +656,52 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Unity.InternalAPIEditorBridge.001.csproj">
-      <Project>{4106DD2E-8E7D-B45E-2CFE-3AC37CD872A3}</Project>
+      <Project>{BCB327AD-DAD5-FC2D-689A-FA187A505563}</Project>
       <Name>Unity.InternalAPIEditorBridge.001</Name>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
     </ProjectReference>
     <ProjectReference Include="Unity.InternalAPIEngineBridge.001.csproj">
-      <Project>{47E9CF12-F12E-A422-BA91-2467BD97735A}</Project>
+      <Project>{E6E129AD-A570-1DB1-EB90-7459729D83E1}</Project>
       <Name>Unity.InternalAPIEngineBridge.001</Name>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
     </ProjectReference>
     <ProjectReference Include="Unity.2D.Common.Editor.csproj">
-      <Project>{DAEA39EB-4A4B-FA5C-EC57-9B38A75BC89B}</Project>
+      <Project>{A9DF7DF9-F2E5-F52D-4A91-C83775806C62}</Project>
       <Name>Unity.2D.Common.Editor</Name>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
     </ProjectReference>
     <ProjectReference Include="Unity.2D.Common.Runtime.csproj">
-      <Project>{47230A0B-2E32-E9B9-5AB4-52C546312756}</Project>
+      <Project>{52CFB6B9-4C8D-B572-4A9D-55633F8A8B8D}</Project>
       <Name>Unity.2D.Common.Runtime</Name>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
     </ProjectReference>
     <ProjectReference Include="Unity.2D.IK.Runtime.csproj">
-      <Project>{03D8A014-F56A-681E-4F80-D5DE288ED49F}</Project>
+      <Project>{B580E8FA-4FFA-5453-E183-55116CC59903}</Project>
       <Name>Unity.2D.IK.Runtime</Name>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
     </ProjectReference>
     <ProjectReference Include="Unity.2D.Animation.Editor.csproj">
-      <Project>{222F6544-CF23-FA03-2B40-FD6193773C43}</Project>
+      <Project>{B8AECEDE-13D7-B5EC-1A8F-6436A7213252}</Project>
       <Name>Unity.2D.Animation.Editor</Name>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
     </ProjectReference>
     <ProjectReference Include="UnityEditor.UI.csproj">
-      <Project>{F093CDE8-B276-E002-EAB4-430D5DBD87E2}</Project>
+      <Project>{B30FACE6-9A44-9912-0AA5-743B98CE36B8}</Project>
       <Name>UnityEditor.UI</Name>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.UI.csproj">
-      <Project>{7CD3AA42-E1D6-04F0-E5C5-14410890463F}</Project>
+      <Project>{C30FD00E-03CC-CE69-1F9E-7DFF164943C5}</Project>
       <Name>UnityEngine.UI</Name>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.TestRunner.csproj">
-      <Project>{22E31262-FE14-C977-6AB7-CC746C300935}</Project>
+      <Project>{4C7212BD-3582-89EB-BCF5-AA52D377333B}</Project>
       <Name>UnityEngine.TestRunner</Name>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
     </ProjectReference>
     <ProjectReference Include="UnityEditor.TestRunner.csproj">
-      <Project>{843FE073-8B86-A568-2CEE-FF1C2688FC75}</Project>
+      <Project>{D4853039-E182-29DE-3C41-D76441313CD7}</Project>
       <Name>UnityEditor.TestRunner</Name>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
     </ProjectReference>
