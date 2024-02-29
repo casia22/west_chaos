@@ -7,6 +7,7 @@ public class AttackByClick : MonoBehaviour
     public GameObject bulletPrefab; // 子弹预制体
     public float bulletSpeed = 10f; // 子弹速度
     public AudioSource shotSound; // 出厂音效
+    public Animator anim;
     PlayerKey plk;
 
     private void Awake()
@@ -22,12 +23,27 @@ public class AttackByClick : MonoBehaviour
             // 获取鼠标位置
             Vector3 mousePosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
             mousePosition.z = 0f;
-
-            // 创建子弹
-            GameObject bullet = Instantiate(bulletPrefab, transform.position, Quaternion.identity);
-
+            
             // 计算子弹方向
             Vector3 direction = (mousePosition - transform.position).normalized;
+            if (direction.y < direction.x && direction.y > -direction.x)
+            {
+                anim.SetTrigger("attack_right"); Debug.Log("attack_right");
+            }
+            if (direction.y > direction.x && direction.y < -direction.x)
+            {
+                anim.SetTrigger("attack_left"); Debug.Log("attack_left");
+            }
+            if (direction.y < direction.x && direction.y < -direction.x)
+            {
+                anim.SetTrigger("attack_front"); Debug.Log("attack_front");
+            }
+            if (direction.y > direction.x && direction.y > -direction.x)
+            {
+                anim.SetTrigger("attack_back"); Debug.Log("attack_back");
+            }
+            // 创建子弹
+            GameObject bullet = Instantiate(bulletPrefab, transform.position + direction, Quaternion.identity);
 
             Rigidbody2D bulletRb = bullet.GetComponent<Rigidbody2D>();
             // 设置子弹速度和方向
@@ -38,7 +54,7 @@ public class AttackByClick : MonoBehaviour
             bulletRb.rotation = angle - 90f;
             
             // 播放射击音效// 声音不可以停止
-            shotSound.Play();
+            if(shotSound) shotSound.Play();
         }
         
     }

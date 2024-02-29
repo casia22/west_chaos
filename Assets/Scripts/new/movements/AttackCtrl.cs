@@ -62,7 +62,7 @@ public class AttackCtrl : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.K) || Input.GetMouseButtonDown(0))
             {
                 Debug.Log("Íæ¼Ò¹¥»÷");
-                anim.SetTrigger(animation_name);
+                //anim.SetTrigger(animation_name);
             }
         }
         else if(speaker) //¶ÁÈ¡speaker
@@ -72,7 +72,7 @@ public class AttackCtrl : MonoBehaviour
                 if(speaker.action == "attack" || speaker.action == "¹¥»÷")
                 {
                     targetObj = GameObject.Find(speaker.actionObject);
-                    anim.SetTrigger(animation_name);
+                    //anim.SetTrigger(animation_name);
                 }
             }
             speaker_pre_action = speaker.action;
