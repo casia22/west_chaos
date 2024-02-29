@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using Pathfinding;
 
 
 public class DeathByBullet : MonoBehaviour
@@ -13,6 +14,7 @@ public class DeathByBullet : MonoBehaviour
     // get animation sub component
     public GameObject NPCSprite;
     // 如果没有初始化GUIManager则自动获取
+    public AIPath aipath;
     void Awake()
     {
         if (guiManager == null)
@@ -21,6 +23,7 @@ public class DeathByBullet : MonoBehaviour
         }
         // 获取总NPC数量
         guiManager.totalNPCCount++;
+        if (!aipath) aipath = gameObject.GetComponent<AIPath>();
     }
     
     // 检测碰撞 如果遇到碰撞则自身Destroy
@@ -57,6 +60,7 @@ public class DeathByBullet : MonoBehaviour
                 Destroy(GetComponent<PlayerControl>());
                 
                 isDead = true;
+                aipath.isStopped = true;
                 // Add death count
                 guiManager.deathCount++;
             }

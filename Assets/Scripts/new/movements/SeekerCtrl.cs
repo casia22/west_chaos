@@ -35,7 +35,7 @@ public class SeekerCtrl : MonoBehaviour
         if (speaker.action != "对话" && speaker.action != "chat" && getHit)//被碰
         {
             //getHit = Slow_Trans2D(2f, -(vect + transform.right));
-            getHit = Slow_Rotate2D(turn_axis, 60f, 0.6f);//若还没移动完则
+            getHit = Slow_Rotate2D(turn_axis, 60f, 0.6f);//若还没移动完则继续
         }
         if (speaker.flag_GetAction)
         {
