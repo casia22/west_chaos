@@ -10,6 +10,7 @@ TagManager:
   - human
   - Undefined
   - bullet
+  - location
   layers:
   - Default
   - TransparentFX

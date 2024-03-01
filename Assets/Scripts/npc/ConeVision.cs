@@ -25,7 +25,12 @@ public class ConeVision : MonoBehaviour
 
     private void Start()
     {
-        if (anim == null) anim = GetComponent<Animator>();
+        // 如果没有animator就从父组件中获取
+        //获取父组件中的Animator组件
+        Animator parentAnim = transform.parent.GetComponent<Animator>();
+        
+        
+        //if (anim == null) anim = GetComponent<Animator>();
         
     }
 
@@ -47,8 +52,13 @@ public class ConeVision : MonoBehaviour
                     {
                         Debug.DrawLine(transform.position, target.transform.position, Color.red);
                     }
-                    // 将目标名称添加到列表中
-                    targetsInSight.Add(target.gameObject.name);
+                    // 读取对象的tag并将目标名称添加到列表中，例： obj:物品名  person:人名
+                    // 读取tag
+                    string tag = target.gameObject.tag;
+                    // 添加到列表
+                    targetsInSight.Add(tag + ":" + target.gameObject.name);
+                    
+                    //targetsInSight.Add(target.gameObject.name);
                     // 去重
                     targetsInSight = new List<string>(new HashSet<string>(targetsInSight));
                     

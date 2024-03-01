@@ -4,55 +4,98 @@ using UnityEngine;
 
 public class Observer : MonoBehaviour
 {
-    [Tooltip("The speaker component. Auto search if it is empty.")]
-    public Speaker speaker;
-    [Tooltip("The observation will get the scene nearest")]
-    public string sceneTag = "scene";
-    [Tooltip("Observer can only see objects with these tags.")]
-    public List<string> agentTags;
-    public List<string> itemTags;
-    public List<string> locationTags;
-    private Transform topParentTrans;
-
+    [Tooltip("The speaker component. Auto search if it is empty.")] // 提示信息，用于Unity编辑器中显示
+    public Speaker speaker; // Speaker组件的引用，用于处理观察到的数据
+    [Tooltip("The observation will get the scene nearest")] // 提示信息
+    public string sceneTag = "scene"; // 用于识别场景对象的标签
+    [Tooltip("Observer can only see objects with these tags.")] // 提示信息
+    public List<string> agentTags; // 观察者可以观察的代理对象标签列表
+    public List<string> itemTags; // 观察者可以观察的物品标签列表
+    public List<string> locationTags; // 观察者可以观察的位置标签列表
+    private Transform topParentTrans; // 顶级父对象的Transform组件引用
+    public ConeVision coneVision; // 视野范围组件的引用
+    
+    
+    
     private void Start()
-    {
-        topParentTrans = transform.root;
+    {   // 获取本NPC的名字
+        topParentTrans = transform.root; // 获取当前对象的最顶层父对象
         if (speaker == null)
         {
+            // 如果没有手动指定speaker组件，自动在顶层父对象中查找
             speaker = General.SearchChildComponent<Speaker>(topParentTrans);
         }
-        GetCurrentScene();
+        GetCurrentScene(); // 调用方法获取当前最近的场景对象
+        
+        
     }
 
     void GetCurrentScene()
     {
-        GameObject[] scs = GameObject.FindGameObjectsWithTag(sceneTag);
-        float min_distance = -1f;
-        foreach (GameObject sc in scs)
+        GameObject[] scs = GameObject.FindGameObjectsWithTag(sceneTag); // 根据sceneTag查找所有场景对象
+        float min_distance = -1f; // 初始化最小距离
+        foreach (GameObject sc in scs) // 遍历所有找到的场景对象
         {
-            float distance = Vector3.Distance(sc.transform.position, transform.position);
-            if (min_distance < 0f || min_distance > distance)
+            float distance = Vector3.Distance(sc.transform.position, transform.position); // 计算当前Observer与场景对象的距离
+            if (min_distance < 0f || min_distance > distance) // 如果是第一个对象或找到了更近的对象
             {
-                min_distance = distance;
-                speaker.scene = sc.name;
+                min_distance = distance; // 更新最小距离
+                speaker.scene = sc.name; // 将最近的场景对象名称赋给speaker的scene属性
             }
         }
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
+    // private void OnTriggerEnter2D(Collider2D other)
+    // {
+    //     // 当其他Collider2D对象进入这个触发器
+    //     if (!other.transform.IsChildOf(topParentTrans)) // 如果进入的对象不是顶级父对象的子对象
+    //     {
+    //         // 根据对象的标签分类处理，并添加到相应的观察列表中
+    //         if (agentTags.Contains(other.gameObject.tag)) speaker.observation.people.Add(other.gameObject.name);
+    //         else if (itemTags.Contains(other.gameObject.tag)) speaker.observation.items.Add(other.gameObject.name);
+    //         else if (locationTags.Contains(other.gameObject.tag)) speaker.observation.locations.Add(other.gameObject.name);
+    //     }
+    //     
+    // }
+    // private void OnTriggerExit2D(Collider2D other)
+    // {
+    //     // 当其他Collider2D对象离开这个触发器
+    //     // 根据对象的标签分类处理，并从相应的观察列表中移除
+    //     if (agentTags.Contains(other.gameObject.tag)) speaker.observation.people.Remove(other.gameObject.name);
+    //     else if (itemTags.Contains(other.gameObject.tag)) speaker.observation.items.Remove(other.gameObject.name);
+    //     else if (locationTags.Contains(other.gameObject.tag)) speaker.observation.locations.Remove(other.gameObject.name);
+    // }
+    // 每隔一段时间调用一次
+    private void FixedUpdate()
     {
-        if (!other.transform.IsChildOf(topParentTrans))
+        // 根据射线观察周围的物体，获得观察列表(包含自身tag)
+        List<string> targetsInSight = coneVision.targetsInSight;
+        // 按照tag对观察列表进行分类
+        // 将观察列表分为人物、物品、位置三个部分
+        List<string> personInSight = new List<string>();
+        List<string> itemInSight = new List<string>();
+        List<string> locationInSight = new List<string>();
+        // 遍历观察列表
+        foreach (string targetName in targetsInSight)
         {
-            if (agentTags.Contains(other.gameObject.tag)) speaker.observation.people.Add(other.gameObject.name);
-            else if (itemTags.Contains(other.gameObject.tag)) speaker.observation.items.Add(other.gameObject.name);
-            else if (itemTags.Contains(other.gameObject.tag)) speaker.observation.locations.Add(other.gameObject.name);
+            // 根据tag分类
+            if (agentTags.Contains(targetName.Split(':')[0])) personInSight.Add(targetName.Split(':')[1]);
+            else if (itemTags.Contains(targetName.Split(':')[0])) itemInSight.Add(targetName.Split(':')[1]);
+            else if (locationTags.Contains(targetName.Split(':')[0])) locationInSight.Add(targetName.Split(':')[1]);
+        }
+        // 去重
+        personInSight = new List<string>(new HashSet<string>(personInSight));
+        itemInSight = new List<string>(new HashSet<string>(itemInSight));
+        locationInSight = new List<string>(new HashSet<string>(locationInSight));
+        //如果personInSight仅仅长度为1，那么清空
+        if (personInSight.Count == 1)
+        {
+            personInSight.Clear();
         }
         
-    }
-    private void OnTriggerExit2D(Collider2D other)
-    {
-        if (agentTags.Contains(other.gameObject.tag)) speaker.observation.people.Remove(other.gameObject.name);
-        else if (itemTags.Contains(other.gameObject.tag)) speaker.observation.items.Remove(other.gameObject.name);
-        else if (itemTags.Contains(other.gameObject.tag)) speaker.observation.locations.Remove(other.gameObject.name);
+        // 更新观察列表
+        speaker.observation.people = personInSight;
+        speaker.observation.items = itemInSight;
+        speaker.observation.locations = locationInSight;
     }
 }
