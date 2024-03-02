@@ -60,7 +60,7 @@ public class Speaker : MonoBehaviour
     public string actionStatus;//动作完成状态: nothing to do, acting, fail, done
     [DisplayOnly]
     public string actionFeedback;//动作完成反馈(原因)
-
+    public AudioSource bubbleSound; // 气泡声音的AudioSource组件引用
 
     private bool pre_wanaChat;
     private string pre_action;
@@ -84,7 +84,13 @@ public class Speaker : MonoBehaviour
     {
         onSpeaking = false;
     }
-
+    void PlayBubbleSound()
+    {
+        if (bubbleSound != null)
+        {
+            bubbleSound.Play(); // 播放绑定的气泡声音
+        }
+    }
     private void Update()
     {
         this.convID = this.location; //temp
@@ -92,8 +98,9 @@ public class Speaker : MonoBehaviour
         if ((pre_action != action) || (pre_object != actionObject) || (pre_args != actionArgs)) flag_GetAction = true;//手工修改时
         else flag_GetAction = false;
         //if (wanaChat && pre_wanaChat != wanaChat && room) room.delayed_request(0f); //向房间发送一个启动对话包//先不考虑这个旁听后又插话的情况。可能后面专门放一个函数
-        if (tx.text != preWords)
+        if (tx.text != preWords) // 当文字发生修改的时候
         {
+            PlayBubbleSound();  // 播放气泡声音
             CancelInvoke("close_speaking_state");
             Invoke("close_speaking_state", 2f);
         }
