@@ -3,8 +3,8 @@ using System.Collections.Generic; // 用于使用List
 
 public class ConeVision : MonoBehaviour
 {
-    public float visionRange = 5f;
-    public float visionAngle = 45f;
+    public float visionRange = 15f;
+    public float visionAngle = 185f;
     public bool isShowingRay = false;
     public LayerMask targetLayer; // 设置目标层，只检测这一层的对象
     public Animator anim; // 用于获取当前的NPC朝向
