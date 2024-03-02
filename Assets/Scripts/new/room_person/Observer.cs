@@ -69,7 +69,7 @@ public class Observer : MonoBehaviour
     private void FixedUpdate()
     {
         // 根据射线观察周围的物体，获得观察列表(包含自身tag)
-        List<string> targetsInSight = coneVision.targetsInSight;
+        List<string> targetsInSight = new List<string>(coneVision.targetsInSight);
         // 按照tag对观察列表进行分类
         // 将观察列表分为人物、物品、位置三个部分
         List<string> personInSight = new List<string>();
