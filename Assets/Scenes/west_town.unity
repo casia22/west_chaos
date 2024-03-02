@@ -1901,6 +1901,18 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 0.41960788
       objectReference: {fileID: 0}
+    - target: {fileID: 311100458856681441, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 311100458856681441, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1920
+      objectReference: {fileID: 0}
+    - target: {fileID: 311100458856681441, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 1080
+      objectReference: {fileID: 0}
     - target: {fileID: 617649280974119685, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: m_Color.b
       value: 0.3372549
@@ -1928,6 +1940,26 @@ PrefabInstance:
     - target: {fileID: 1106367224367165357, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: m_SortingOrder
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1842487465332655440, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 9.892982
+      objectReference: {fileID: 0}
+    - target: {fileID: 1842487465332655440, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.6732054
+      objectReference: {fileID: 0}
+    - target: {fileID: 1842487465332655440, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.4240047
+      objectReference: {fileID: 0}
+    - target: {fileID: 1842487465332655440, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 38
+      objectReference: {fileID: 0}
+    - target: {fileID: 1842487465332655440, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -421
       objectReference: {fileID: 0}
     - target: {fileID: 2189490114474783795, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: m_Color.b
@@ -23672,7 +23704,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e7386969de764389bb432d5f23e1127, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  visionRange: 45
+  visionRange: 15
   visionAngle: 185
   isShowingRay: 1
   targetLayer:
@@ -23680,7 +23712,7 @@ MonoBehaviour:
     m_Bits: 1
   anim: {fileID: 862662547}
   direction: {x: 0, y: 0}
-  targetsInSight: []
+  detectionInterval: 1
 --- !u!1001 &657861157
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -34983,15 +35015,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e7386969de764389bb432d5f23e1127, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  visionRange: 20
-  visionAngle: 90
+  visionRange: 15
+  visionAngle: 185
   isShowingRay: 1
   targetLayer:
     serializedVersion: 2
     m_Bits: 1
   anim: {fileID: 2068096373}
   direction: {x: 0, y: 0}
-  targetsInSight: []
+  detectionInterval: 1
 --- !u!4 &1157140509 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2832616096028218085, guid: 006b6611cd679499187d95a90acf524a, type: 3}
@@ -36039,7 +36071,7 @@ MonoBehaviour:
     m_Bits: 1
   anim: {fileID: 582093867}
   direction: {x: 0, y: 0}
-  targetsInSight: []
+  detectionInterval: 1
 --- !u!1 &1222181456
 GameObject:
   m_ObjectHideFlags: 0
@@ -36310,15 +36342,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e7386969de764389bb432d5f23e1127, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  visionRange: 45
+  visionRange: 15
   visionAngle: 185
-  isShowingRay: 0
+  isShowingRay: 1
   targetLayer:
     serializedVersion: 2
     m_Bits: 4294967295
   anim: {fileID: 1302203614}
   direction: {x: 0, y: 0}
-  targetsInSight: []
+  detectionInterval: 1
 --- !u!1 &1245394641
 GameObject:
   m_ObjectHideFlags: 0
@@ -37218,7 +37250,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e7386969de764389bb432d5f23e1127, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  visionRange: 45
+  visionRange: 15
   visionAngle: 185
   isShowingRay: 1
   targetLayer:
@@ -37226,7 +37258,7 @@ MonoBehaviour:
     m_Bits: 4294967295
   anim: {fileID: 1462083975}
   direction: {x: 0, y: 0}
-  targetsInSight: []
+  detectionInterval: 1
 --- !u!1 &1298122991
 GameObject:
   m_ObjectHideFlags: 0
@@ -119642,7 +119674,7 @@ MonoBehaviour:
     m_Bits: 1
   anim: {fileID: 673325534}
   direction: {x: 0, y: 0}
-  targetsInSight: []
+  detectionInterval: 1
 --- !u!1 &1502486775
 GameObject:
   m_ObjectHideFlags: 0
@@ -120622,7 +120654,7 @@ MonoBehaviour:
     m_Bits: 1
   anim: {fileID: 728657167}
   direction: {x: 0, y: 0}
-  targetsInSight: []
+  detectionInterval: 1
 --- !u!4 &1607168132 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5196652896156629610, guid: 334804661a7674c8c988737ad6679769, type: 3}
@@ -122220,7 +122252,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e7386969de764389bb432d5f23e1127, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  visionRange: 35
+  visionRange: 15
   visionAngle: 185
   isShowingRay: 1
   targetLayer:
@@ -122228,7 +122260,7 @@ MonoBehaviour:
     m_Bits: 1
   anim: {fileID: 1537406032}
   direction: {x: 0, y: 0}
-  targetsInSight: []
+  detectionInterval: 1
 --- !u!1 &1754098122
 GameObject:
   m_ObjectHideFlags: 0
