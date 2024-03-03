@@ -11,6 +11,9 @@ TagManager:
   - Undefined
   - bullet
   - location
+  - wood_floor
+  - sand_floor
+  - stone_floor
   layers:
   - Default
   - TransparentFX
