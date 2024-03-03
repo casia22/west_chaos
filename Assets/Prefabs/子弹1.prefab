@@ -245,3 +245,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6a7ef549ca00b4a79bb2a22e85142f88, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  shotSoundClip: {fileID: 8300000, guid: 0e11dc3f265504103baadc2796558242, type: 3}
+  turnSoundsClip:
+  - {fileID: 8300000, guid: 4567840200563477c8f61e7ae0364991, type: 3}
+  - {fileID: 8300000, guid: bc739522550c04dadb354b9031f7c94f, type: 3}
+  - {fileID: 8300000, guid: 0ec4e9ce9b602464b8c246e9ae3db9c2, type: 3}
+  - {fileID: 8300000, guid: 1b2e604ea7daf4aa999c992858a04447, type: 3}
+  - {fileID: 8300000, guid: 10e43664920f043599e1361d6c35e596, type: 3}
+  - {fileID: 8300000, guid: b0b8c5426a8f940609592bd5fd29e4c0, type: 3}
+  - {fileID: 8300000, guid: c1495db20e60a46a69f17d417ee4246b, type: 3}
+  - {fileID: 8300000, guid: 7e49381719ad54c44bb2bf9656c2fad8, type: 3}
+  turnSoundVolume: 0.44
+  shotSoundVolume: 1
