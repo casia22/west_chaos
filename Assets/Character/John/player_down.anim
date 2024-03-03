@@ -7,7 +7,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: player_down
-  serializedVersion: 7
+  serializedVersion: 6
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -26,7 +26,7 @@ AnimationClip:
     - time: 0.16666667
       value: {fileID: 6607443041776429209, guid: 95ceed95df7e1445cb37fbd0e1d9dd6a, type: 3}
     - time: 0.25
-      value: {fileID: 5986536202865933769, guid: 95ceed95df7e1445cb37fbd0e1d9dd6a, type: 3}
+      value: {fileID: -5051896569583448071, guid: 95ceed95df7e1445cb37fbd0e1d9dd6a, type: 3}
     - time: 0.33333334
       value: {fileID: 1768790011513719283, guid: 95ceed95df7e1445cb37fbd0e1d9dd6a, type: 3}
     - time: 0.41666666
@@ -61,7 +61,7 @@ AnimationClip:
     - {fileID: -5051896569583448071, guid: 95ceed95df7e1445cb37fbd0e1d9dd6a, type: 3}
     - {fileID: 8385675439987269202, guid: 95ceed95df7e1445cb37fbd0e1d9dd6a, type: 3}
     - {fileID: 6607443041776429209, guid: 95ceed95df7e1445cb37fbd0e1d9dd6a, type: 3}
-    - {fileID: 5986536202865933769, guid: 95ceed95df7e1445cb37fbd0e1d9dd6a, type: 3}
+    - {fileID: -5051896569583448071, guid: 95ceed95df7e1445cb37fbd0e1d9dd6a, type: 3}
     - {fileID: 1768790011513719283, guid: 95ceed95df7e1445cb37fbd0e1d9dd6a, type: 3}
     - {fileID: 8599618858986939050, guid: 95ceed95df7e1445cb37fbd0e1d9dd6a, type: 3}
     - {fileID: 4656768021040582893, guid: 95ceed95df7e1445cb37fbd0e1d9dd6a, type: 3}
@@ -92,4 +92,18 @@ AnimationClip:
   m_EulerEditorCurves: []
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
-  m_Events: []
+  m_Events:
+  - time: 0.25
+    functionName: PlayFootstepSound
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 0.6666667
+    functionName: PlayFootstepSound
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0

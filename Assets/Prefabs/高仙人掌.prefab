@@ -220,7 +220,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 38d87947630ac4648b2050f2d65c876b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  hitSound: {fileID: -778798048011311764, guid: d63e08652bb00463cb22a9096240778e, type: 3}
+  hitSound: {fileID: -4504314907337421466}
 --- !u!61 &8716483334164787723
 BoxCollider2D:
   m_ObjectHideFlags: 0

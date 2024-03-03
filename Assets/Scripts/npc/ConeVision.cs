@@ -25,7 +25,8 @@ public class ConeVision : MonoBehaviour
             // 处理targetsInSight列表，例如打印出来
             foreach (string targetName in targetsInSight)
             {
-                Debug.Log(targetName);
+                break;
+                // Debug.Log(targetName);
             }
         }
     }
