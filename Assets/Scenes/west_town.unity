@@ -140962,6 +140962,10 @@ PrefabInstance:
       propertyPath: bubbleSound
       value: 
       objectReference: {fileID: 8280388511216845712}
+    - target: {fileID: 1880399404727187104, guid: 3cb69eaaf2a294f2f9ed37f93e97d569, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1880399405304843526, guid: 3cb69eaaf2a294f2f9ed37f93e97d569, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -141017,6 +141021,10 @@ PrefabInstance:
     - target: {fileID: 1880399405437817275, guid: 3cb69eaaf2a294f2f9ed37f93e97d569, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1880399405730605194, guid: 3cb69eaaf2a294f2f9ed37f93e97d569, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7561926616715296908, guid: 3cb69eaaf2a294f2f9ed37f93e97d569, type: 3}
       propertyPath: guiManager
