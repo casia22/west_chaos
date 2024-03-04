@@ -13,8 +13,8 @@ public class PlayerControl : MonoBehaviour
     public bool isPlayer;
     public Text nameTxt;
     //����ϵͳ
-    public GameObject mybag;
-
+    public Inventory bag;
+    
     bool isBagOpen;
 
     //starting right direction 
@@ -44,7 +44,6 @@ public class PlayerControl : MonoBehaviour
     }
     private void Update()
     {
-        OpenMyBag();
         moveV = new Vector2(0f, 0f);
         if (!plk.isPaused)
         {
@@ -110,22 +109,7 @@ public class PlayerControl : MonoBehaviour
         pre_animy = anim_y;
 
     }
-
-    void OpenMyBag()
-    {
-        if (Input.GetKeyDown(KeyCode.O))
-        {
-            isBagOpen = !isBagOpen;
-            mybag.SetActive(isBagOpen);
-        }
-    }
-/*    float Speed()
-    {        
-        curpos = transform.position;//��ǰ��
-        float _speed = (Vector3.Magnitude(curpos - lastpos) / Time.deltaTime);//����һ�����������ȥ��ǰ֡����ʱ�䡣
-        lastpos = curpos;//�ѵ�ǰ�㱣����һ����
-        return _speed;
-    }*/
+    
 
 
 }

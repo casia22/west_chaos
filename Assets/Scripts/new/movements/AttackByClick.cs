@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.EventSystems;
 
 public class AttackByClick : MonoBehaviour
 {
@@ -18,7 +19,7 @@ public class AttackByClick : MonoBehaviour
     void Update()
     {
         // 更新每帧
-        if (!plk.isPaused && Input.GetMouseButtonDown(0))
+        if (!plk.isPaused && Input.GetMouseButtonDown(0) && !EventSystem.current.IsPointerOverGameObject())
         {
             // 获取鼠标位置
             Vector3 mousePosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);

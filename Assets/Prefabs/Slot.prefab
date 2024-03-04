@@ -197,6 +197,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   originalParent: {fileID: 0}
+  Bag: {fileID: 11400000, guid: 975c026f3a29a472cb449ed3c475d13c, type: 2}
 --- !u!225 &5924147786477244604
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -374,6 +375,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8bddcac42b0ef4dbea4f4bebd660841d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  slotID: 0
   slotItem: {fileID: 0}
   slotImage: {fileID: 1816620995476525999}
   slotCount: {fileID: 3103120322807654127}

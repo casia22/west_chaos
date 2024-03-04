@@ -5,6 +5,7 @@ using UnityEngine.UI;
 
 public class Slot : MonoBehaviour
 {
+    public int slotID;  // 用于标识物品槽的ID
     public Item slotItem;
     public Image slotImage;
     public Text slotCount;
