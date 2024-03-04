@@ -122054,7 +122054,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: 4700f9e90501747158d021b3cfade280, type: 3}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -122064,7 +122064,7 @@ AudioSource:
   Priority: 128
   DopplerLevel: 1
   MinDistance: 1
-  MaxDistance: 500
+  MaxDistance: 30
   Pan2D: 0
   rolloffMode: 0
   BypassEffects: 0
@@ -122099,7 +122099,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0
+      value: 1
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -139465,6 +139465,18 @@ PrefabInstance:
       propertyPath: hitSound
       value: 
       objectReference: {fileID: 91402319}
+    - target: {fileID: 249800056760145406, guid: 7a3c855a4f8d244ca9eaeb0a1ce113f8, type: 3}
+      propertyPath: MaxDistance
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 249800056760145406, guid: 7a3c855a4f8d244ca9eaeb0a1ce113f8, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 249800056760145406, guid: 7a3c855a4f8d244ca9eaeb0a1ce113f8, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8187173237419843577, guid: 7a3c855a4f8d244ca9eaeb0a1ce113f8, type: 3}
       propertyPath: bubbleSound
       value: 
@@ -139770,6 +139782,18 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1708368452338267280, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
+      propertyPath: MaxDistance
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 1708368452338267280, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1708368452338267280, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1708368452338267294, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
       propertyPath: guiManager
       value: 
@@ -139970,6 +139994,18 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2422974833032916821, guid: 7ee1252ff8e0347f9ad05b3c459d2a98, type: 3}
+      propertyPath: MaxDistance
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 2422974833032916821, guid: 7ee1252ff8e0347f9ad05b3c459d2a98, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2422974833032916821, guid: 7ee1252ff8e0347f9ad05b3c459d2a98, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2422974833032916822, guid: 7ee1252ff8e0347f9ad05b3c459d2a98, type: 3}
       propertyPath: hitSound
       value: 
@@ -140186,6 +140222,18 @@ PrefabInstance:
       propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3115729342364178736, guid: ff143b8bb37a54eb0ba34cc2c032de4e, type: 3}
+      propertyPath: MaxDistance
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 3115729342364178736, guid: ff143b8bb37a54eb0ba34cc2c032de4e, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3115729342364178736, guid: ff143b8bb37a54eb0ba34cc2c032de4e, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3115729342364178738, guid: ff143b8bb37a54eb0ba34cc2c032de4e, type: 3}
       propertyPath: guiManager
       value: 
@@ -140275,6 +140323,18 @@ PrefabInstance:
       propertyPath: guiManager
       value: 
       objectReference: {fileID: 1313026310}
+    - target: {fileID: 3965099862972628914, guid: e226f40d7d45a4b28886abcb2286d1c5, type: 3}
+      propertyPath: MaxDistance
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 3965099862972628914, guid: e226f40d7d45a4b28886abcb2286d1c5, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3965099862972628914, guid: e226f40d7d45a4b28886abcb2286d1c5, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3965099862972628915, guid: e226f40d7d45a4b28886abcb2286d1c5, type: 3}
       propertyPath: hitSound
       value: 
@@ -140949,6 +141009,18 @@ PrefabInstance:
       propertyPath: guiManager
       value: 
       objectReference: {fileID: 1313026310}
+    - target: {fileID: 7561926616715296915, guid: 3cb69eaaf2a294f2f9ed37f93e97d569, type: 3}
+      propertyPath: MaxDistance
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 7561926616715296915, guid: 3cb69eaaf2a294f2f9ed37f93e97d569, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7561926616715296915, guid: 3cb69eaaf2a294f2f9ed37f93e97d569, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3cb69eaaf2a294f2f9ed37f93e97d569, type: 3}
 --- !u!1001 &7690093816494047215

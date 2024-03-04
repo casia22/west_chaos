@@ -4,27 +4,54 @@ using UnityEngine;
 
 public class PlayerKey : MonoBehaviour
 {
-    [DisplayOnly]
-    public bool isPaused = false;
-    public GameObject dialogObj;
+    public GameObject dialogObj; // 聊天框对象
+    public bool isPaused = false; // 聊天框是否激活的标志
+    private bool isPressing = false; // 是否正在按下E键
+    private float timePressedStart = 0; // 开始按下E键的时间
+    public float longPressDuration = 1.0f; // 定义长按的时间阈值，可以根据需要调整
 
     void Update()
     {
-        // 如果已经按下E键，暂停输入
-        if (Input.GetKeyDown(KeyCode.E) && !isPaused)
+        // 如果E键被按下且当前未在计时（即未按下E键）
+        if (Input.GetKeyDown(KeyCode.E))
         {
-            isPaused = true;
-            // 在这里可以执行暂停输入的逻辑
-            Debug.Log("Input paused.");
-            dialogObj.SetActive(true);
+            // 如果聊天框未打开，则打开聊天框
+            if (!isPaused)
+            {
+                isPaused = true;
+                dialogObj.SetActive(true);
+                Debug.Log("Chat opened.");
+            }
+            // 开始计时
+            isPressing = true;
+            timePressedStart = Time.time;
         }
-        // 如果已经按下E键，恢复输入
-        else if (Input.GetKeyDown(KeyCode.E) && isPaused)
+
+        // 如果正在按下E键，并且已经按下了足够长的时间
+        if (isPressing && Time.time - timePressedStart > longPressDuration)
+        {
+            // 检查是否仍然按着E键
+            if (Input.GetKey(KeyCode.E))
+            {
+                // 满足长按条件，关闭聊天框
+                isPaused = false;
+                dialogObj.SetActive(false);
+                Debug.Log("Chat closed after long press.");
+                isPressing = false; // 重置按键状态
+            }
+        }
+
+        // 如果E键被释放，重置按键状态
+        if (Input.GetKeyUp(KeyCode.E))
+        {
+            isPressing = false;
+        }
+        // 如果玩家按下esc键，关闭聊天框
+        if (Input.GetKeyDown(KeyCode.Escape))
         {
             isPaused = false;
-            // 在这里可以执行恢复输入的逻辑
-            Debug.Log("Input resumed.");
             dialogObj.SetActive(false);
+            Debug.Log("Chat closed by esc.");
         }
     }
 }
