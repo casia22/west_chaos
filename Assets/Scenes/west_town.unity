@@ -123459,8 +123459,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fee4d85d93793764783f60b7b911336c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  isPaused: 0
   dialogObj: {fileID: 2063245522}
+  isPaused: 0
+  longPressDuration: 0.23
 --- !u!1 &1495434176 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8280388511262334540, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
@@ -139820,7 +139821,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7303855033291367620, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -7.68
+      value: -0.29
       objectReference: {fileID: 0}
     - target: {fileID: 7303855033291367620, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
       propertyPath: m_LocalPosition.z
@@ -139858,10 +139859,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: "\u5E7D\u7075\u730E\u624BSpecter"
       objectReference: {fileID: 0}
+    - target: {fileID: 7303855033535192565, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7303855034199049773, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
       propertyPath: bubbleSound
       value: 
       objectReference: {fileID: 69144637}
+    - target: {fileID: 7303855034396263391, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9001926086548263967, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 7096588609618359427, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
