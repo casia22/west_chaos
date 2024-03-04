@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   itemName: Pistol
   itemImage: {fileID: -4254059877319897387, guid: 8ca9dc75ab5784c71b58cfeb9224a0bd, type: 3}
-  itemHeld: 1
+  itemHeld: 7
   itemInfo: A default pistol with a shorter range.
   equip: 1

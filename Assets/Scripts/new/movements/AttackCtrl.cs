@@ -1,6 +1,7 @@
-using System.Collections;
+ï»¿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.EventSystems;
 
 public class AttackCtrl : MonoBehaviour
 {
@@ -15,7 +16,7 @@ public class AttackCtrl : MonoBehaviour
     public string animState;
     
     [DisplayOnly]
-    public bool anim_attacking;//¿ÉÄÜ±äprivate
+    public bool anim_attacking;//ï¿½ï¿½ï¿½Ü±ï¿½private
     [DisplayOnly]
     public string speaker_pre_action;
 
@@ -43,7 +44,7 @@ public class AttackCtrl : MonoBehaviour
         finish_an_attack = false;
         if (attackTtigger)
         {
-            Vector3 scale = attackTtigger.transform.lossyScale; //Çø±ðÓÚlocalScale£¬ÕâÊÇ¿¼ÂÇ¸¸ÎïÌåºóµÄ
+            Vector3 scale = attackTtigger.transform.lossyScale; //ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½localScaleï¿½ï¿½ï¿½ï¿½ï¿½Ç¿ï¿½ï¿½Ç¸ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
             attackRadius = attackTtigger.radius* Mathf.Max(scale.x, scale.y, scale.z);
         }
         else attackRadius = 3f;
@@ -57,19 +58,21 @@ public class AttackCtrl : MonoBehaviour
 
     public void Update()
     {
-        if (isPlayer && !plk.isPaused) //Íæ¼Ò¿ØÖÆÇÒÃ»ÔÚ¶Ô»°
+        if (isPlayer && !plk.isPaused) //ï¿½ï¿½Ò¿ï¿½ï¿½ï¿½ï¿½ï¿½Ã»ï¿½Ú¶Ô»ï¿½
         {
             if (Input.GetKeyDown(KeyCode.K) || Input.GetMouseButtonDown(0))
             {
-                Debug.Log("Íæ¼Ò¹¥»÷");
+                // todo tell if the point over the UI
+                if (EventSystem.current.IsPointerOverGameObject()) return;
+                Debug.Log("ï¿½ï¿½Ò¹ï¿½ï¿½ï¿½");
                 //anim.SetTrigger(animation_name);
             }
         }
-        else if(speaker) //¶ÁÈ¡speaker
+        else if(speaker) //ï¿½ï¿½È¡speaker
         {
             if(speaker.flag_GetAction || speaker_pre_action != speaker.action)
             {
-                if(speaker.action == "attack" || speaker.action == "¹¥»÷")
+                if(speaker.action == "attack" || speaker.action == "ï¿½ï¿½ï¿½ï¿½")
                 {
                     targetObj = GameObject.Find(speaker.actionObject);
                     //anim.SetTrigger(animation_name);
@@ -78,12 +81,12 @@ public class AttackCtrl : MonoBehaviour
             speaker_pre_action = speaker.action;
         }
         anim_attacking = anim.GetCurrentAnimatorStateInfo(0).IsName("attack");
-        if (anim_attacking) //¶¯×÷ÕýÔÚ¹¥»÷
+        if (anim_attacking) //ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ú¹ï¿½ï¿½ï¿½
         {
             finish_an_attack = true;
             if (targetObj)
             {
-                dis = Vector3.Distance(transform.position, targetObj.transform.position); //È·¶¨£¬Æä¼´ÎªÊÀ½ç×ø±êÏµ
+                dis = Vector3.Distance(transform.position, targetObj.transform.position); //È·ï¿½ï¿½ï¿½ï¿½ï¿½ä¼´Îªï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ïµ
                 inRadius = dis < attackRadius;
             }
             if (!hit_checked)
@@ -94,7 +97,7 @@ public class AttackCtrl : MonoBehaviour
                 }
                 hit_checked = true;
             }
-            if (!successful_attack)//±¾´Î¹¥»÷»¹Ã»ÓÐ³É¹¦
+            if (!successful_attack)//ï¿½ï¿½ï¿½Î¹ï¿½ï¿½ï¿½ï¿½ï¿½Ã»ï¿½Ð³É¹ï¿½
             {
                 if (targetObj && inRadius && willHit)
                 {
@@ -103,7 +106,7 @@ public class AttackCtrl : MonoBehaviour
                     {
                         GameObject body = Instantiate(sif.body, sif.body.transform.position,sif.body.transform.rotation);
                         body.SetActive(true);
-                        body.name = $"{targetObj.name}µÄÊ¬Ìå";
+                        body.name = $"{targetObj.name}ï¿½ï¿½Ê¬ï¿½ï¿½";
                     }
                     Destroy(targetObj);
                     animState = "successful_attack";
