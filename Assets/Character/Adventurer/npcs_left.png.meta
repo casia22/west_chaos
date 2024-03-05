@@ -242,10 +242,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -284,6 +286,7 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 0
+  swizzle: 50462976
   cookieLightType: 0
   platformSettings:
   - serializedVersion: 3
@@ -296,6 +299,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
@@ -308,6 +312,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
@@ -1877,9 +1882,83 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-  spritePackingTag: 
+    nameFileIdTable:
+      npcs_left_0: -5713856824301309415
+      npcs_left_1: 4069738842459043603
+      npcs_left_10: 2602155068229724439
+      npcs_left_11: 3367522687318791410
+      npcs_left_12: -5814780389916310128
+      npcs_left_13: -8638110740152399497
+      npcs_left_14: -1858338732336406207
+      npcs_left_15: -3520458627393510493
+      npcs_left_16: 260324607068297821
+      npcs_left_17: 2602094599521703782
+      npcs_left_18: 415407544915819615
+      npcs_left_19: 1844481354458291139
+      npcs_left_2: 4092075684604493088
+      npcs_left_20: -5186144499667979946
+      npcs_left_21: -3939594648900381770
+      npcs_left_22: -8891713300330385856
+      npcs_left_23: 6602847710472543173
+      npcs_left_24: -219679119583950495
+      npcs_left_25: -2067161933894482148
+      npcs_left_26: 1103644886061900029
+      npcs_left_27: 3672930551397739399
+      npcs_left_28: -99823197056319014
+      npcs_left_29: -5922680910920233002
+      npcs_left_3: 1414347855243878376
+      npcs_left_30: 6084710096826353993
+      npcs_left_31: 167426133518236092
+      npcs_left_32: 5324443668981507577
+      npcs_left_33: 4430131014762589915
+      npcs_left_34: -5008143215680851227
+      npcs_left_35: 6488855068033048459
+      npcs_left_36: 4876645181090087845
+      npcs_left_37: -3769770767033595694
+      npcs_left_38: 5402522565892792882
+      npcs_left_39: 7933670934966272249
+      npcs_left_4: -408116034193015350
+      npcs_left_40: -5053408294079364078
+      npcs_left_41: -6979662604669748066
+      npcs_left_42: 4718010799189524986
+      npcs_left_43: 7850744159570852248
+      npcs_left_44: 8783342830988339731
+      npcs_left_45: -2235287831317591804
+      npcs_left_46: 3849623238050509065
+      npcs_left_47: 808506256536842259
+      npcs_left_48: -20272733086127197
+      npcs_left_49: 1484187388781240225
+      npcs_left_5: 806428841440499908
+      npcs_left_50: -2646691745388449097
+      npcs_left_51: -7089037100761709954
+      npcs_left_52: 7676192933334114499
+      npcs_left_53: 8187786554177821922
+      npcs_left_54: 5091141275666718842
+      npcs_left_55: 7066580460133556026
+      npcs_left_56: 7780070779701684889
+      npcs_left_57: -8175719114352373803
+      npcs_left_58: -6634435066268995548
+      npcs_left_59: -8283307544790083932
+      npcs_left_6: 7453544353884192520
+      npcs_left_60: 8853805079092678371
+      npcs_left_61: -905937790415038741
+      npcs_left_62: 2915313029987274068
+      npcs_left_63: -7035413367300198168
+      npcs_left_64: 6773091075600460681
+      npcs_left_65: -2074840112952282803
+      npcs_left_66: 6808217219231771117
+      npcs_left_67: 7877944391438089166
+      npcs_left_68: -4707719451327829833
+      npcs_left_69: -4325837243972676527
+      npcs_left_7: -1307598106953315589
+      npcs_left_70: 6647646547105985200
+      npcs_left_71: 7114355127309819794
+      npcs_left_72: 7665328986241990381
+      npcs_left_73: -548538678701049891
+      npcs_left_8: 2632879713866292383
+      npcs_left_9: -6185962143905686283
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 

@@ -140,10 +140,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -182,6 +184,7 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 0
+  swizzle: 50462976
   cookieLightType: 0
   platformSettings:
   - serializedVersion: 3
@@ -194,6 +197,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
@@ -206,6 +210,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
@@ -1071,9 +1076,49 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-  spritePackingTag: 
+    nameFileIdTable:
+      rock_auto_0: 8692200151119100004
+      rock_auto_1: -1433152131393667887
+      rock_auto_10: -5504812154562491419
+      rock_auto_11: -5545194690999497430
+      rock_auto_12: -6113916520898797248
+      rock_auto_13: 574447229505998004
+      rock_auto_14: 5191806143698636883
+      rock_auto_15: 1342786492579349945
+      rock_auto_16: -1256494673477604284
+      rock_auto_17: 5649946106508465119
+      rock_auto_18: 9089229106362600757
+      rock_auto_19: -7239756327215008872
+      rock_auto_2: 3616953517739725903
+      rock_auto_20: 7021762394460338946
+      rock_auto_21: 499212241358397896
+      rock_auto_22: 8053511398184607736
+      rock_auto_23: -1189764630407115877
+      rock_auto_24: 1501201553836770232
+      rock_auto_25: 7528780208929042675
+      rock_auto_26: -6006604951815825251
+      rock_auto_27: -1270987884245212067
+      rock_auto_28: -6806608875857399753
+      rock_auto_29: 1062425658961439085
+      rock_auto_3: -1790683346813652504
+      rock_auto_30: 7215252362410992423
+      rock_auto_31: -1850473301193893017
+      rock_auto_32: 2555494472701031267
+      rock_auto_33: 3456699739252470946
+      rock_auto_34: -8648980755988741888
+      rock_auto_35: 4189493662026686830
+      rock_auto_36: -8206248432548217890
+      rock_auto_37: -5096163272127916582
+      rock_auto_38: 8653586752975045134
+      rock_auto_39: 1680221316817705146
+      rock_auto_4: -1004097125324470201
+      rock_auto_5: 1072892765755229126
+      rock_auto_6: -1870041433468442718
+      rock_auto_7: -4528627576183202603
+      rock_auto_8: -525107098641703751
+      rock_auto_9: 2539810541656053293
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 

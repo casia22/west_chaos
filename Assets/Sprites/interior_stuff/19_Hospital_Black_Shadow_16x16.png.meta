@@ -53,10 +53,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -95,6 +97,7 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 0
+  swizzle: 50462976
   cookieLightType: 0
   platformSettings:
   - serializedVersion: 3
@@ -107,6 +110,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
@@ -119,6 +123,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
@@ -365,9 +370,20 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-  spritePackingTag: 
+    nameFileIdTable:
+      19_Hospital_Black_Shadow_16x16_0: -1769713071423929839
+      19_Hospital_Black_Shadow_16x16_1: -1198104498240307233
+      19_Hospital_Black_Shadow_16x16_10: 8048322811242845236
+      19_Hospital_Black_Shadow_16x16_2: -740422407877751838
+      19_Hospital_Black_Shadow_16x16_3: -1071968420529066755
+      19_Hospital_Black_Shadow_16x16_4: -1454565537345269757
+      19_Hospital_Black_Shadow_16x16_5: -5654136788389931056
+      19_Hospital_Black_Shadow_16x16_6: 6251787527311456154
+      19_Hospital_Black_Shadow_16x16_7: -4183346283095996675
+      19_Hospital_Black_Shadow_16x16_8: -7294359096742010257
+      19_Hospital_Black_Shadow_16x16_9: -538344617132985312
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 

@@ -55,13 +55,15 @@ public class InventoryManager : MonoBehaviour
             Destroy(instance.slotGrid.transform.GetChild(i).gameObject);
             instance.slots.Clear();
         }
-        
+
+        List<Item> items = instance.bag.GetItems();
+        List<int> counts = instance.bag.GetCounts();
         // 遍历背包中的每个物品，并为每个物品创建新的物品槽。
-        for (int i = 0; i < instance.bag.itemList.Count; i++)
+        for (int i = 0; i < items.Count; i++)
         {
             instance.slots.Add(Instantiate(instance.emptySlot, instance.slotGrid.transform));
             instance.slots[i].GetComponent<Slot>().slotID = i;
-            instance.slots[i].GetComponent<Slot>().SetupSlot(instance.bag.itemList[i]);
+            instance.slots[i].GetComponent<Slot>().SetupSlot(items[i], counts[i]);
         }
     }
 

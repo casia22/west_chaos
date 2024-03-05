@@ -137,10 +137,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -179,6 +181,7 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 0
+  swizzle: 50462976
   cookieLightType: 0
   platformSettings:
   - serializedVersion: 3
@@ -191,6 +194,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
@@ -203,6 +207,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
@@ -1037,9 +1042,48 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-  spritePackingTag: 
+    nameFileIdTable:
+      Coffin Side Sheet_left_0: 8773571497962775168
+      Coffin Side Sheet_left_1: -1645316568983194120
+      Coffin Side Sheet_left_10: 3750820864908282630
+      Coffin Side Sheet_left_11: 2279056819926643382
+      Coffin Side Sheet_left_12: 6241037363166021787
+      Coffin Side Sheet_left_13: -8959030084565151248
+      Coffin Side Sheet_left_14: 4782430196552333137
+      Coffin Side Sheet_left_15: -1232065768937620591
+      Coffin Side Sheet_left_16: 2026172022679965583
+      Coffin Side Sheet_left_17: 6748997100875820616
+      Coffin Side Sheet_left_18: -5442257634617755687
+      Coffin Side Sheet_left_19: 5511178601990600699
+      Coffin Side Sheet_left_2: 1947993050867814797
+      Coffin Side Sheet_left_20: 4192374990548931397
+      Coffin Side Sheet_left_21: 8701198965923713605
+      Coffin Side Sheet_left_22: 6771359856238984451
+      Coffin Side Sheet_left_23: -626746681983782767
+      Coffin Side Sheet_left_24: 4975634096080960804
+      Coffin Side Sheet_left_25: -2393711737710827281
+      Coffin Side Sheet_left_26: -2872291877265027707
+      Coffin Side Sheet_left_27: -6927508378549192764
+      Coffin Side Sheet_left_28: -1111194426311844663
+      Coffin Side Sheet_left_29: -8502131611120832071
+      Coffin Side Sheet_left_3: -2313810990582510628
+      Coffin Side Sheet_left_30: -675210926138474618
+      Coffin Side Sheet_left_31: -2612055296812230865
+      Coffin Side Sheet_left_32: 6358554692840141902
+      Coffin Side Sheet_left_33: 3417234497740331677
+      Coffin Side Sheet_left_34: -5587206413507359190
+      Coffin Side Sheet_left_35: 3112481855866657054
+      Coffin Side Sheet_left_36: -7244815784769818546
+      Coffin Side Sheet_left_37: 6177094288676702127
+      Coffin Side Sheet_left_38: 2754465524468627138
+      Coffin Side Sheet_left_4: -4917250537138055519
+      Coffin Side Sheet_left_5: -8653228683020548044
+      Coffin Side Sheet_left_6: -5770832022341656779
+      Coffin Side Sheet_left_7: -4156000524781593892
+      Coffin Side Sheet_left_8: -4318398667252989284
+      Coffin Side Sheet_left_9: -5402700407315102662
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 

@@ -95,10 +95,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -137,6 +139,7 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 0
+  swizzle: 50462976
   cookieLightType: 0
   platformSettings:
   - serializedVersion: 3
@@ -149,6 +152,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
@@ -161,6 +165,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
@@ -701,9 +706,34 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-  spritePackingTag: 
+    nameFileIdTable:
+      Cactus Side Sheet_1_0: 6219611873617988551
+      Cactus Side Sheet_1_1: -4749190766044706251
+      Cactus Side Sheet_1_10: -8738634547958627103
+      Cactus Side Sheet_1_11: -8547408474148645124
+      Cactus Side Sheet_1_12: 8585270120992450159
+      Cactus Side Sheet_1_13: -8769472940832236636
+      Cactus Side Sheet_1_14: -3598768651217827767
+      Cactus Side Sheet_1_15: 5874480189672823520
+      Cactus Side Sheet_1_16: 7148616113645656098
+      Cactus Side Sheet_1_17: 2008965040043002109
+      Cactus Side Sheet_1_18: -7741176198023059139
+      Cactus Side Sheet_1_19: 5760150720508384409
+      Cactus Side Sheet_1_2: -277219628681744344
+      Cactus Side Sheet_1_20: -7078760890246568247
+      Cactus Side Sheet_1_21: -6412286843371780632
+      Cactus Side Sheet_1_22: 6927873282851771367
+      Cactus Side Sheet_1_23: 6062786597137164781
+      Cactus Side Sheet_1_24: 3441130013329523912
+      Cactus Side Sheet_1_3: 6758408024888753577
+      Cactus Side Sheet_1_4: -5470543173692327001
+      Cactus Side Sheet_1_5: 4280270741384254418
+      Cactus Side Sheet_1_6: -9205195000306984437
+      Cactus Side Sheet_1_7: 6946773455944558808
+      Cactus Side Sheet_1_8: 3928804071099097931
+      Cactus Side Sheet_1_9: -3656891301111503188
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 

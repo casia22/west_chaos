@@ -179,10 +179,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -221,6 +223,7 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 0
+  swizzle: 50462976
   cookieLightType: 0
   platformSettings:
   - serializedVersion: 3
@@ -233,6 +236,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
@@ -245,6 +249,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
@@ -1396,9 +1401,62 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-  spritePackingTag: 
+    nameFileIdTable:
+      rock_0: -2182124076254010665
+      rock_1: 2115267796186251350
+      rock_10: 7270488257456532823
+      rock_11: 6704783026024054992
+      rock_12: -3936393870623226224
+      rock_13: -338637190947198666
+      rock_14: -8399025901113325242
+      rock_15: 1582494923448540761
+      rock_16: 6787253094370063925
+      rock_17: -8933452447185942237
+      rock_18: 8492561185014901345
+      rock_19: -5507930308969046154
+      rock_2: -6546699357316064334
+      rock_20: 9014074345212336168
+      rock_21: 6474548539547991065
+      rock_22: -3019170446586575152
+      rock_23: -519766768011737176
+      rock_24: 8227128139331109467
+      rock_25: 5495437176405621098
+      rock_26: 4384552194004063448
+      rock_27: 3842743418428037282
+      rock_28: -4575862739762398332
+      rock_29: -3394411816644159312
+      rock_3: 4414985671160336941
+      rock_30: 8499112681431030662
+      rock_31: -7876111674839481529
+      rock_32: 6249832933718827393
+      rock_33: 3545955836502869422
+      rock_34: 4541906206437862106
+      rock_35: -3259060168595442712
+      rock_36: 3820274916329996664
+      rock_37: -7243584064195106371
+      rock_38: -4955701026029740125
+      rock_39: 3600006429445314134
+      rock_4: 6745779496355511533
+      rock_40: 5081499290544400121
+      rock_41: 4932531368589623214
+      rock_42: 1264619162652295915
+      rock_43: -7712530806103802550
+      rock_44: 8896166321384995384
+      rock_45: -291750055677212292
+      rock_46: -832345998687252842
+      rock_47: 1888540467888937151
+      rock_48: -5891662670630331474
+      rock_49: 4207163901767509365
+      rock_5: -2490388491417578302
+      rock_50: 257568680923626023
+      rock_51: 2285064649441320621
+      rock_52: 8673154741726387745
+      rock_6: -3915639213292744380
+      rock_7: -3694438686313188348
+      rock_8: 106130580014269979
+      rock_9: -8228281083760871512
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 

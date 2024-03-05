@@ -125,10 +125,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -167,6 +169,7 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 0
+  swizzle: 50462976
   cookieLightType: 0
   platformSettings:
   - serializedVersion: 3
@@ -179,6 +182,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
@@ -191,6 +195,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
@@ -941,9 +946,44 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-  spritePackingTag: 
+    nameFileIdTable:
+      Player Angle 1 Sheet_0: 5637641779355690940
+      Player Angle 1 Sheet_1: 3369466609781201218
+      Player Angle 1 Sheet_10: 6597844199526704784
+      Player Angle 1 Sheet_11: -7196821802387917515
+      Player Angle 1 Sheet_12: -723423235954430225
+      Player Angle 1 Sheet_13: 5688988700569080671
+      Player Angle 1 Sheet_14: 2034382801845819608
+      Player Angle 1 Sheet_15: 2097820154312128038
+      Player Angle 1 Sheet_16: -4264725407817650352
+      Player Angle 1 Sheet_17: -2207724783815224615
+      Player Angle 1 Sheet_18: 5766141008178048191
+      Player Angle 1 Sheet_19: -8940657717029183273
+      Player Angle 1 Sheet_2: -808252952974073403
+      Player Angle 1 Sheet_20: -506230148015425945
+      Player Angle 1 Sheet_21: -6942890979645029734
+      Player Angle 1 Sheet_22: 7444046805352795291
+      Player Angle 1 Sheet_23: 8967203243184407388
+      Player Angle 1 Sheet_24: -5957400146735616681
+      Player Angle 1 Sheet_25: -3342165079085919485
+      Player Angle 1 Sheet_26: -7388063023665397137
+      Player Angle 1 Sheet_27: 1817181553705916076
+      Player Angle 1 Sheet_28: -156430923106921594
+      Player Angle 1 Sheet_29: -955689399926766372
+      Player Angle 1 Sheet_3: 2217280792329456383
+      Player Angle 1 Sheet_30: 4330117135931311245
+      Player Angle 1 Sheet_31: 1223787969424188442
+      Player Angle 1 Sheet_32: 394489429966677745
+      Player Angle 1 Sheet_33: 8731914450651435932
+      Player Angle 1 Sheet_34: -2077558673411978703
+      Player Angle 1 Sheet_4: -1270807234760102600
+      Player Angle 1 Sheet_5: -606544952316627641
+      Player Angle 1 Sheet_6: -320755866311051673
+      Player Angle 1 Sheet_7: 6082825367042642540
+      Player Angle 1 Sheet_8: 9213856740353801615
+      Player Angle 1 Sheet_9: 7248201214062302351
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 
