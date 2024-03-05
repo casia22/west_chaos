@@ -1,13 +1,3 @@
-// using System.Collections;
-// using System.Collections.Generic;
-// using UnityEngine;
-//
-// [CreateAssetMenu(fileName = "New Inventory", menuName = "Inventory/New Inventory")]
-// public class Inventory : ScriptableObject
-// {
-//     public List<Item> itemList = new List<Item>();
-// }
-
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -114,7 +104,18 @@ public class Inventory : ScriptableObject
         items[index] = item;
         counts[index] = count;
     }
-
+    
+    // 移除物品
+    public void RemoveItem(Item item)
+    {
+        int index = items.IndexOf(item);
+        if (index != -1)
+        {
+            counts[index] = 0;
+            items[index] = null;
+        }
+    }
+    
 
     // 其他可能的方法，比如移除物品等
 }
