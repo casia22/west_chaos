@@ -10,7 +10,7 @@ public class InventoryManager : MonoBehaviour
     static InventoryManager instance;
 
     // 存储玩家背包数据的Inventory对象。
-    public Inventory Bag;
+    public Inventory bag;
     // 用于存放物品槽的GameObject，通常是一个UI面板。
     public GameObject slotGrid;
     // 物品槽的预制体，用于动态生成物品槽。
@@ -42,24 +42,7 @@ public class InventoryManager : MonoBehaviour
     {
         instance.itemInformation.text = itemDescription;
     }
-        
-    // 创建一个新的物品槽并初始化其内容。
-    public static void CreateNewItem(Item item)
-    {
-        // // 实例化一个新的物品槽对象。
-        // Slot newItem = Instantiate(instance.slotPrefab, instance.transform.position, Quaternion.identity);
-        // // 将新物品槽的父对象设置为slotGrid，确保它显示在UI界面上。
-        // newItem.gameObject.transform.SetParent(instance.slotGrid.transform);
-        //
-        // // 设置物品的scale
-        // newItem.transform.localScale = new Vector3(1.100f, 2.5874f, 1);
-        // // 将传入的Item对象赋值给新物品槽，使其能够显示相应的物品信息。
-        // newItem.slotItem = item;
-        // // 设置物品槽中的图像为Item对象中定义的图像。
-        // newItem.slotImage.sprite = item.itemImage;
-        // // 设置物品槽显示的物品数量为Item对象的数量。
-        // newItem.slotCount.text = item.itemHeld.ToString();
-    }
+    
     
     // 刷新背包界面上的物品槽，显示最新的物品信息。
     public static void RefreshItem()
@@ -74,11 +57,11 @@ public class InventoryManager : MonoBehaviour
         }
         
         // 遍历背包中的每个物品，并为每个物品创建新的物品槽。
-        for (int i = 0; i < instance.Bag.itemList.Count; i++)
+        for (int i = 0; i < instance.bag.itemList.Count; i++)
         {
-            // CreateNewItem(instance.Bag.itemList[i]);
             instance.slots.Add(Instantiate(instance.emptySlot, instance.slotGrid.transform));
-            instance.slots[i].GetComponent<Slot>().SetupSlot(instance.Bag.itemList[i]);
+            instance.slots[i].GetComponent<Slot>().slotID = i;
+            instance.slots[i].GetComponent<Slot>().SetupSlot(instance.bag.itemList[i]);
         }
     }
 

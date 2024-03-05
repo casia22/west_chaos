@@ -5,27 +5,38 @@ using UnityEngine;
 public class ItemOnWorld : MonoBehaviour
 {
     public Item thisItem;
-    public Inventory playerInventory;
     
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if(other.gameObject.CompareTag("human"))
+        if (other.gameObject.CompareTag("human"))
         {
-            AddNewItem();
-            Destroy(gameObject);
+            // PlayerControl是挂载在NPC或玩家上的脚本，用于引用Inventory ScriptableObject
+            PlayerControl playerScript = other.GetComponent<PlayerControl>();
+        
+            if (playerScript != null)
+            {
+                Inventory bag = playerScript.bag; // 或playerInventory，取决于你的命名和设计
+            
+                if (bag != null)
+                {
+                    AddNewItem(bag);
+                    Destroy(gameObject);
+                }
+            }
         }
     }
+
     
-    public void AddNewItem()
+    public void AddNewItem(Inventory bag)
     {
-        if(!playerInventory.itemList.Contains(thisItem))
+        if(!bag.itemList.Contains(thisItem))
         {
             // playerInventory.itemList.Add(thisItem);
-            for (int i = 0; i < playerInventory.itemList.Count; i++)
+            for (int i = 0; i < bag.itemList.Count; i++)
             {
-                if (playerInventory.itemList[i] == null)
+                if (bag.itemList[i] == null)
                 {
-                    playerInventory.itemList[i] = thisItem;
+                    bag.itemList[i] = thisItem;
                     break;
                 }
             }
