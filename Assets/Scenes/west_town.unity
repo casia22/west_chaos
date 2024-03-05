@@ -2007,7 +2007,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 972334166022453518, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: m_RootOrder
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 1106367224367165357, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: m_SortingOrder
@@ -2262,6 +2262,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7734963261278194051, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7734963261278194051, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
@@ -2381,13 +2385,21 @@ PrefabInstance:
       propertyPath: m_LocalScale.z
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 8280388511262334531, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
-      propertyPath: m_Enabled
-      value: 0
+    - target: {fileID: 8280388511077452969, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8280388511262334540, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 8280388511439725392, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8280388511602121648, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 8280388511602121649, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: bubbleSound
@@ -121285,9 +121297,17 @@ PrefabInstance:
       propertyPath: m_Controller
       value: 
       objectReference: {fileID: 22100000, guid: e6a088960a6433946aac2fd8e6d917eb, type: 2}
-    - target: {fileID: 8280388511262334531, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
-      propertyPath: m_Enabled
-      value: 0
+    - target: {fileID: 8280388511077452969, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8280388511262334540, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8280388511602121648, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 8280388511602121649, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: bubbleSound
@@ -139490,9 +139510,13 @@ PrefabInstance:
       propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 8187173237214403083, guid: 7a3c855a4f8d244ca9eaeb0a1ce113f8, type: 3}
-      propertyPath: m_Enabled
-      value: 0
+    - target: {fileID: 8187173237214403076, guid: 7a3c855a4f8d244ca9eaeb0a1ce113f8, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8187173237419843576, guid: 7a3c855a4f8d244ca9eaeb0a1ce113f8, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 8187173237419843577, guid: 7a3c855a4f8d244ca9eaeb0a1ce113f8, type: 3}
       propertyPath: bubbleSound
@@ -139553,6 +139577,10 @@ PrefabInstance:
     - target: {fileID: 8187173238591946000, guid: 7a3c855a4f8d244ca9eaeb0a1ce113f8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8187173239018277089, guid: 7a3c855a4f8d244ca9eaeb0a1ce113f8, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7a3c855a4f8d244ca9eaeb0a1ce113f8, type: 3}
@@ -139883,13 +139911,21 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 7303855033669931317, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7303855034199049772, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7303855034199049773, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
       propertyPath: bubbleSound
       value: 
       objectReference: {fileID: 69144637}
-    - target: {fileID: 7303855034396263391, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
-      propertyPath: m_Enabled
-      value: 0
+    - target: {fileID: 7303855034396263376, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 9001926086548263967, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
       propertyPath: m_IsActive
@@ -140047,6 +140083,10 @@ PrefabInstance:
       propertyPath: guiManager
       value: 
       objectReference: {fileID: 1313026310}
+    - target: {fileID: 6001604776680504703, guid: 7ee1252ff8e0347f9ad05b3c459d2a98, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 6001604776815243711, guid: 7ee1252ff8e0347f9ad05b3c459d2a98, type: 3}
       propertyPath: m_Layer
       value: 6
@@ -140099,9 +140139,13 @@ PrefabInstance:
       propertyPath: m_Name
       value: "\u571F\u532ARed"
       objectReference: {fileID: 0}
-    - target: {fileID: 6001604777961533333, guid: 7ee1252ff8e0347f9ad05b3c459d2a98, type: 3}
-      propertyPath: m_Enabled
-      value: 0
+    - target: {fileID: 6001604777961533338, guid: 7ee1252ff8e0347f9ad05b3c459d2a98, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6001604778301221478, guid: 7ee1252ff8e0347f9ad05b3c459d2a98, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6001604778301221479, guid: 7ee1252ff8e0347f9ad05b3c459d2a98, type: 3}
       propertyPath: bubbleSound
@@ -140299,6 +140343,10 @@ PrefabInstance:
       propertyPath: tilemapTexture
       value: 
       objectReference: {fileID: 211406835}
+    - target: {fileID: 6472959293042927519, guid: ff143b8bb37a54eb0ba34cc2c032de4e, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 6472959293422080622, guid: ff143b8bb37a54eb0ba34cc2c032de4e, type: 3}
       propertyPath: m_RootOrder
       value: 20
@@ -140348,6 +140396,10 @@ PrefabInstance:
       value: "\u94F6\u884C\u7ECF\u7406Mr. Wilson"
       objectReference: {fileID: 0}
     - target: {fileID: 6472959293714541407, guid: ff143b8bb37a54eb0ba34cc2c032de4e, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6472959294661292166, guid: ff143b8bb37a54eb0ba34cc2c032de4e, type: 3}
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
@@ -140440,9 +140492,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: "\u4FDD\u5B89Jake"
       objectReference: {fileID: 0}
-    - target: {fileID: 5039251094267870237, guid: e226f40d7d45a4b28886abcb2286d1c5, type: 3}
-      propertyPath: m_Enabled
-      value: 0
+    - target: {fileID: 5039251093921378039, guid: e226f40d7d45a4b28886abcb2286d1c5, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5039251094267870226, guid: e226f40d7d45a4b28886abcb2286d1c5, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5039251094464952814, guid: e226f40d7d45a4b28886abcb2286d1c5, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 5039251094464952815, guid: e226f40d7d45a4b28886abcb2286d1c5, type: 3}
       propertyPath: bubbleSound
@@ -141006,9 +141066,17 @@ PrefabInstance:
       propertyPath: bubbleSound
       value: 
       objectReference: {fileID: 8280388511216845712}
-    - target: {fileID: 1880399404727187104, guid: 3cb69eaaf2a294f2f9ed37f93e97d569, type: 3}
-      propertyPath: m_Enabled
-      value: 0
+    - target: {fileID: 1880399404530135891, guid: 3cb69eaaf2a294f2f9ed37f93e97d569, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1880399404727187119, guid: 3cb69eaaf2a294f2f9ed37f93e97d569, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1880399405058991178, guid: 3cb69eaaf2a294f2f9ed37f93e97d569, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 1880399405304843526, guid: 3cb69eaaf2a294f2f9ed37f93e97d569, type: 3}
       propertyPath: m_LocalPosition.x

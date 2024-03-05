@@ -187,6 +187,7 @@ public class ChatRoom : MonoBehaviour
     void Start()
     {
         godsHand = FindObjectOfType<GodsHand>();
+        // 在游戏开始后的200秒后开始调用名为"requireConversation"的方法，然后每隔200秒重复调用一次该方法
         InvokeRepeating("requireConversation", 200f,200f);//不断创建对话，防止所有角色都不移动
         if (location == "") location = gameObject.name;
         if (scene == "") GetScene();

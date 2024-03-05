@@ -32,6 +32,8 @@ public class RoomMaker : MonoBehaviour
     {
         GameObject newRoom = new GameObject($"Room{room_has_made}_by{speaker.name}");
         newRoom.transform.position = center;
+        // 设置GameObject的层为"convo"
+        newRoom.layer = LayerMask.NameToLayer("convo"); // chatRoom必须跟soul在同一个层，也就是convo层。
         CircleCollider2D RoomCC2D = newRoom.AddComponent<CircleCollider2D>();
         RoomCC2D.isTrigger = true;
         RoomCC2D.radius = detectRadius / 2f + 0.1f + radiusIncrement;
