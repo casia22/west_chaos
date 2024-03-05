@@ -5,30 +5,30 @@ using UnityEngine.UI;
 
 public class PlayerSpeachInput : MonoBehaviour
 {
-    public GameObject showObject; // show
-    public Text textObject; //show
-    public Dropdown dropDown; //dropdown for choosing conv
-    public InputField inputField; //player input text block
-    public PlayerSpeaker playerSpeaker; //speaker of the player
+    public GameObject showObject; // 显示对象
+    public Text textObject; // 显示文本对象
+    public Dropdown dropDown; // 下拉菜单，用于选择对话
+    public InputField inputField; // 玩家输入文本框
+    public PlayerSpeaker playerSpeaker; // 玩家发言者
     [DisplayOnly]
-    public int pre_num_speakersCanTalk;
+    public int pre_num_speakersCanTalk; // 之前可以说话的发言者数量
     
     private void hide_dialog_frame()
     {
         showObject.SetActive(false);
         playerSpeaker.currentWords = "";
     }
-        
+    
     private void Update()
     {
-        //读取当前psp的允许对话房间号，建立字典，给下拉栏
-        if(pre_num_speakersCanTalk!= playerSpeaker.speakersCanTalk.Count)//更新dropdown
+        // 更新下拉菜单选项
+        if(pre_num_speakersCanTalk != playerSpeaker.speakersCanTalk.Count)
         {
             dropDown.options.Clear();
             foreach (Speaker sp in playerSpeaker.speakersCanTalk)
             {
                 Dropdown.OptionData opt = new Dropdown.OptionData();
-                opt.text = sp.name; //这个可以改成speaker加对话名
+                opt.text = sp.name;
                 dropDown.options.Add(opt);
             }
             if (dropDown.options.Count > dropDown.value)
@@ -39,21 +39,38 @@ public class PlayerSpeachInput : MonoBehaviour
             {
                 dropDown.captionText.text = "";
             }
+            pre_num_speakersCanTalk = playerSpeaker.speakersCanTalk.Count;
         }
-        pre_num_speakersCanTalk=playerSpeaker.speakersCanTalk.Count;
+
+        // 检测回车键，发送消息
+        if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter))
+        {
+            SendMessage();
+        }
     }
 
     public void on_button_click()
     {
-        playerSpeaker.currentWords = inputField.text;
-        textObject.text = inputField.text;
-        showObject.SetActive(true);
-        CancelInvoke("hide_dialog_frame");
-        Invoke("hide_dialog_frame", 1f);
-        if (pre_num_speakersCanTalk > 0)
+        SendMessage();
+    }
+
+    // 发送消息的逻辑
+    private void SendMessage()
+    {
+        if (!string.IsNullOrEmpty(inputField.text)) // 确保输入不为空
         {
-            //Debug.Log("玩家输入对话");
-            playerSpeaker.join_speaker_conv(targetSpeaker: playerSpeaker.speakersCanTalk[this.dropDown.value], interrupt_speach: inputField.text);
+            playerSpeaker.currentWords = inputField.text;
+            textObject.text = inputField.text;
+            showObject.SetActive(true);
+            CancelInvoke("hide_dialog_frame");
+            Invoke("hide_dialog_frame", 1f); // 设定时间后隐藏对话框
+
+            if (pre_num_speakersCanTalk > 0)
+            {
+                playerSpeaker.join_speaker_conv(targetSpeaker: playerSpeaker.speakersCanTalk[this.dropDown.value], interrupt_speach: inputField.text);
+            }
+
+            inputField.text = ""; // 发送消息后清空输入框
         }
     }
 }
