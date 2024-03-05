@@ -29,23 +29,7 @@ public class ItemOnWorld : MonoBehaviour
     
     public void AddNewItem(Inventory bag)
     {
-        if(!bag.itemList.Contains(thisItem))
-        {
-            // playerInventory.itemList.Add(thisItem);
-            for (int i = 0; i < bag.itemList.Count; i++)
-            {
-                if (bag.itemList[i] == null)
-                {
-                    bag.itemList[i] = thisItem;
-                    break;
-                }
-            }
-        }
-        else
-        {
-            thisItem.itemHeld += 1;
-        }
-        
+        bag.AddItem(thisItem);
         InventoryManager.RefreshItem();
     }
 }

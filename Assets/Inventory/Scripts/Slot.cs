@@ -20,7 +20,7 @@ public class Slot : MonoBehaviour
         }
     }
     
-    public void SetupSlot(Item item)
+    public void SetupSlot(Item item, int count = 0)
     {
         if (item == null)
         {
@@ -29,6 +29,6 @@ public class Slot : MonoBehaviour
         }
         slotItem = item;
         slotImage.sprite = item.itemImage;
-        slotCount.text = item.itemHeld.ToString();
+        slotCount.text = count.ToString();
     }
 }

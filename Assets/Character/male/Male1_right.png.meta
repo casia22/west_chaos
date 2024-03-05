@@ -308,10 +308,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -350,6 +352,7 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 0
+  swizzle: 50462976
   cookieLightType: 0
   platformSettings:
   - serializedVersion: 3
@@ -362,6 +365,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
@@ -374,6 +378,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
@@ -2405,9 +2410,105 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-  spritePackingTag: 
+    nameFileIdTable:
+      Male1_right_0: -5159074230078275873
+      Male1_right_1: -8365169996186649337
+      Male1_right_10: 5147713976919311974
+      Male1_right_11: 3582016463662308434
+      Male1_right_12: -2218657409442061984
+      Male1_right_13: -4469893427493216851
+      Male1_right_14: 853173232811994117
+      Male1_right_15: -8338858731905163226
+      Male1_right_16: -8197334342942554419
+      Male1_right_17: -7144868590608879104
+      Male1_right_18: -1916493599029368480
+      Male1_right_19: -473145714850525630
+      Male1_right_2: -591815369417892309
+      Male1_right_20: 1435430993946228472
+      Male1_right_21: -760233230576185690
+      Male1_right_22: 8656832594369530563
+      Male1_right_23: 8748449068685198340
+      Male1_right_24: 9074607126680219730
+      Male1_right_25: 2987093439202262326
+      Male1_right_26: -213156913238338231
+      Male1_right_27: 3724288477621679431
+      Male1_right_28: -5599952249442117354
+      Male1_right_29: 6391660579076926752
+      Male1_right_3: -6860152265168857888
+      Male1_right_30: 6094478130000694603
+      Male1_right_31: -1486269702581365347
+      Male1_right_32: 8510151859109541136
+      Male1_right_33: -6007013539977016582
+      Male1_right_34: -4665064245771471585
+      Male1_right_35: -7083312120733479210
+      Male1_right_36: 6057602054702971790
+      Male1_right_37: -4735037665116800124
+      Male1_right_38: -50534536637742247
+      Male1_right_39: 1988746544256636039
+      Male1_right_4: -1237630380801065128
+      Male1_right_40: -8990603896646002163
+      Male1_right_41: 7783350896444200317
+      Male1_right_42: -2435299538380978314
+      Male1_right_43: 8279551842016162549
+      Male1_right_44: 3723755124369020675
+      Male1_right_45: -3748038381773961532
+      Male1_right_46: -2670039916422808297
+      Male1_right_47: 112213850610790003
+      Male1_right_48: -8707195222567069068
+      Male1_right_49: 7129650398814539038
+      Male1_right_5: -2864691638279443122
+      Male1_right_50: -43078537134385098
+      Male1_right_51: 8287583675622134476
+      Male1_right_52: -1460286934873567173
+      Male1_right_53: -8045064519689406711
+      Male1_right_54: 7320280126482054983
+      Male1_right_55: -4843839364745358619
+      Male1_right_56: 7046891057808151959
+      Male1_right_57: -4167348066098658261
+      Male1_right_58: 591493395465243964
+      Male1_right_59: -5176596740469764962
+      Male1_right_6: -2009108934420499346
+      Male1_right_60: 6236643532182801029
+      Male1_right_61: -9190020695800174871
+      Male1_right_62: 3092997250278333340
+      Male1_right_63: 2506119651710415903
+      Male1_right_64: -4589425089790641649
+      Male1_right_65: 3306884521965057497
+      Male1_right_66: 6738816554423303738
+      Male1_right_67: 1644893593002156053
+      Male1_right_68: -2418901544719592936
+      Male1_right_69: -1779742128711944704
+      Male1_right_7: 6119920892263046656
+      Male1_right_70: -8551579235773428066
+      Male1_right_71: 5840817224574085020
+      Male1_right_72: -3701372297521881377
+      Male1_right_73: 4534246899441542183
+      Male1_right_74: -1611870529980239744
+      Male1_right_75: 5030741304412354332
+      Male1_right_76: -4657259968654661436
+      Male1_right_77: -3960537187185495961
+      Male1_right_78: 6840545856094793199
+      Male1_right_79: 2234746439600380956
+      Male1_right_8: -1349243136855283788
+      Male1_right_80: -422931543593608739
+      Male1_right_81: 5001720749093649401
+      Male1_right_82: -4000169904276888409
+      Male1_right_83: 4021852460139285351
+      Male1_right_84: 5455051725270206487
+      Male1_right_85: -6134112727410378243
+      Male1_right_86: 2512547970103541291
+      Male1_right_87: -7690917645586667461
+      Male1_right_88: -5073370413717397443
+      Male1_right_89: 3674907486245119701
+      Male1_right_9: 1541152274689036133
+      Male1_right_90: 4696175606548165477
+      Male1_right_91: -3526869405732778366
+      Male1_right_92: 5680011371694156728
+      Male1_right_93: -8350867957524686534
+      Male1_right_94: 8562228213168209987
+      Male1_right_95: 4519250559951183409
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 

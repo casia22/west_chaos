@@ -197,7 +197,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   originalParent: {fileID: 0}
-  Bag: {fileID: 11400000, guid: 975c026f3a29a472cb449ed3c475d13c, type: 2}
+  bag: {fileID: 11400000, guid: 975c026f3a29a472cb449ed3c475d13c, type: 2}
 --- !u!225 &5924147786477244604
 CanvasGroup:
   m_ObjectHideFlags: 0

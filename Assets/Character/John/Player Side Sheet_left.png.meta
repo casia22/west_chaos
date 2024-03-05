@@ -125,10 +125,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -167,6 +169,7 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 0
+  swizzle: 50462976
   cookieLightType: 0
   platformSettings:
   - serializedVersion: 3
@@ -179,6 +182,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
@@ -191,6 +195,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
@@ -941,9 +946,44 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-  spritePackingTag: 
+    nameFileIdTable:
+      Player Side Sheet_left_0: 7775016900334985853
+      Player Side Sheet_left_1: 6499505035471554742
+      Player Side Sheet_left_10: 8741221193989754405
+      Player Side Sheet_left_11: 3433867073833268392
+      Player Side Sheet_left_12: 9102002045926441169
+      Player Side Sheet_left_13: -1513223866231230288
+      Player Side Sheet_left_14: 3096793730372425238
+      Player Side Sheet_left_15: 8331974121796018159
+      Player Side Sheet_left_16: -7615889458181780784
+      Player Side Sheet_left_17: -694922626185655805
+      Player Side Sheet_left_18: -4139850558382358428
+      Player Side Sheet_left_19: -3404757321260856282
+      Player Side Sheet_left_2: 5047482713254960475
+      Player Side Sheet_left_20: -8327014581939484339
+      Player Side Sheet_left_21: 3885267878527005407
+      Player Side Sheet_left_22: -7672982544263213960
+      Player Side Sheet_left_23: -4335768835929301624
+      Player Side Sheet_left_24: 862380167444609308
+      Player Side Sheet_left_25: -74558590911313079
+      Player Side Sheet_left_26: 7632632476157817682
+      Player Side Sheet_left_27: -1815273165703776107
+      Player Side Sheet_left_28: 3748116363345627993
+      Player Side Sheet_left_29: 4401796552475903749
+      Player Side Sheet_left_3: 6461062757866052755
+      Player Side Sheet_left_30: -3937042425510508980
+      Player Side Sheet_left_31: 5132551250563466822
+      Player Side Sheet_left_32: -8883796197074299074
+      Player Side Sheet_left_33: 5143998972793921011
+      Player Side Sheet_left_34: -4560695052839539388
+      Player Side Sheet_left_4: 458168732737795617
+      Player Side Sheet_left_5: 3696027675325275458
+      Player Side Sheet_left_6: 5966968385915708
+      Player Side Sheet_left_7: -4031532554072336903
+      Player Side Sheet_left_8: -6729332527478636117
+      Player Side Sheet_left_9: 5053729229537563611
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 

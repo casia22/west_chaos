@@ -16,7 +16,6 @@ public class ItemToDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDr
         transform.SetParent(transform.parent.parent); // parent = Grid, 将物品的父对象设置为Grid，确保它显示在UI界面上。
         transform.position  = eventData.position;
         GetComponent<CanvasGroup>().blocksRaycasts = false;  // 如果blocksRaycasts==true，那么拖动的时候下面的物品就会被挡住
-
     }
 
     public void OnDrag(PointerEventData eventData)
@@ -27,26 +26,30 @@ public class ItemToDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDr
 
     public void OnEndDrag(PointerEventData eventData)
     {
-        if (eventData.pointerCurrentRaycast.gameObject != null && eventData.pointerCurrentRaycast.gameObject.name == "ItemImage")
+        GameObject targetObject = eventData.pointerCurrentRaycast.gameObject;
+        
+        if (targetObject != null && targetObject.name == "ItemImage")
         {
             // swap items
-            transform.SetParent(eventData.pointerCurrentRaycast.gameObject.transform.parent.parent); // 将当前物品的父对象设置为鼠标指针下的物品的父对象的父对象（Slot），确保它显示在UI界面上。
-            transform.position = eventData.pointerCurrentRaycast.gameObject.transform.parent.parent.position;
-            eventData.pointerCurrentRaycast.gameObject.transform.parent.position = originalParent.position;
-            eventData.pointerCurrentRaycast.gameObject.transform.parent.SetParent(originalParent);
+            transform.SetParent(targetObject.transform.parent.parent); // Slot
+            transform.position = targetObject.transform.parent.parent.position;
+
             // itemList的物品存储位置改变
-            var tempItem = bag.itemList[currentItemID];
-            bag.itemList[currentItemID] = bag.itemList[eventData.pointerCurrentRaycast.gameObject.transform.parent.GetComponent<Slot>().slotID];
-            bag.itemList[eventData.pointerCurrentRaycast.gameObject.transform.parent.GetComponent<Slot>().slotID] = tempItem;
-            Debug.Log("swap items " + eventData.pointerCurrentRaycast.gameObject.name);
+            bag.SwapItem(currentItemID, targetObject.transform.parent.parent.GetComponent<Slot>().slotID);
+            targetObject.transform.parent.position = originalParent.position;
+            targetObject.transform.parent.SetParent(originalParent);
+            Debug.Log("swap items " + targetObject.name);
         }
-        else if (eventData.pointerCurrentRaycast.gameObject != null && eventData.pointerCurrentRaycast.gameObject.name == "Slot(Clone)")
+        else if (targetObject != null && targetObject.name == "Slot(Clone)")
         {
-            transform.SetParent(eventData.pointerCurrentRaycast.gameObject.transform); // 将当前物品的父对象设置为鼠标指针下的物品的父对象（Slot），确保它显示在UI界面上。
-            transform.position = eventData.pointerCurrentRaycast.gameObject.transform.position;
-            Debug.Log("put into empty slot " + eventData.pointerCurrentRaycast.gameObject.name);
-            bag.itemList[eventData.pointerCurrentRaycast.gameObject.GetComponent<Slot>().slotID] = bag.itemList[currentItemID];
-            bag.itemList[currentItemID] = null;
+            transform.SetParent(targetObject.transform); // 将当前物品的父对象设置为鼠标指针下的物品的父对象（Slot），确保它显示在UI界面上。
+            transform.position = targetObject.transform.position;
+            Debug.Log("put into empty slot " + targetObject.name);
+            bag.SwapItem(currentItemID, targetObject.transform.GetComponent<Slot>().slotID);
+            // Item item = bag.GetItem(currentItemID);
+            // int count = bag.GetItemCount(item);
+            // bag.SetItem(eventData.pointerCurrentRaycast.gameObject.GetComponent<Slot>().slotID, item, count);
+            // bag.itemList[currentItemID] = null;
         }
         else
         {

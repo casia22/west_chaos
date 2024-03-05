@@ -161,10 +161,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -203,6 +205,7 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 0
+  swizzle: 50462976
   cookieLightType: 0
   platformSettings:
   - serializedVersion: 3
@@ -215,6 +218,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
@@ -227,6 +231,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
@@ -1229,9 +1234,56 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-  spritePackingTag: 
+    nameFileIdTable:
+      Coyote Side Sheet_left_0: 388657763708668290
+      Coyote Side Sheet_left_1: 2500850951922701084
+      Coyote Side Sheet_left_10: -4692332984423917626
+      Coyote Side Sheet_left_11: -8907348942958119357
+      Coyote Side Sheet_left_12: 4019857378082953733
+      Coyote Side Sheet_left_13: 3594383818259661684
+      Coyote Side Sheet_left_14: 8427931808169565103
+      Coyote Side Sheet_left_15: 7118525805162755101
+      Coyote Side Sheet_left_16: -1852320800108321671
+      Coyote Side Sheet_left_17: 3320028820579522236
+      Coyote Side Sheet_left_18: -1169914194902037605
+      Coyote Side Sheet_left_19: -8909838725581931993
+      Coyote Side Sheet_left_2: 4262343611300004362
+      Coyote Side Sheet_left_20: 7739830949812697965
+      Coyote Side Sheet_left_21: 8737053760001346923
+      Coyote Side Sheet_left_22: 5324077506895689944
+      Coyote Side Sheet_left_23: 6163475600315693891
+      Coyote Side Sheet_left_24: 6843944909155404471
+      Coyote Side Sheet_left_25: -1089728810876327388
+      Coyote Side Sheet_left_26: -6388515185243125058
+      Coyote Side Sheet_left_27: 1046749360488129576
+      Coyote Side Sheet_left_28: 2122647075841844225
+      Coyote Side Sheet_left_29: -1746017325243842185
+      Coyote Side Sheet_left_3: 3495994541038495950
+      Coyote Side Sheet_left_30: 273821727563005499
+      Coyote Side Sheet_left_31: 7077166355883545686
+      Coyote Side Sheet_left_32: 6880159220324423823
+      Coyote Side Sheet_left_33: -7124928376449201001
+      Coyote Side Sheet_left_34: -6126266849049750930
+      Coyote Side Sheet_left_35: 5380870825960639629
+      Coyote Side Sheet_left_36: -3740166202205015720
+      Coyote Side Sheet_left_37: -3281467400024274556
+      Coyote Side Sheet_left_38: 6521373607146839033
+      Coyote Side Sheet_left_39: -6008978198885210331
+      Coyote Side Sheet_left_4: -4534164147353405839
+      Coyote Side Sheet_left_40: 2471600418423313321
+      Coyote Side Sheet_left_41: -5649769985494404300
+      Coyote Side Sheet_left_42: 1642172144075176639
+      Coyote Side Sheet_left_43: -2904417264460668794
+      Coyote Side Sheet_left_44: -4159754536424430066
+      Coyote Side Sheet_left_45: 582338627232444002
+      Coyote Side Sheet_left_46: 1872338866828038785
+      Coyote Side Sheet_left_5: 7211951199655975382
+      Coyote Side Sheet_left_6: -1987729220191481507
+      Coyote Side Sheet_left_7: -6421008938549368623
+      Coyote Side Sheet_left_8: 7058449282448958159
+      Coyote Side Sheet_left_9: 3453572677821313733
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 
