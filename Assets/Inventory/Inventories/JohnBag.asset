@@ -12,8 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 165c79cd1eef64fd291f374970252bba, type: 3}
   m_Name: JohnBag
   m_EditorClassIdentifier: 
-  itemList:
+  items:
+  - {fileID: 11400000, guid: a4746d3451b7b4f0fa7fcabc4e414140, type: 2}
   - {fileID: 11400000, guid: 7315b0df150b44151bb5e55b73ac9249, type: 2}
   - {fileID: 0}
   - {fileID: 0}
-  - {fileID: 0}
+  counts: 03000000030000000000000000000000
