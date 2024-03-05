@@ -2269,6 +2269,22 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7734963261278194052, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.438785
+      objectReference: {fileID: 0}
+    - target: {fileID: 7734963261278194052, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.37296724
+      objectReference: {fileID: 0}
+    - target: {fileID: 7734963261278194052, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.87757
+      objectReference: {fileID: 0}
+    - target: {fileID: 7734963261278194054, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_Radius
+      value: 2.11
+      objectReference: {fileID: 0}
     - target: {fileID: 7734963261870183653, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -2300,18 +2316,6 @@ PrefabInstance:
     - target: {fileID: 8280388510429542721, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: isPlayer
       value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8280388510429542724, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8280388510429542725, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8280388510429542727, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
-      propertyPath: m_Enabled
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8280388510429542744, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: m_RootOrder
@@ -2437,11 +2441,7 @@ PrefabInstance:
       propertyPath: targetObj
       value: 
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 8280388510429542727, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
-    - {fileID: 8280388510429542724, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
-    - {fileID: 8280388510429542725, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
-    - {fileID: 8280388510429542746, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+    m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
 --- !u!1 &99556884
 GameObject:
@@ -11745,6 +11745,32 @@ MonoBehaviour:
   tileTagUnderNpcTexture: 
   tileTagUnderNpcBank: 
   tileTagUnderNpcBar: 
+--- !u!61 &179028599
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 179028596}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: -0.031793118, y: 0.3921242}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0}
+    oldSize: {x: 1.6875, y: 2.4375}
+    newSize: {x: 0.48, y: 0.48}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 0.9244604, y: 0.7842484}
+  m_EdgeRadius: 0
 --- !u!1 &181950774
 GameObject:
   m_ObjectHideFlags: 0
@@ -19630,6 +19656,32 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 6001604776460850231, guid: 7ee1252ff8e0347f9ad05b3c459d2a98, type: 3}
   m_PrefabInstance: {fileID: 2422974832472514827}
   m_PrefabAsset: {fileID: 0}
+--- !u!61 &344143860
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 344143859}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: -0.031793118, y: 0.3921242}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0}
+    oldSize: {x: 1.6875, y: 2.4375}
+    newSize: {x: 0.48, y: 0.48}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 0.9244604, y: 0.7842484}
+  m_EdgeRadius: 0
 --- !u!114 &344143861
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25442,6 +25494,32 @@ MonoBehaviour:
   tileTagUnderNpcTexture: 
   tileTagUnderNpcBank: 
   tileTagUnderNpcBar: 
+--- !u!61 &673325537
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 673325533}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: -0.031793118, y: 0.3921242}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0}
+    oldSize: {x: 1.6875, y: 2.4375}
+    newSize: {x: 0.48, y: 0.48}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 0.9244604, y: 0.7842484}
+  m_EdgeRadius: 0
 --- !u!1 &684012861
 GameObject:
   m_ObjectHideFlags: 0
@@ -38362,6 +38440,32 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!61 &1177385525
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1177385523}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: -0.031793118, y: 0.3921242}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0}
+    oldSize: {x: 1.6875, y: 2.4375}
+    newSize: {x: 0.48, y: 0.48}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 0.9244604, y: 0.7842484}
+  m_EdgeRadius: 0
 --- !u!1 &1180641591
 GameObject:
   m_ObjectHideFlags: 0
@@ -120704,6 +120808,32 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7303855033986119805, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
   m_PrefabInstance: {fileID: 1708368452272243624}
   m_PrefabAsset: {fileID: 0}
+--- !u!61 &1358637627
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1358637623}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: -0.031793118, y: 0.3921242}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0}
+    oldSize: {x: 1.6875, y: 2.4375}
+    newSize: {x: 0.48, y: 0.48}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 0.9244604, y: 0.7842484}
+  m_EdgeRadius: 0
 --- !u!82 &1358637628 stripped
 AudioSource:
   m_CorrespondingSourceObject: {fileID: 5667326847822379661, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
@@ -128254,6 +128384,32 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1880399405304843522, guid: 3cb69eaaf2a294f2f9ed37f93e97d569, type: 3}
   m_PrefabInstance: {fileID: 7561926616659636444}
   m_PrefabAsset: {fileID: 0}
+--- !u!61 &1845578643
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1845578642}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: -0.031793118, y: 0.3921242}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0}
+    oldSize: {x: 1.6875, y: 2.4375}
+    newSize: {x: 0.48, y: 0.48}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 0.9244604, y: 0.7842484}
+  m_EdgeRadius: 0
 --- !u!82 &1845578646
 AudioSource:
   m_ObjectHideFlags: 0
@@ -132671,6 +132827,32 @@ MonoBehaviour:
   tileTagUnderNpcTexture: 
   tileTagUnderNpcBank: 
   tileTagUnderNpcBar: 
+--- !u!61 &1952020276
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1952020273}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: -0.031793118, y: 0.3921242}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0}
+    oldSize: {x: 1.6875, y: 2.4375}
+    newSize: {x: 0.48, y: 0.48}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 0.9244604, y: 0.7842484}
+  m_EdgeRadius: 0
 --- !u!1 &1955768544 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 500266737509659190, guid: 4cbe1f0b8332d41aa89dfd806e8c7819, type: 3}
@@ -139901,6 +140083,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7303855033291367620, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7303855033291367623, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
+      propertyPath: m_IsTrigger
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7303855033291367644, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
