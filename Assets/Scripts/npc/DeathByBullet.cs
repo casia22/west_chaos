@@ -60,9 +60,8 @@ public class DeathByBullet : MonoBehaviour
                 Destroy(GetComponent<PlayerControl>());
                 
                 isDead = true;
+                guiManager.deathCount++;// Add death count
                 aipath.isStopped = true;
-                // Add death count
-                guiManager.deathCount++;
             }
            
         }
