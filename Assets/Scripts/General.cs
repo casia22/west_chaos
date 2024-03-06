@@ -1,8 +1,11 @@
 ﻿using System;
 using System.Collections;
 using System.Collections.Generic;
-using UnityEditor;
 using UnityEngine;
+// 添加UnityEditor命名空间引用
+#if UNITY_EDITOR
+using UnityEditor;
+#endif
 
 public class General
 {
@@ -12,7 +15,7 @@ public class General
         return (orin.position - target.position).x + (orin.position - target.position).y;
     }
 
-    public static string getTime(string language="e")
+    public static string getTime(string language = "e")
     {
         DateTime currentTime = DateTime.Now;
         int currentHour = currentTime.Hour;
@@ -49,20 +52,20 @@ public class General
         T component = parent.GetComponent<T>();
         if (component != null)
         {
-            return component; // Return the found component
+            return component;
         }
 
-        for (int i = 0; i<parent.childCount; i++)
+        for (int i = 0; i < parent.childCount; i++)
         {
             Transform child = parent.GetChild(i);
             T childComponent = SearchChildComponent<T>(child);
             if (childComponent != null)
             {
-                return childComponent; // Return the found component from the child
+                return childComponent;
             }
         }
 
-        return default(T); // Return null if component is not found
+        return default(T);
     }
 }
 
@@ -70,6 +73,8 @@ public class DisplayOnly : PropertyAttribute
 {
 
 }
+
+#if UNITY_EDITOR
 [CustomPropertyDrawer(typeof(DisplayOnly))]
 public class ReadOnlyDrawer : PropertyDrawer
 {
@@ -84,3 +89,4 @@ public class ReadOnlyDrawer : PropertyDrawer
         GUI.enabled = true;
     }
 }
+#endif
