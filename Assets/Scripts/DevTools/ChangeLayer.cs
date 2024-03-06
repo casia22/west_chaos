@@ -1,8 +1,11 @@
 using UnityEngine;
+#if UNITY_EDITOR // 确保这部分代码仅在Unity编辑器中编译
 using UnityEditor;
+#endif
 
-public class ChangeLayer : ScriptableObject
+public class ChangeLayer
 {
+#if UNITY_EDITOR
     [MenuItem("Tools/Change Selected Objects Layer")]
     static void ChangeSelectedObjectsLayer()
     {
@@ -18,11 +21,12 @@ public class ChangeLayer : ScriptableObject
 
         foreach (GameObject obj in objs)
         {
-            if (obj.layer == LayerMask.NameToLayer("convo")) // 检查是否为"Convo"层
+            if (obj.layer == LayerMask.NameToLayer("Convo")) // 检查是否为"Convo"层
             {
                 obj.layer = layer;
                 Debug.Log(obj.name + " has been moved to " + targetLayerName + " layer.");
             }
         }
     }
+#endif
 }
