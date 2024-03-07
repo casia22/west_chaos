@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.37311947, g: 0.38074005, b: 0.35872722, a: 1}
+  m_IndirectSpecularColor: {r: 0.37311953, g: 0.38074014, b: 0.3587274, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -1083,7 +1083,7 @@ GameObject:
   - component: {fileID: 44792567}
   m_Layer: 0
   m_Name: Pistol
-  m_TagString: Untagged
+  m_TagString: item
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1911,6 +1911,10 @@ PrefabInstance:
       propertyPath: m_FontData.m_HorizontalOverflow
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 689992908516598381, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: speaker
+      value: 
+      objectReference: {fileID: 123908402}
     - target: {fileID: 972334166022453518, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: m_RootOrder
       value: 5
@@ -2171,6 +2175,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7734963261278194052, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_RootOrder
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7734963261870183653, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -2288,9 +2296,17 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8280388511602121649, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: isPlayer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8280388511602121649, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: bubbleSound
       value: 
       objectReference: {fileID: 123908406}
+    - target: {fileID: 8280388512009218362, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: name
+      value: "\u725B\u4ED4John"
+      objectReference: {fileID: 0}
     - target: {fileID: 8280388512009477346, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: m_Text
       value: John
@@ -2898,6 +2914,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 8280388511602121648, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
   m_PrefabInstance: {fileID: 92009519}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &123908402 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8280388511602121649, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+  m_PrefabInstance: {fileID: 92009519}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 123908401}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae67ba0d7c36774479c15a92ec3ae2b6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!82 &123908406
 AudioSource:
   m_ObjectHideFlags: 0
@@ -11823,6 +11850,11 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!4 &183622153 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8280388510429542744, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+  m_PrefabInstance: {fileID: 92009519}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &184369878 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4232500192273822386, guid: 34bbc159e286e4eb59ab159cd6138ad8, type: 3}
@@ -123119,6 +123151,7 @@ GameObject:
   - component: {fileID: 1488848536}
   - component: {fileID: 1488848537}
   - component: {fileID: 1488848538}
+  - component: {fileID: 1488848539}
   m_Layer: 0
   m_Name: "\u4E0A\u5E1D\u4E4B\u624B"
   m_TagString: Untagged
@@ -123156,8 +123189,7 @@ MonoBehaviour:
   - "\u8352\u91CE\u5C0F\u9547"
   - "\u94F6\u884C"
   language: 1
-  wake_up_when_stuck: 1
-  useStream: 0
+  useStream: 1
   time: 
   rooms: []
   speakers: []
@@ -123175,6 +123207,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   isPaused: 0
   dialogObj: {fileID: 2063245522}
+--- !u!114 &1488848539
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1488848535}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97bd54f238f2ede4499df92f6f2ff6bb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  wake_up_when_stuck: 1
 --- !u!1 &1495434176 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8280388511262334540, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
@@ -124356,7 +124401,7 @@ GameObject:
   - component: {fileID: 1612588035}
   m_Layer: 0
   m_Name: money3
-  m_TagString: Untagged
+  m_TagString: item
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -138349,7 +138394,7 @@ GameObject:
   - component: {fileID: 2112362004}
   m_Layer: 0
   m_Name: Guns_0
-  m_TagString: Untagged
+  m_TagString: item
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -139741,9 +139786,21 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7303855033291367640, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
+      propertyPath: target
+      value: 
+      objectReference: {fileID: 183622153}
+    - target: {fileID: 7303855033291367643, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
+      propertyPath: arriveDistanceThreshold
+      value: 1.5
+      objectReference: {fileID: 0}
     - target: {fileID: 7303855033291367644, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
       propertyPath: m_Name
       value: "\u5E7D\u7075\u730E\u624BSpecter"
+      objectReference: {fileID: 0}
+    - target: {fileID: 7303855034199049773, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
+      propertyPath: action
+      value: pick
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 7096588609618359427, guid: e8d90fdb9e851470ea5fb64ea2efb032, type: 3}
@@ -140776,6 +140833,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1880399403845550553, guid: 3cb69eaaf2a294f2f9ed37f93e97d569, type: 3}
+      propertyPath: name
+      value: "\u6B4C\u5973Clara"
+      objectReference: {fileID: 0}
     - target: {fileID: 1880399404530135890, guid: 3cb69eaaf2a294f2f9ed37f93e97d569, type: 3}
       propertyPath: bubbleSound
       value: 

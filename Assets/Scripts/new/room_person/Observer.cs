@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 public class Observer : MonoBehaviour
@@ -10,7 +11,8 @@ public class Observer : MonoBehaviour
     public string sceneTag = "scene"; // 用于识别场景对象的标签
     [Tooltip("Observer can only see objects with these tags.")] // 提示信息
     public List<string> agentTags; // 观察者可以观察的代理对象标签列表
-    public List<string> itemTags; // 观察者可以观察的物品标签列表
+    public List<string> objectTags; // 观察者可以观察的物体标签列表
+    public List<string> itemTags; // 观察者可以观察的物品(可捡起)标签列表
     public List<string> locationTags; // 观察者可以观察的位置标签列表
     private Transform topParentTrans; // 顶级父对象的Transform组件引用
     public ConeVision coneVision; // 视野范围组件的引用
@@ -74,18 +76,21 @@ public class Observer : MonoBehaviour
         // 将观察列表分为人物、物品、位置三个部分
         List<string> personInSight = new List<string>();
         List<string> itemInSight = new List<string>();
+        List<string> objectInSight = new List<string>();
         List<string> locationInSight = new List<string>();
         // 遍历观察列表
         foreach (string targetName in targetsInSight)
         {
             // 根据tag分类
             if (agentTags.Contains(targetName.Split(':')[0])) personInSight.Add(targetName.Split(':')[1]);
-            else if (itemTags.Contains(targetName.Split(':')[0])) itemInSight.Add(targetName.Split(':')[1]);
+            else if (itemTags.Contains(targetName.Split(':')[0])) objectInSight.Add(targetName);
+            else if (itemTags.Contains(targetName.Split(':')[0])) itemInSight.Add(targetName);
             else if (locationTags.Contains(targetName.Split(':')[0])) locationInSight.Add(targetName.Split(':')[1]);
         }
         // 去重
         personInSight = new List<string>(new HashSet<string>(personInSight));
         itemInSight = new List<string>(new HashSet<string>(itemInSight));
+        objectInSight = new List<string>(new HashSet<string>(objectInSight));
         locationInSight = new List<string>(new HashSet<string>(locationInSight));
         //如果personInSight仅仅长度为1，那么清空
         if (personInSight.Count == 1)
@@ -95,7 +100,8 @@ public class Observer : MonoBehaviour
         
         // 更新观察列表
         speaker.observation.people = personInSight;
-        speaker.observation.items = itemInSight;
+        // 使用Concat()方法拼接两个列表
+        speaker.observation.items = itemInSight.Concat(objectInSight).ToList();
         speaker.observation.locations = locationInSight;
     }
 }

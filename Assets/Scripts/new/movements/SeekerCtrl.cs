@@ -2,109 +2,42 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using System;
 
 public class SeekerCtrl : MonoBehaviour
 {
-    [DisplayOnly]
-    public List<Anchor> anchors;
-    public Speaker speaker;
-    [DisplayOnly]
-    public Transform target;
-    public bool new_target_flag;
-
-    public AIPath aipath;
+    public AIPath aiPath;
     public AIDestinationSetter destSetter;
+    public float arriveDistanceThreshold=1f;
+    public float maxToleranceTime=50f;
+    
+    [DisplayOnly] public bool wanaMove;
+    [DisplayOnly] public Transform target;
+    [DisplayOnly] public string targetName="";
+    [DisplayOnly] public float distance;
+    [DisplayOnly] public bool isStatusUpdated;
+    [DisplayOnly] public string moveStatus;
+    [DisplayOnly] public string moveFeedback;
+    [DisplayOnly] public float stuckTime;
+    [DisplayOnly] public bool isMoving;
+    [DisplayOnly] public bool isTransported;
+    [DisplayOnly] public bool stuck_checking_in_execution;
+    [DisplayOnly] public bool failure_checking_started;
+    [DisplayOnly] public bool success_checking_started;
 
+    private float position_check_timestep=1f;
+    private Vector3 last_position;
     private bool getHit=false;
     private Vector3 turn_axis;
+    private float default_endReachedDistance;
 
-    void Start()
+    float cac_dist2D(Transform orin, Transform target)
     {
-        Anchor[] components = FindObjectsOfType<Anchor>();
-        foreach(Anchor cp in components)
-        {
-            anchors.Add(cp);
-        }
-        if(!destSetter) destSetter = gameObject.GetComponent<AIDestinationSetter>();
-        if (!aipath) aipath = gameObject.GetComponent<AIPath>();
+        if(!target || !orin) return -1f;
+        float x = (orin.position - target.position).x;
+        float y = (orin.position - target.position).y;
+        return Mathf.Sqrt(x * x + y * y);
     }
-
-    // Update is called once per frame
-    void Update()
-    {
-        if (speaker.action != "对话" && speaker.action != "chat" && getHit)//被碰
-        {
-            //getHit = Slow_Trans2D(2f, -(vect + transform.right));
-            getHit = Slow_Rotate2D(turn_axis, 60f, 0.6f);//若还没移动完则继续
-        }
-        if (speaker.flag_GetAction)
-        {
-            if (speaker.action == "前往" || speaker.action == "move" || speaker.action == "mov" || speaker.action == "对话" || speaker.action == "chat")//移动
-            {
-                bool newobj = (!destSetter.target || speaker.actionObject != destSetter.target.gameObject.name);
-                if (newobj)
-                {
-                    aipath.isStopped = false;
-                    foreach (Anchor anchor in anchors)
-                    {
-                        if (anchor != null && anchor.name == speaker.actionObject)
-                        {
-                            destSetter.target = anchor.realPoint.transform;//找到anchor
-                            this.target = anchor.realPoint.transform;
-                            this.new_target_flag = true;
-                        }
-                    }
-                    //speaker.wanaChat = false;//暂时，保证在移动中不会由于碰撞生成动态房间
-                }
-
-            }
-            else if(speaker.action == "")
-            {
-                destSetter.target = null;
-                this.target = null;
-                aipath.isStopped = true;
-                //speaker.wanaChat = true;//暂时
-            } 
-        }
-    }
-
-    private void OnCollisionEnter2D(Collision2D collision)
-    {
-        if (collision.gameObject.GetComponent<SeekerCtrl>() != null)
-        {
-            getHit = true;
-            Vector3 vect = collision.gameObject.transform.position - transform.position;
-            vect.Normalize();
-            turn_axis = vect + transform.position;
-        }
-    }
-
-    float len_sum = 0;
-    float backspeed;
-    float len_speed_rate = 2;
-    bool Slow_Trans2D(float len, Vector3 way)
-    {
-        backspeed = len_speed_rate * (len - len_sum);//前面的2控制速度大小
-        len_sum += backspeed * Time.deltaTime;
-        if (len_sum < 0.8f * len)
-        {
-            //if (this_info.HP_slider.value > 0) way = new Vector3(way.x, 0, way.z);
-            //else way = new Vector3(way.x, way.y / 2, way.z);
-            way = new Vector3(way.x, way.y, 0);
-            way.Normalize();
-            transform.Translate(way * backspeed * Time.deltaTime, Space.World);
-            //navMeshAgent.velocity = new Vector3(0, 0, 0);
-            return true;
-        }
-        else
-        {
-            len_sum = 0;
-            backspeed = 0;
-            return false;
-        }
-
-    }
-
     float time_sum = 0;
     bool Slow_Rotate2D(Vector2 center, float angle, float time)
     {
@@ -122,4 +55,147 @@ public class SeekerCtrl : MonoBehaviour
             return false;
         }
     }
+    
+    void is_moving()
+    {
+        float dist = Vector3.Distance(transform.position, last_position);
+        isMoving = (dist > 0.01f);
+        isTransported = (dist > 2f);
+        if (isMoving) stuckTime = 0f;
+        else if(stuckTime<maxToleranceTime) stuckTime += position_check_timestep;
+    }
+    
+    void move_fail_by_stuck()
+    {//返回失败
+        if (stuckTime > 5f)
+        {
+            CancelInvoke("action_fail_func_long_term");//取消长期的检查失败函数
+            moveStatus = "fail";
+            moveFeedback = "被东西卡住了。";
+            isStatusUpdated = true;
+        }
+        else //错误在开始进行动作时触发该函数，则重新关闭已出发标志，让未来继续触发
+        {
+            stuck_checking_in_execution = false;
+        }
+    }
+    void action_fail_long_term()
+    {
+        moveStatus = "fail";
+        moveFeedback = "移动好久都没到。";
+        isStatusUpdated = true;
+    }
+    
+    void action_success_func()
+    {//返回成功
+        moveStatus = "done";
+        moveFeedback = $"成功抵达了{targetName}。";
+        isStatusUpdated = true;
+        Debug.Log($"action success *********************************");
+    }
+    
+
+    void Start()
+    {
+        if(!destSetter) destSetter = gameObject.GetComponent<AIDestinationSetter>();
+        if (!aiPath) aiPath = gameObject.GetComponent<AIPath>();
+        InvokeRepeating("is_moving", position_check_timestep, position_check_timestep);
+        
+        stuckTime = 0f;
+        last_position = transform.position;
+        isStatusUpdated = false;
+        isTransported = false;
+        default_endReachedDistance = aiPath.endReachedDistance;
+    }
+
+    void FixedUpdate()
+    {
+        if (wanaMove && getHit)//wanaMove被外部控制，被碰
+        {
+            getHit = Slow_Rotate2D(turn_axis, 60f, 0.6f);//若还没移动完则继续
+        }
+        if (wanaMove && target) //正常行走时的状态转移控制
+        {
+            distance = cac_dist2D(transform, target);
+            
+            //卡住了：较远且不动不变5秒则变成失败状态
+            if (!stuck_checking_in_execution && stuckTime > 5f && distance > arriveDistanceThreshold)
+            {
+                CancelInvoke("move_fail_by_stuck");
+                Invoke("move_fail_by_stuck", 2 * Time.deltaTime);
+                stuck_checking_in_execution = true;
+            }
+            
+            //较近而且不变1秒则变成完成状态
+            if (!success_checking_started && distance>0 && distance < arriveDistanceThreshold)
+            {
+                success_checking_started = true;
+                CancelInvoke("action_fail_long_term");
+                CancelInvoke("action_success_func"); //注释掉Invoke("action_success_func", 1f)后都不需要了
+                //Invoke("action_success_func", 1f); //场景转换出问题：到了却又以为没到
+                action_success_func();
+            }
+            
+            //长期走不到就触发失败
+            else if (!failure_checking_started && distance > arriveDistanceThreshold)
+            {
+                failure_checking_started = true; success_checking_started = false;
+                CancelInvoke("action_fail_long_term");
+                CancelInvoke("action_success_func");
+                Invoke("action_fail_long_term", maxToleranceTime);
+            }
+        }
+        
+        if (isTransported)//进了传送门
+        {
+            isTransported = false;
+            CancelInvoke("action_fail_long_term");
+            CancelInvoke("action_success_func");
+            action_success_func();
+        }
+        
+        last_position = transform.position;
+        
+    }
+
+    public void start_moving(string target_name, Transform the_target)//受外部控制，强制被移动
+    {
+        wanaMove = true;
+        if (!destSetter.target || target_name != destSetter.target.gameObject.name)//收到新物体
+        {
+            aiPath.isStopped = false;
+            targetName = target_name;
+            destSetter.target = the_target;//找到anchor
+            target = the_target;
+            failure_checking_started = false; success_checking_started = false; stuck_checking_in_execution = false;
+            CancelInvoke("action_fail_long_term");
+            CancelInvoke("action_success_func");
+            moveStatus = "acting";
+            stuckTime = 0f;
+            aiPath.endReachedDistance = default_endReachedDistance; //默认还原aipath预设的停止位置
+        }
+    }
+    
+    public void reset()//受外部控制
+    {
+        destSetter.target = null;
+        target = null;
+        aiPath.isStopped = true;
+    }
+    
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.GetComponent<SeekerCtrl>() != null)
+        {
+            getHit = true;
+            Vector3 vect = collision.gameObject.transform.position - transform.position;
+            vect.Normalize();
+            turn_axis = vect + transform.position;
+        }
+    }
+
+    float len_sum = 0;
+    float backspeed;
+    float len_speed_rate = 2;
+    
 }
