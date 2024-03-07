@@ -97,5 +97,10 @@ public class Observer : MonoBehaviour
         speaker.observation.people = personInSight;
         speaker.observation.items = itemInSight;
         speaker.observation.locations = locationInSight;
+        // 更新当前地点，每隔1秒更新一次
+        if (Time.frameCount % 60 == 0)
+        {
+            GetCurrentScene();
+        }
     }
 }
