@@ -5,11 +5,11 @@ using UnityEngine.UI;
 
 public class PlayerSpeaker : MonoBehaviour
 {
-    //¼ì²â¸½½ü¿ÉÒÔ[½øÈë¶Ô»°]µÄ½ÇÉ«(ÆäËù´¦ÔÚµÄ¶Ô»°ÊÇÊ²Ã´£¿)ÈÃ´óÄ£ĞÍ/Íæ¼ÒÀ´¶Á
-    //´óÄ£ĞÍÑ¡ÔñÄÄ¸öÓÃ»§£¬Íæ¼ÒÑ¡ÔñÄÄ¸ö¶Ô»°£¬ÓÎÏ·¶ËĞŞ¸Ä´ËµØµÄ´ÓconvID
-    //¼ÓÈë¶Ô»°£ºÌá¹©º¯Êı£ºĞŞ¸ÄconvIDÓë´ËµØconvID¶ÔÓ¦µÄgodshandÖĞ¶Ô»°ÊµÀıµÄ°üº¬ÈËÎï£¬Ã»ÓĞµÄ»°ÔòÉêÇë´´½¨¶Ô»°ÊµÀı
+    //æ£€æµ‹é™„è¿‘å¯ä»¥[è¿›å…¥å¯¹è¯]çš„è§’è‰²(å…¶æ‰€å¤„åœ¨çš„å¯¹è¯æ˜¯ä»€ä¹ˆï¼Ÿ)è®©å¤§æ¨¡å‹/ç©å®¶æ¥è¯»
+    //å¤§æ¨¡å‹é€‰æ‹©å“ªä¸ªç”¨æˆ·ï¼Œç©å®¶é€‰æ‹©å“ªä¸ªå¯¹è¯ï¼Œæ¸¸æˆç«¯ä¿®æ”¹æ­¤åœ°çš„ä»convID
+    //åŠ å…¥å¯¹è¯ï¼šæä¾›å‡½æ•°ï¼šä¿®æ”¹convIDä¸æ­¤åœ°convIDå¯¹åº”çš„godshandä¸­å¯¹è¯å®ä¾‹çš„åŒ…å«äººç‰©ï¼Œæ²¡æœ‰çš„è¯åˆ™ç”³è¯·åˆ›å»ºå¯¹è¯å®ä¾‹
     [DisplayOnly]
-    public List<Speaker> speakersCanTalk;//±£´æÄ¿Ç°¿ÉÒÔ½»Á÷µÄÑİ½²Õß
+    public List<Speaker> speakersCanTalk;//ä¿å­˜ç›®å‰å¯ä»¥äº¤æµçš„æ¼”è®²è€…
     [DisplayOnly]
     public string convID;
     [DisplayOnly]
@@ -18,7 +18,7 @@ public class PlayerSpeaker : MonoBehaviour
     //private
     private GodsHand god;
 
-    private void Awake() //²»ĞèÒªÈ·±£ÆäËû½Å±¾³õÊ¼»¯
+    private void Awake() //ä¸éœ€è¦ç¡®ä¿å…¶ä»–è„šæœ¬åˆå§‹åŒ–
     {
         god = FindObjectOfType<GodsHand>();
     }
@@ -37,9 +37,9 @@ public class PlayerSpeaker : MonoBehaviour
                 return 0;
             }
         }
-        //¡¾todo¡¿Èç¹ûÕÒ²»µ½Ôò´´½¨
+        //ã€todoã€‘å¦‚æœæ‰¾ä¸åˆ°åˆ™åˆ›å»º
 
-        //·ñÔò
+        //å¦åˆ™
         return -1;
     }
 

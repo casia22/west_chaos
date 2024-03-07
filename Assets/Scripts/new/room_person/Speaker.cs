@@ -5,7 +5,7 @@ using UnityEngine.UI;
 
 public class Speaker : MonoBehaviour
 {
-
+    public bool isPlayer = false;
     public string name = "";
     public Text tx = null;
     [DisplayOnly]

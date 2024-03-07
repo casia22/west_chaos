@@ -205,6 +205,68 @@ MonoBehaviour:
     m_VerticalOverflow: 0
     m_LineSpacing: 1
   m_Text: 
+--- !u!1 &1366391080421519110
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9216019918413655793}
+  - component: {fileID: 7514257719715444059}
+  - component: {fileID: 8691188691610927983}
+  m_Layer: 0
+  m_Name: ActionController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9216019918413655793
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1366391080421519110}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 7303855033291367620}
+  m_RootOrder: 5
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7514257719715444059
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1366391080421519110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4aefd6f6d684e146966860113b66109, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  speaker: {fileID: 7303855034199049773}
+  seekctrl: {fileID: 7303855033291367643}
+  timeoutWakeUpEnable: 0
+  anchors: []
+--- !u!114 &8691188691610927983
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1366391080421519110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edf197ae874cf8c4d9ad561e89753d77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  speaker: {fileID: 7303855034199049773}
+  seekctrl: {fileID: 7303855033291367643}
 --- !u!1 &1717216228302174794
 GameObject:
   m_ObjectHideFlags: 0
@@ -1490,6 +1552,7 @@ Transform:
   - {fileID: 7303855033986119801}
   - {fileID: 7303855034199049771}
   - {fileID: 7303855034875245753}
+  - {fileID: 9216019918413655793}
   - {fileID: 1930694914435802258}
   m_Father: {fileID: 0}
   m_RootOrder: 0
@@ -1606,12 +1669,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 314a03547de457a41888d351a7bce472, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  anchors: []
-  speaker: {fileID: 7303855034199049773}
-  target: {fileID: 0}
-  new_target_flag: 0
-  aipath: {fileID: 0}
+  aiPath: {fileID: 0}
   destSetter: {fileID: 0}
+  arriveDistanceThreshold: 1
+  maxToleranceTime: 50
+  wanaMove: 0
+  target: {fileID: 0}
+  targetName: 
+  distance: 0
+  isStatusUpdated: 0
+  moveStatus: 
+  moveFeedback: 
+  stuckTime: 0
+  isMoving: 0
+  isTransported: 0
+  stuck_checking_in_execution: 0
+  failure_checking_started: 0
+  success_checking_started: 0
 --- !u!50 &7303855033291367642
 Rigidbody2D:
   serializedVersion: 4
@@ -1762,7 +1836,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   isDead: 0
   guiManager: {fileID: 0}
-  bloodParticle: {fileID: 4862209307846101100, guid: 1691cfd709fe647d2a1438892ebab757, type: 3}
+  bloodParticle: {fileID: 4862209307846101100, guid: 1691cfd709fe647d2a1438892ebab757,
+    type: 3}
   NPCSprite: {fileID: 7303855033986119805}
   aipath: {fileID: 0}
 --- !u!114 &1708368452338267295
@@ -2175,7 +2250,8 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 6822396543344461929, guid: 2c4d0f371e164454083878fdf5bad8ce, type: 3}
+  m_Sprite: {fileID: 6822396543344461929, guid: 2c4d0f371e164454083878fdf5bad8ce,
+    type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2368,7 +2444,6 @@ GameObject:
   - component: {fileID: 7303855034199049771}
   - component: {fileID: 7303855034199049770}
   - component: {fileID: 7303855034199049773}
-  - component: {fileID: 7303855034199049768}
   m_Layer: 0
   m_Name: soul
   m_TagString: Untagged
@@ -2432,6 +2507,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ae67ba0d7c36774479c15a92ec3ae2b6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isPlayer: 0
   name: 
   tx: {fileID: 7303855033449704617}
   preWords: 
@@ -2458,30 +2534,6 @@ MonoBehaviour:
   actionStatus: 
   actionFeedback: 
   bubbleSound: {fileID: 0}
---- !u!114 &7303855034199049768
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7303855034199049772}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 48fb4363f7861794b9caf27361fba1b4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  speaker: {fileID: 7303855034199049773}
-  seekctrl: {fileID: 7303855033291367643}
-  moveFinishDistanceThreshold: 2
-  maxToleranceTime: 120
-  wakeupWhenStuck_over_StuckTime: 0
-  currentState: 
-  stuckTime: 0
-  on_moving: 0
-  transported: 0
-  stuck_checking: 0
-  failure_checking_started: 0
-  success_checking_started: 0
 --- !u!1 &7303855034304839372
 GameObject:
   m_ObjectHideFlags: 0
@@ -2606,6 +2658,7 @@ MonoBehaviour:
   sceneTag: scene
   agentTags:
   - human
+  objectTags: []
   itemTags:
   - obj
   locationTags:

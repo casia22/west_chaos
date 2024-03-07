@@ -1789,6 +1789,68 @@ MonoBehaviour:
   inputField: {fileID: 3791271173997597402}
   playerSpeaker: {fileID: 7734963261278194055}
   pre_num_speakersCanTalk: 0
+--- !u!1 &8101399627488433219
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5819792402533167206}
+  - component: {fileID: 689992908516598381}
+  - component: {fileID: 5908189879624023032}
+  m_Layer: 0
+  m_Name: ActionController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5819792402533167206
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8101399627488433219}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8280388510429542744}
+  m_RootOrder: 4
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &689992908516598381
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8101399627488433219}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edf197ae874cf8c4d9ad561e89753d77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  speaker: {fileID: 8280388511602121649}
+  seekctrl: {fileID: 8280388510429542727}
+--- !u!114 &5908189879624023032
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8101399627488433219}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4aefd6f6d684e146966860113b66109, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  speaker: {fileID: 8280388511602121649}
+  seekctrl: {fileID: 8280388510429542727}
+  timeoutWakeUpEnable: 0
+  anchors: []
 --- !u!1 &8280388510137401449
 GameObject:
   m_ObjectHideFlags: 0
@@ -1981,6 +2043,7 @@ Transform:
   - {fileID: 8280388510852572645}
   - {fileID: 8280388511602121655}
   - {fileID: 8280388512009218341}
+  - {fileID: 5819792402533167206}
   - {fileID: 972334166022453518}
   m_Father: {fileID: 0}
   m_RootOrder: 0
@@ -2215,7 +2278,8 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: -2985951961245068601, guid: 95ceed95df7e1445cb37fbd0e1d9dd6a, type: 3}
+  m_Sprite: {fileID: -2985951961245068601, guid: 95ceed95df7e1445cb37fbd0e1d9dd6a,
+    type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2357,6 +2421,7 @@ MonoBehaviour:
   sceneTag: scene
   agentTags:
   - human
+  objectTags: []
   itemTags:
   - obj
   locationTags: []
@@ -2448,7 +2513,6 @@ GameObject:
   - component: {fileID: 8280388511602121655}
   - component: {fileID: 8280388511602121654}
   - component: {fileID: 8280388511602121649}
-  - component: {fileID: 8280388511602121652}
   m_Layer: 0
   m_Name: soul
   m_TagString: Untagged
@@ -2512,6 +2576,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ae67ba0d7c36774479c15a92ec3ae2b6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isPlayer: 0
   name: 
   tx: {fileID: 8280388510315245877}
   preWords: 

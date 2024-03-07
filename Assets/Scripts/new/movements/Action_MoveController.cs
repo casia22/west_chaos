@@ -1,0 +1,67 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class Action_MoveController : MonoBehaviour
+{
+    public Speaker speaker;
+    public SeekerCtrl seekctrl;
+    public bool timeoutWakeUpEnable = false;
+    [DisplayOnly] public List<Anchor> anchors;
+    
+    void Start()
+    {
+        Anchor[] components = FindObjectsOfType<Anchor>();
+        foreach(Anchor cp in components)
+        {
+            anchors.Add(cp);
+        }
+    }
+    
+    void Update()
+    {
+        //发送
+        if (speaker.flag_GetAction)
+        {
+            if (speaker.isPlayer || speaker.action == "对话" || speaker.action == "chat") seekctrl.wanaMove = false;
+            else if (speaker.action == "移动" || speaker.action == "move" || speaker.action == "mov")
+            {
+                foreach (Anchor anchor in anchors)//寻找move动作的目标
+                {
+                    if (anchor != null && anchor.name == speaker.actionObject)
+                    {
+                        seekctrl.start_moving(speaker.actionObject, anchor.realPoint.transform);
+                        break;
+                    }
+                }
+            }
+            else if (speaker.action=="")
+            {
+                seekctrl.reset();
+            }
+        }
+        
+        //custom接收
+        if (speaker.action == "移动" || speaker.action == "move" || speaker.action == "mov")
+        {
+            if (seekctrl.isStatusUpdated)
+            {
+                speaker.actionStatus = seekctrl.moveStatus;
+                speaker.actionFeedback = seekctrl.moveFeedback;
+                seekctrl.isStatusUpdated = false;
+                speaker.flag_GetAction = true;
+            }
+        }
+        
+        //卡住控制
+        if (seekctrl.stuckTime > 5f)
+        {
+            speaker.wanaChat = true;//希望在房间哪里停下来就触发对话
+        }
+        if (seekctrl.stuckTime > 100f)//留给动作控制
+        {
+            if(timeoutWakeUpEnable) speaker.needWakeUp = true;//大于500就触发对话
+            seekctrl.stuckTime = 0f;
+        }
+    }
+}

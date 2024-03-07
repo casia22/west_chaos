@@ -363,20 +363,21 @@ public class GodsHand : MonoBehaviour
         Chinese
     }
     public Language language;
-    public bool wake_up_when_stuck;
     public bool useStream;
-
-    private string[] language_choice = { "e", "c" };
-    private string language_str;
+    
+    [DisplayOnly]
     public string time = "";
-    [HideInInspector]
-    public DialogScene scene;
     [DisplayOnly]
     public List<ChatRoom> rooms;
     [DisplayOnly]
     public List<Speaker> speakers;
 
+    [HideInInspector]
+    public DialogScene scene;
+
     private bool all_start=false;
+    private string[] language_choice = { "e", "c" };
+    private string language_str;
 
     void runProcess()
     {
@@ -441,9 +442,6 @@ public class GodsHand : MonoBehaviour
         
         
         // 发送初始化包
-        language_str = language_choice[(int)language];
-        if (time == "") time = General.getTime(language_str);
-        scene = new DialogScene(lang: language_str, time:time);
         foreach(string sc in scene_names)
         {
             scene.InitEngine(sc, null);
@@ -453,23 +451,13 @@ public class GodsHand : MonoBehaviour
         speakers.AddRange(FindObjectsOfType<Speaker>());
         rooms.AddRange(FindObjectsOfType<ChatRoom>());
         InvokeRepeating("not_start",10f,10f);
-
-        if (wake_up_when_stuck)
-        {
-            foreach (Speaker sp in speakers)
-            {
-                sp.needWakeUp = true;
-            }
-            foreach (ActionControl ac in FindObjectsOfType<ActionControl>())
-            {
-                ac.wakeupWhenStuck_over_StuckTime = true;
-            }
-        }
     }
     private void Start()
     {
-        StartCoroutine(DelayedStart(1)); // 游戏在启动后等待1秒后再开始请求NPC行为 
-        
+        language_str = language_choice[(int)language];
+        if (time == "") time = General.getTime(language_str);
+        scene = new DialogScene(lang: language_str, time:time);
+        StartCoroutine(DelayedStart(1)); // 游戏在启动后等待1秒后再开始请求NPC行为
     }
 
     private void Update()
