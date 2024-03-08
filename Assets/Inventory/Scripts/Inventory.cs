@@ -7,6 +7,8 @@ public class Inventory : ScriptableObject
 {
     [SerializeField] private List<Item> items = new List<Item>();
     [SerializeField] private List<int> counts = new List<int>();
+    public GameObject itemPrefab;
+
     
     // 获取物品列表
     public List<Item> GetItems()
@@ -105,7 +107,7 @@ public class Inventory : ScriptableObject
         counts[index] = count;
     }
     
-    
+    // 减少物品数量
     public void ReduceItemCount(Item item, int count)
     {
         int index = items.IndexOf(item);
@@ -120,6 +122,29 @@ public class Inventory : ScriptableObject
         }
     }
     
-
-    // 其他可能的方法，比如移除物品等
+    // 在地上生成物品的方法
+    public void SpawnItemOnGround(Item item, int count, Vector3 spawnPosition, Quaternion spawnRotation)
+    {
+        // 确保传入的物品和数量有效
+        if (item != null && count > 0)
+        {
+            // 生成物品的实例
+            GameObject itemObject = Instantiate(itemPrefab, spawnPosition, spawnRotation);
+            // 这里假设你有一个脚本来管理生成的物品对象
+            itemObject.GetComponent<ItemOnWorld>().SetupItem(item);
+        }
+    }
+    
+    // 丢弃物品
+    public void DropItem(Item item, int count, Vector3 spawnPosition, Quaternion spawnRotation)
+    {
+        // 确保传入的物品和数量有效
+        if (item != null && count > 0)
+        {
+            // 生成物品的实例
+            SpawnItemOnGround(item, count, spawnPosition, spawnRotation);
+            // 减少物品数量
+            ReduceItemCount(item, count);
+        }
+    }
 }

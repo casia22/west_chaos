@@ -18,5 +18,4 @@ public class Item : ScriptableObject
     }
     [TextArea]
     public string itemInfo;
-    public bool equip;
 }
