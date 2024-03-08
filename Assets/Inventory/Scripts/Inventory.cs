@@ -123,15 +123,27 @@ public class Inventory : ScriptableObject
     }
     
     // 在地上生成物品的方法
-    public void SpawnItemOnGround(Item item, int count, Vector3 spawnPosition, Quaternion spawnRotation)
+    public void SpawnItemOnGround(Item item, int count, Vector3 playerPosition, Quaternion playerRotation)
     {
-        // 确保传入的物品和数量有效
         if (item != null && count > 0)
         {
+            // 获取水平和垂直输入值（WASD或箭头键）
+            float horizontalInput = Input.GetAxisRaw("Horizontal");
+            float verticalInput = Input.GetAxisRaw("Vertical");
+            Vector2 playerDirection = new Vector2(horizontalInput, verticalInput).normalized;
+            Debug.Log("playerDirection " + playerDirection);
+            Vector2 forceDirection = playerDirection * 5f; // 根据玩家方向计算力的方向和大小
+            
             // 生成物品的实例
-            GameObject itemObject = Instantiate(itemPrefab, spawnPosition, spawnRotation);
-            // 这里假设你有一个脚本来管理生成的物品对象
+            // playerPosition + Vector3.right * 2 + Vector3.up * 2
+            GameObject itemObject = Instantiate(itemPrefab, playerPosition + Vector3.right * horizontalInput * 2 + Vector3.up * verticalInput, playerRotation);
             itemObject.GetComponent<ItemOnWorld>().SetupItem(item);
+            
+            Rigidbody2D rb = itemObject.GetComponent<Rigidbody2D>();
+            rb.AddForce(forceDirection, ForceMode2D.Impulse); // 使用冲力模式应用力
+            float angle = Mathf.Atan2(playerDirection.y, playerDirection.x) * Mathf.Rad2Deg;
+            rb.rotation = angle - 90f;
+
         }
     }
     

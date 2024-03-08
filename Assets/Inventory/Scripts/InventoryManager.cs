@@ -127,13 +127,9 @@ public class InventoryManager : MonoBehaviour
             Debug.Log("playerPosition " + playerPosition);
             Debug.Log("playerRotation " + playerRotation);
 
-            // 计算丢弃物品的位置，使其不立即被捡回来
-            Vector3 dropPosition = playerPosition + Vector3.right * 2 + Vector3.up * 2; // 举例，玩家前方2单位，稍微抬高一点
-            Quaternion dropRotation = playerRotation;
-
             // 物品成功生成后减少背包内的数量
             instance.bag.ReduceItemCount(item, 1);
-            instance.bag.SpawnItemOnGround(item, 1, dropPosition, dropRotation);
+            instance.bag.SpawnItemOnGround(item, 1, playerPosition, playerRotation);
 
             // 确保物品生成后有一个无法被立即拾取的时间窗口
 
