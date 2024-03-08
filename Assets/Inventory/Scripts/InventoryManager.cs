@@ -82,14 +82,20 @@ public class InventoryManager : MonoBehaviour
             instance.bag.GetItems().Count > 0)
         {
             // 使用第一个物品
-            UseFirstItem();
+            UseItem(0);
             Debug.Log("click");
+        }
+        // 监听键盘G键，用于丢弃物品
+        if (Input.GetKeyDown(KeyCode.G))
+        {
+            // 丢弃第一个物品
+            DropItem(0);
         }
     }
 
-    public static void UseFirstItem()
+    public static void UseItem(int index)
     {
-        Item item = instance.bag.GetItemById(0);
+        Item item = instance.bag.GetItemById(index);
         if (item != null)
         {
             Debug.Log("Use item " + item.itemName);
@@ -107,6 +113,17 @@ public class InventoryManager : MonoBehaviour
                     break;
             }
 
+            RefreshItem();
+        }
+    }
+    
+    public static void DropItem(int index)
+    {
+        Item item = instance.bag.GetItemById(index);
+        if (item != null)
+        {
+            Debug.Log("Drop item " + item.itemName);
+            instance.bag.ReduceItemCount(item, 1);
             RefreshItem();
         }
     }

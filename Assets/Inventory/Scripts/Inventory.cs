@@ -105,16 +105,6 @@ public class Inventory : ScriptableObject
         counts[index] = count;
     }
     
-    // 移除物品
-    public void RemoveItem(Item item)
-    {
-        int index = items.IndexOf(item);
-        if (index != -1)
-        {
-            counts[index] = 0;
-            items[index] = null;
-        }
-    }
     
     public void ReduceItemCount(Item item, int count)
     {
