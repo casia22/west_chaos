@@ -6,7 +6,6 @@ using UnityEngine.Tilemaps;
 
 public class FootstepAudio : MonoBehaviour
 {
-    
     public AudioSource audioSource; // 分配一个AudioSource组件
     public float soundVolume = 1.0f; // 音量
     public AudioClip[] woodClips; // 木地的音效数组
@@ -18,30 +17,21 @@ public class FootstepAudio : MonoBehaviour
     public List<string> whiteListTags = new List<string>(); // 白名单标签列表
     public LayerMask groundLayerMask; // 地面层的LayerMask
 
-    // Detction
-    public Tilemap tilemapMain; // 指向你的Tilemap组件
-    public Tilemap tilemapTexture;// 指向你的Tilemap组件
-    public Tilemap tilemapBank; // 指向你的Tilemap组件
-    public Tilemap tilemapBar; // 指向你的Tilemap组件
-    public List<string> allTileTagsUnderNpc;
-    public string tileTagUnderNpcMain;
-    public string tileTagUnderNpcTexture;
-    public string tileTagUnderNpcBank;
-    public string tileTagUnderNpcBar;
-    
-    private Dictionary<Vector3Int, string> tileTagsMain = new Dictionary<Vector3Int, string>();
-    private Dictionary<Vector3Int, string> tileTagsTexture = new Dictionary<Vector3Int, string>();
-    private Dictionary<Vector3Int, string> tileTagsBank = new Dictionary<Vector3Int, string>();
-    private Dictionary<Vector3Int, string> tileTagsBar = new Dictionary<Vector3Int, string>();
-    
+    public List<Tilemap> tilemaps; // 保存所有Tilemap组件的列表
+    private Dictionary<Tilemap, Dictionary<Vector3Int, string>> allTileTags = new Dictionary<Tilemap, Dictionary<Vector3Int, string>>(); // 保存每个Tilemap及其标签的字典
     
     private void Start()
     {
-        // detect
-        FillTileTagsDictionary(tilemapMain, tileTagsMain);
-        FillTileTagsDictionary(tilemapTexture, tileTagsTexture);
-        FillTileTagsDictionary(tilemapBank, tileTagsBank);
-        FillTileTagsDictionary(tilemapBar, tileTagsBar);
+        // 自动查找并添加所有Tilemap组件到列表
+        tilemaps.AddRange(FindObjectsOfType<Tilemap>());
+
+        // 为每个Tilemap填充标签字典
+        foreach (Tilemap tilemap in tilemaps)
+        {
+            var tileTags = new Dictionary<Vector3Int, string>();
+            FillTileTagsDictionary(tilemap, tileTags);
+            allTileTags[tilemap] = tileTags;
+        }
         
         whiteListTags.Add("wood_floor");
         whiteListTags.Add("sand_floor");
@@ -50,24 +40,18 @@ public class FootstepAudio : MonoBehaviour
         whiteListTags.Add("grass_floor");
         
         groundLayerMask = LayerMask.GetMask("ground");
-        // 在同一个组件中搜寻AudioSource组件
-        audioSource = GetComponent<AudioSource>();
+        audioSource = GetComponent<AudioSource>(); // 在同一个组件中搜寻AudioSource组件
     }
 
-    // 被动画事件调用的函数
     public void PlayFootstepSound()
     {
-        // 检测当前表面，获得一个标签的list
-        List<string> currentSurfaceList = getTilesUnderNpc();
-        // 播放对应的音效
+        List<string> currentSurfaceList = GetTilesUnderNpc();
         audioSource.volume = soundVolume;
-        foreach (var sound_name in currentSurfaceList)
+        foreach (var soundName in currentSurfaceList)
         {
-            // 如果当前表面的标签在白名单中
-            if (whiteListTags.Contains(sound_name))
+            if (whiteListTags.Contains(soundName))
             {
-                // 根据标签播放对应的音效
-                switch (sound_name)
+                switch (soundName)
                 {
                     case "wood_floor":
                         audioSource.PlayOneShot(woodClips[Random.Range(0, woodClips.Length)]);
@@ -86,13 +70,8 @@ public class FootstepAudio : MonoBehaviour
                         break;
                 }
             }
-            
         }
-        
     }
-    
-    
-    
     
     void FillTileTagsDictionary(Tilemap tilemap, Dictionary<Vector3Int,string> tileTags)
     {
@@ -107,7 +86,6 @@ public class FootstepAudio : MonoBehaviour
                 TileBase tile = allTiles[x + y * bounds.size.x];
                 if (tile != null)
                 {
-                    // 这里添加逻辑来决定标签，例如基于Tile的名称
                     string tag = DetermineTileTag(tile);
                     Vector3Int localPosition = new Vector3Int(x + bounds.x, y + bounds.y, 0);
                     tileTags[localPosition] = tag;
@@ -224,6 +202,25 @@ public class FootstepAudio : MonoBehaviour
     return "unknown";
     }
 
+    public List<string> GetTilesUnderNpc()
+    {
+        List<string> allTileTagsUnderNpc = new List<string>();
+        
+        foreach (var tilemap in tilemaps)
+        {
+            if (allTileTags.TryGetValue(tilemap, out var tileTags))
+            {
+                string tag = GetTileTagUnderNPC(gameObject, tilemap, tileTags);
+                if (!string.IsNullOrEmpty(tag))
+                {
+                    allTileTagsUnderNpc.Add(tag);
+                }
+            }
+        }
+
+        return allTileTagsUnderNpc;
+    }
+
     public string GetTileTagUnderNPC(GameObject npc, Tilemap tilemap, Dictionary<Vector3Int, string> tileTags)
     {
         Vector3 worldPosition = npc.transform.position;
@@ -232,23 +229,6 @@ public class FootstepAudio : MonoBehaviour
         {
             return tag;
         }
-        return null; // 如果没有找到标签，返回null或适当的默认值
-    }
-    
-    public List<string> getTilesUnderNpc()
-    {
-        // tileTagUnderNpcMain 的决定
-        tileTagUnderNpcMain = GetTileTagUnderNPC(gameObject, tilemapMain, tileTagsMain);
-        // tileTagUnderNpcTexture 的决定
-        tileTagUnderNpcTexture = GetTileTagUnderNPC(gameObject, tilemapTexture, tileTagsTexture);
-        // tileTagUnderNpcBank 的决定
-        tileTagUnderNpcBank = GetTileTagUnderNPC(gameObject, tilemapBank, tileTagsBank);
-        // tileTagUnderNpcBar 的决定
-        tileTagUnderNpcBar = GetTileTagUnderNPC(gameObject, tilemapBar, tileTagsBar);
-        
-        // 所有的tileTagUnderNpc存放在一个list中，并且忽略空字符串。
-        List<string> allTileTagsUnderNpc = new List<string> {tileTagUnderNpcMain, tileTagUnderNpcTexture, tileTagUnderNpcBank, tileTagUnderNpcBar};
-        allTileTagsUnderNpc.RemoveAll(string.IsNullOrEmpty);
-        return allTileTagsUnderNpc;
+        return null;
     }
 }
