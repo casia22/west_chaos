@@ -5516,11 +5516,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8280388510429542744, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 74.19
+      value: -39.8
       objectReference: {fileID: 0}
     - target: {fileID: 8280388510429542744, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 139.9
+      value: -12.01
       objectReference: {fileID: 0}
     - target: {fileID: 8280388510429542744, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: m_LocalPosition.z
@@ -53187,7 +53187,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 973727248}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -25.87, y: -5.72, z: 0}
+  m_LocalPosition: {x: -26.572, y: -5.688, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 1203104951}
@@ -53245,7 +53245,7 @@ BoxCollider2D:
   m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: -0.26718903, y: -0.31}
+  m_Offset: {x: 0.36, y: -0.42}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0}
@@ -53256,7 +53256,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 1.3657913, y: 0.5240998}
+  m_Size: {x: 1.23, y: 0.43}
   m_EdgeRadius: 0
 --- !u!1 &976589524
 GameObject:
@@ -61590,7 +61590,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 1
   data:
-    dataString: UEsDBBQAAAgIAABAIeyj1HY+dQIAADQFAAALACQAZ3JhcGgwLmpzb24KACAAAAAAAAEAGAAAgD7V3rGdAQCAPtXesZ0BAIA+1d6xnQF1VE2P2jAQ/SvI54ISwvLRWwss2wO7aGm1l1xMPCEWjh3ZzvKx4r937CQkjdQT5s3MmzfP43wRLk0BiVV6oznbKgbk+4C4M/k2aIMvcKFHJff8Bk3OB2c2c0nU57xTyxXioSszKgerefJDHoVLDhAsJU+VztfsCEtlrEE4pcIAhrSyrloi9DUgF/wZLlzJFU/jmTvd8LQIBnc8JiAt6G7q6CmazibRehjM6qJhNJqHk+liNp4hOq0JqvpSJoLmBTA3TEszDpqO4bhKlDhonROMJq6zEoKbWiex18L7sC8y0OCMYJzi2F5bOJq5rhnwY2Yde7f8LU0N2NoWTa8rrtHAipf8VJWrOTWnSt0nFaXrNAy9rIpz+79wqlX+0rQN/VA248npnV4TamzH9S686kj3Hp2pONGDgI8M5KvaaFVKhkGrS1daGhiv2r+PyZYZJKcWr6T2wLJoTW8sb67YzXD3w1+WgueHh/UI7IXyhvvNAI2X8wsF+70xNQWiTsUfA7/psbtgdeCZa2MxVE8pnbyDKrVLJWvvmZumtEulJXi4Fl2ApMJed0hj+zfYi3Xa9iLP1D2lunkda15Ir8TDbX4Q9EI7dX5clsnUeQsmeyut4LJL5iKvaNRSSVltmOlFXd2+1ClNunXHkrN/l4uE6SFMIJxOgsUkieaHYRpFKTxN59F4yhZpsCB++7jESanYVVK9dETx4mTrpcRVaz4yg42mhd93pul5w2+56rjOZar2iQaQbxXDQzpo7IJvk60ZR4/2YC2X/srJV0yESk7A4gdR7GddX6ymccsSk4J/KuuQmCz9VyUmDn6s807DJ4eza96Q3cn9L1BLAwQUAAAICAAAQCHsJsrj1m0AAAB4AAAACQAkAG1ldGEuanNvbgoAIAAAAAAAAQAYAACAPtXesZ0BAIA+1d6xnQEAgD7V3rGdAatWKkstKs7Mz1OyUjDRM9IzNNdRUEovSizIKAaKGII4pZkpIHa0kmFakmFyqqGZiYGlSbKxRZJumrFxWqqpmYWxkVmKZZqBpVIsUH1JZUGqX2JuKkRPQGJJRlpmXkpmXrqee1FmijvIaKXYWgBQSwECLQAUAAAICAAAQCHso9R2PnUCAAA0BQAACwAkAAAAAAAAAAAAAAAAAAAAZ3JhcGgwLmpzb24KACAAAAAAAAEAGAAAgD7V3rGdAQCAPtXesZ0BAIA+1d6xnQFQSwECLQAUAAAICAAAQCHsJsrj1m0AAAB4AAAACQAkAAAAAAAAAAAAAADCAgAAbWV0YS5qc29uCgAgAAAAAAABABgAAIA+1d6xnQEAgD7V3rGdAQCAPtXesZ0BUEsFBgAAAAACAAIAuAAAAHoDAAAAAA==
+    dataString: UEsDBBQAAAgIAABAIew3WWqqdQIAADMFAAALACQAZ3JhcGgwLmpzb24KACAAAAAAAAEAGAAAgD7V3rGdAQCAPtXesZ0BAIA+1d6xnQF1VE2P2jAQ/SvI54ISwsfSWwss28MuaGm1l1xMPCEWjh3ZzvKx4r937CQkjdQT5s3MmzfP43wRLk0BiVV6ozl7VQzI9wFxZ/Jt0AZf4EKPSu75DZqcD85s5pKoz3mnlivEQ1dmVA5W8+SHPAqXHCBYSp4qna/ZEZbKWINwSoUBDGllXbVE6GtALvgzXLiSK57Gc3e64WkRDO54TEBa0N3U0TSazSfRehjM66JhNHoKJ7PFfDxHdFYTVPWlTATNC2BumJZmHDQdw3GVKHHQOicYTVxnJQQ3tU5ir4X3YV9koMEZwTjFsb22cDRFIAN+zKwj71Zv09SArV3R9LriGv2raMlPVZmaU3OqxH1SUbpGw9Crqjhf/xdOtcpfmrahn8lmPDm902tCje2Y3oVXHeXeojMVJ3oQ8JGBfFMbrUrJMGh16UpLA+NV+/cx2TKD5NTildQeWBat543jzQ27Ge5++MtS8PzwcB6BvVDeb78YoPFufqFgvzampkDUqfhj4Dc9dverDjxzbSyG6imlk3dQpXapZO09c9OUdqm0BA/XoguQVNjrDmls/wZ7sU7bXuSZupdUN69jzQPplXi4zQ+CXminzo/LMpk6v4LJtqUVXHbJXOQNjVoqKasNM72oq9uXOqVJt+5YcvbvcpEwPYQJhLNJsJgk0dNhmEZRCtPZUzSesUUaLIjfPi5xUip2lVQvHVG8ONl6KXHVmm/MYKNp4fedaXre8FuuOq5zmap9ogHktmJ4SAeNXfBpsjXj6NEerOXSXzn5iolQyQlY/CCK/azri9U0blliUvBPZR0Sk6X/qMTEwY913mn45HB2zRuyO7n/BVBLAwQUAAAICAAAQCHsJsrj1m0AAAB4AAAACQAkAG1ldGEuanNvbgoAIAAAAAAAAQAYAACAPtXesZ0BAIA+1d6xnQEAgD7V3rGdAatWKkstKs7Mz1OyUjDRM9IzNNdRUEovSizIKAaKGII4pZkpIHa0kmFakmFyqqGZiYGlSbKxRZJumrFxWqqpmYWxkVmKZZqBpVIsUH1JZUGqX2JuKkRPQGJJRlpmXkpmXrqee1FmijvIaKXYWgBQSwECLQAUAAAICAAAQCHsN1lqqnUCAAAzBQAACwAkAAAAAAAAAAAAAAAAAAAAZ3JhcGgwLmpzb24KACAAAAAAAAEAGAAAgD7V3rGdAQCAPtXesZ0BAIA+1d6xnQFQSwECLQAUAAAICAAAQCHsJsrj1m0AAAB4AAAACQAkAAAAAAAAAAAAAADCAgAAbWV0YS5qc29uCgAgAAAAAAABABgAAIA+1d6xnQEAgD7V3rGdAQCAPtXesZ0BUEsFBgAAAAACAAIAuAAAAHoDAAAAAA==
     upgradeData: 
     file_cachedStartup: {fileID: 0}
     data_cachedStartup: 
@@ -292704,6 +292704,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6001604777124530322, guid: 7ee1252ff8e0347f9ad05b3c459d2a98, type: 3}
+      propertyPath: target
+      value: 
+      objectReference: {fileID: 973727249}
     - target: {fileID: 6001604777124530326, guid: 7ee1252ff8e0347f9ad05b3c459d2a98, type: 3}
       propertyPath: m_Name
       value: "\u571F\u532ARed"
