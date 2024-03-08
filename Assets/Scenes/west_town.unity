@@ -5714,9 +5714,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   obj: {fileID: 197094211}
+  targetSceneTag: scene
   tagList:
   - human
   - bullet
+  randomBias: 0
+  target_scene: 
+  scene_distance: []
 --- !u!1 &96408163
 GameObject:
   m_ObjectHideFlags: 0
@@ -7006,9 +7010,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   obj: {fileID: 1146110978}
+  targetSceneTag: scene
   tagList:
   - human
   - bullet
+  randomBias: 0
+  target_scene: 
+  scene_distance: []
 --- !u!61 &143211894
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -16780,7 +16788,7 @@ GameObject:
   - component: {fileID: 201366353}
   m_Layer: 0
   m_Name: "\u65C5\u9986\u4E8C\u5C42\u5BA2\u623F\u533A"
-  m_TagString: Untagged
+  m_TagString: scene
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -34921,9 +34929,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   obj: {fileID: 1853961410}
+  targetSceneTag: scene
   tagList:
   - human
   - bullet
+  randomBias: 0
+  target_scene: 
+  scene_distance: []
 --- !u!1001 &367410440
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -37711,7 +37723,7 @@ GameObject:
   - component: {fileID: 498742688}
   m_Layer: 0
   m_Name: "\u65C5\u9986"
-  m_TagString: Untagged
+  m_TagString: scene
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -40490,9 +40502,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   obj: {fileID: 1757286664}
+  targetSceneTag: scene
   tagList:
   - bullet
   - human
+  randomBias: 0
+  target_scene: 
+  scene_distance: []
 --- !u!61 &607758178
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -44250,9 +44266,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   obj: {fileID: 388971201}
+  targetSceneTag: scene
   tagList:
   - human
   - bullet
+  randomBias: 0
+  target_scene: 
+  scene_distance: []
 --- !u!60 &777225312
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -52034,9 +52054,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   obj: {fileID: 768963041}
+  targetSceneTag: scene
   tagList:
   - human
   - bullet
+  randomBias: 0
+  target_scene: 
+  scene_distance: []
 --- !u!60 &891009435
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -53229,9 +53253,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   obj: {fileID: 1859971581}
+  targetSceneTag: scene
   tagList:
   - human
   - bullet
+  randomBias: 0
+  target_scene: 
+  scene_distance: []
 --- !u!61 &973727252
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -55459,9 +55487,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   obj: {fileID: 5341674}
+  targetSceneTag: scene
   tagList:
   - bullet
   - human
+  randomBias: 0
+  target_scene: 
+  scene_distance: []
 --- !u!114 &1075307933
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -57280,7 +57312,7 @@ GameObject:
   - component: {fileID: 1154245326}
   m_Layer: 0
   m_Name: "\u8B66\u5C40"
-  m_TagString: Untagged
+  m_TagString: scene
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -57953,7 +57985,7 @@ GameObject:
   - component: {fileID: 1168819697}
   m_Layer: 0
   m_Name: "\u8B66\u957F\u5BB6"
-  m_TagString: Untagged
+  m_TagString: scene
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -60700,9 +60732,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   obj: {fileID: 1682137231}
+  targetSceneTag: scene
   tagList:
   - human
   - bullet
+  randomBias: 0
+  target_scene: 
+  scene_distance: []
 --- !u!60 &1230287612
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -265859,7 +265895,7 @@ GameObject:
   - component: {fileID: 1495036702}
   m_Layer: 0
   m_Name: "Elon\u5BB6"
-  m_TagString: Untagged
+  m_TagString: scene
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -267158,9 +267194,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   obj: {fileID: 1625794145}
+  targetSceneTag: scene
   tagList:
   - human
   - bullet
+  randomBias: 0
+  target_scene: 
+  scene_distance: []
 --- !u!4 &1561134187 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7022486483308084809, guid: 079402a9ebeda46578675e864a26ed42, type: 3}
@@ -275152,9 +275192,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   obj: {fileID: 1615820814}
+  targetSceneTag: scene
   tagList:
   - human
   - bullet
+  randomBias: 0
+  target_scene: 
+  scene_distance: []
 --- !u!4 &1709479276 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5000813827957601503, guid: 23716cc07a061ba4385b89ce9e6a155d, type: 3}
@@ -290076,7 +290120,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   obj: {fileID: 2051193641}
+  targetSceneTag: scene
   tagList: []
+  randomBias: 0
+  target_scene: 
+  scene_distance: []
 --- !u!1 &2089556593
 GameObject:
   m_ObjectHideFlags: 0
@@ -291343,9 +291391,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   obj: {fileID: 396318897}
+  targetSceneTag: scene
   tagList:
   - human
   - bullet
+  randomBias: 0
+  target_scene: 
+  scene_distance: []
 --- !u!1 &2133549180
 GameObject:
   m_ObjectHideFlags: 0
@@ -291433,9 +291485,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   obj: {fileID: 1017092243}
+  targetSceneTag: scene
   tagList:
   - human
   - bullet
+  randomBias: 0
+  target_scene: 
+  scene_distance: []
 --- !u!1 &2133996356
 GameObject:
   m_ObjectHideFlags: 0
@@ -292707,7 +292763,7 @@ PrefabInstance:
     - target: {fileID: 6001604777124530322, guid: 7ee1252ff8e0347f9ad05b3c459d2a98, type: 3}
       propertyPath: target
       value: 
-      objectReference: {fileID: 973727249}
+      objectReference: {fileID: 0}
     - target: {fileID: 6001604777124530326, guid: 7ee1252ff8e0347f9ad05b3c459d2a98, type: 3}
       propertyPath: m_Name
       value: "\u571F\u532ARed"
