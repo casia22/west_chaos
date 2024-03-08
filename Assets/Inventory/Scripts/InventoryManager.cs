@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 // 背包管理器类，用于控制游戏中的物品背包系统。
@@ -11,16 +12,21 @@ public class InventoryManager : MonoBehaviour
 
     // 存储玩家背包数据的Inventory对象。
     public Inventory bag;
+
     // 用于存放物品槽的GameObject，通常是一个UI面板。
     public GameObject slotGrid;
+
     // 物品槽的预制体，用于动态生成物品槽。
     // public Slot slotPrefab;
     public GameObject emptySlot;
+
     // 用于显示选中物品信息的Text组件。
     public Text itemInformation;
-    
+
     public List<GameObject> slots = new List<GameObject>();
     
+    public AttackByClick attackByClick;
+
     // Awake方法在脚本实例被加载时调用。
     void Awake()
     {
@@ -30,7 +36,7 @@ public class InventoryManager : MonoBehaviour
         // 将当前的实例赋值给instance，实现单例模式。
         instance = this;
     }
-    
+
     // OnEnable方法在对象变为可用或激活状态时调用。
     private void OnEnable()
     {
@@ -43,8 +49,6 @@ public class InventoryManager : MonoBehaviour
         instance.itemInformation.text = itemDescription;
     }
     
-    
-    // 刷新背包界面上的物品槽，显示最新的物品信息。
     public static void RefreshItem()
     {
         // 先删除所有现有的物品槽。
@@ -64,7 +68,46 @@ public class InventoryManager : MonoBehaviour
             instance.slots.Add(Instantiate(instance.emptySlot, instance.slotGrid.transform));
             instance.slots[i].GetComponent<Slot>().slotID = i;
             instance.slots[i].GetComponent<Slot>().SetupSlot(items[i], counts[i]);
+            if (i == 0)
+            {
+                instance.slots[i].GetComponent<Slot>().highlightSlot(true);
+            }
         }
     }
 
+    void Update()
+    {
+        // 监听鼠标左键点击事件
+        if (Input.GetMouseButtonDown(0) && !EventSystem.current.IsPointerOverGameObject() &&
+            instance.bag.GetItems().Count > 0)
+        {
+            // 使用第一个物品
+            UseFirstItem();
+            Debug.Log("click");
+        }
+    }
+
+    public static void UseFirstItem()
+    {
+        Item item = instance.bag.GetItemById(0);
+        if (item != null)
+        {
+            Debug.Log("Use item " + item.itemName);
+            switch (item.itemType)
+            {
+                case Item.ItemType.Consumable:
+                    instance.bag.ReduceItemCount(item, 1);
+                    break;
+                case Item.ItemType.Equipment:
+                    break;
+                case Item.ItemType.Weapon:
+                    instance.attackByClick.Attack();
+                    break;
+                case Item.ItemType.Material:
+                    break;
+            }
+
+            RefreshItem();
+        }
+    }
 }

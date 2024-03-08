@@ -5,21 +5,33 @@ using UnityEngine.UI;
 
 public class Slot : MonoBehaviour
 {
-    public int slotID;  // 用于标识物品槽的ID
+    public int slotID; // 用于标识物品槽的ID
     public Item slotItem;
     public Image slotImage;
     public Text slotCount;
-    
+
     public GameObject itemInSlot;
-    
+
     public void ItemOnClicked()
     {
-        if(slotItem)
+        if (slotItem)
         {
             InventoryManager.UpdateItemInfo(slotItem.itemInfo);
         }
     }
-    
+
+    public void highlightSlot(bool highlight)
+    {
+        if (highlight)
+        {
+            GetComponent<Image>().color = Color.yellow;
+        }
+        else
+        {
+            GetComponent<Image>().color = Color.white;
+        }
+    }
+
     public void SetupSlot(Item item, int count = 0)
     {
         if (item == null)
@@ -27,6 +39,7 @@ public class Slot : MonoBehaviour
             itemInSlot.SetActive(false);
             return;
         }
+
         slotItem = item;
         slotImage.sprite = item.itemImage;
         slotCount.text = count.ToString();

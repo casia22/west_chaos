@@ -59,7 +59,7 @@ public class ItemToDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDr
         else
         {
             // 拖拽到了UI界面之外，考虑删除或丢弃物品
-            thisItem = bag.GetItem(currentItemID);
+            thisItem = bag.GetItemById(currentItemID);
             bag.RemoveItem(thisItem);
             Destroy(gameObject); // 销毁拖拽的物品GameObject
 

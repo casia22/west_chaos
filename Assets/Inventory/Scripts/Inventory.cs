@@ -21,7 +21,7 @@ public class Inventory : ScriptableObject
     }
     
     // 获取物品
-    public Item GetItem(int index)
+    public Item GetItemById(int index)
     {
         if (index >= 0 && index < items.Count)
         {
@@ -113,6 +113,20 @@ public class Inventory : ScriptableObject
         {
             counts[index] = 0;
             items[index] = null;
+        }
+    }
+    
+    public void ReduceItemCount(Item item, int count)
+    {
+        int index = items.IndexOf(item);
+        if (index != -1)
+        {
+            counts[index] -= count;
+            if (counts[index] <= 0)
+            {
+                counts[index] = 0;
+                items[index] = null;
+            }
         }
     }
     
