@@ -14,6 +14,7 @@ TagManager:
   - wood_floor
   - sand_floor
   - stone_floor
+  - item
   layers:
   - Default
   - TransparentFX
