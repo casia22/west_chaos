@@ -82,46 +82,15 @@ public class InventoryManager : MonoBehaviour
             instance.bag.GetItems().Count > 0)
         {
             // 使用第一个物品
-            UseItem(0);
+            instance.bag.UseItem(instance.bag.GetItemById(0));
+            RefreshItem();
             Debug.Log("click");
         }
         // 监听键盘G键，用于丢弃物品
         if (Input.GetKeyDown(KeyCode.G))
         {
             // 丢弃第一个物品
-            DropItem(0);
-        }
-    }
-
-    public static void UseItem(int index)
-    {
-        Item item = instance.bag.GetItemById(index);
-        if (item != null)
-        {
-            Debug.Log("Use item " + item.itemName);
-            switch (item.itemType)
-            {
-                case Item.ItemType.Consumable:
-                    instance.bag.ReduceItemCount(item, 1);
-                    break;
-                case Item.ItemType.Equipment:
-                    break;
-                case Item.ItemType.Weapon:
-                    instance.attackByClick.Attack();
-                    break;
-                case Item.ItemType.Material:
-                    break;
-            }
-
-            RefreshItem();
-        }
-    }
-    
-    public static void DropItem(int index)
-    {
-        Item item = instance.bag.GetItemById(index);
-        if (item != null)
-        {
+            Item item = instance.bag.GetItemById(0);
             Debug.Log("Drop item " + item.itemName);
             (Vector3 playerPosition, Quaternion playerRotation) = GetPlayerTransform();
             Debug.Log("playerPosition " + playerPosition);
@@ -131,13 +100,13 @@ public class InventoryManager : MonoBehaviour
             instance.bag.ReduceItemCount(item, 1);
             instance.bag.SpawnItemOnGround(item, 1, playerPosition, playerRotation);
 
-            // 确保物品生成后有一个无法被立即拾取的时间窗口
-
+            // todo 确保物品生成后有一个无法被立即拾取的时间窗口
 
             // 更新物品槽信息
             RefreshItem();
         }
     }
+    
 
     
     // 这个方法返回玩家的位置和旋转

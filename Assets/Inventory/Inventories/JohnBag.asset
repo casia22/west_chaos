@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: JohnBag
   m_EditorClassIdentifier: 
   items:
+  - {fileID: 11400000, guid: 7315b0df150b44151bb5e55b73ac9249, type: 2}
+  - {fileID: 11400000, guid: a4746d3451b7b4f0fa7fcabc4e414140, type: 2}
   - {fileID: 0}
   - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  counts: 00000000000000000000000000000000
-  itemPrefab: {fileID: 2481971207686368454, guid: 585951761ecb340f793ba6b7cc275e3e, type: 3}
+  counts: 2d000000020000000000000000000000
+  itemPrefab: {fileID: 2830161094422450850, guid: 38c4dc37184bf40b3a0b50fce95b645a, type: 3}

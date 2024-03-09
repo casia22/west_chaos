@@ -159,4 +159,26 @@ public class Inventory : ScriptableObject
             ReduceItemCount(item, count);
         }
     }
+    
+    // 使用物品
+    public void UseItem(Item item)
+    {
+        if (item != null)
+        {
+            switch (item.itemType)
+            {
+                case Item.ItemType.Consumable:
+                    ReduceItemCount(item, 1);
+                    break;
+                case Item.ItemType.Equipment:
+                    break;
+                case Item.ItemType.Weapon:
+                    // todo if bullet in items, then reduce bullet
+                    ReduceItemCount(item, 1);
+                    break;
+                case Item.ItemType.Material:
+                    break;
+            }
+        }
+    }
 }
