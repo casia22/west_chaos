@@ -18,7 +18,7 @@ public class PlayerControl : MonoBehaviour
     bool isBagOpen;
 
     //starting right direction 
-    private Vector2 lookDirection = new Vector2(0, 0);
+    [HideInInspector] public Vector2 lookDirection = new Vector2(0, 0);
     private Vector2 pre_position = new Vector2(0, 0);
     Vector2 moveV;
     float anim_x;

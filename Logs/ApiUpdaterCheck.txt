@@ -798,3 +798,53 @@ C# parse time         : 304ms
 candidates check time : 310ms
 console write time    : 0ms
 
+[api-updater (non-obsolete-error-filter)] 2024/3/9 2:13:09 : Starting D:/NotesWork/modeling/unity/Unity2020.3/Editor/Data/Tools/ScriptUpdater/APIUpdater.NonObsoleteApiUpdaterDetector.exe
+[api-updater (non-obsolete-error-filter)] 
+----------------------------------
+jit/startup time      : 846.6927ms
+moved types parse time: 104ms
+candidates parse time : 2ms
+C# parse time         : 454ms
+candidates check time : 104ms
+console write time    : 1ms
+
+[api-updater (non-obsolete-error-filter)] 2024/3/9 16:21:13 : Starting D:/NotesWork/modeling/unity/Unity2020.3/Editor/Data/Tools/ScriptUpdater/APIUpdater.NonObsoleteApiUpdaterDetector.exe
+[api-updater (non-obsolete-error-filter)] 
+----------------------------------
+jit/startup time      : 195.5255ms
+moved types parse time: 72ms
+candidates parse time : 1ms
+C# parse time         : 285ms
+candidates check time : 73ms
+console write time    : 1ms
+
+[api-updater (non-obsolete-error-filter)] 2024/3/9 16:23:03 : Starting D:/NotesWork/modeling/unity/Unity2020.3/Editor/Data/Tools/ScriptUpdater/APIUpdater.NonObsoleteApiUpdaterDetector.exe
+[api-updater (non-obsolete-error-filter)] 
+----------------------------------
+jit/startup time      : 85.7689ms
+moved types parse time: 63ms
+candidates parse time : 2ms
+C# parse time         : 236ms
+candidates check time : 71ms
+console write time    : 0ms
+
+[api-updater (non-obsolete-error-filter)] 2024/3/9 16:56:37 : Starting D:/NotesWork/modeling/unity/Unity2020.3/Editor/Data/Tools/ScriptUpdater/APIUpdater.NonObsoleteApiUpdaterDetector.exe
+[api-updater (non-obsolete-error-filter)] 
+----------------------------------
+jit/startup time      : 131.407ms
+moved types parse time: 66ms
+candidates parse time : 1ms
+C# parse time         : 229ms
+candidates check time : 70ms
+console write time    : 0ms
+
+[api-updater (non-obsolete-error-filter)] 2024/3/9 16:57:29 : Starting D:/NotesWork/modeling/unity/Unity2020.3/Editor/Data/Tools/ScriptUpdater/APIUpdater.NonObsoleteApiUpdaterDetector.exe
+[api-updater (non-obsolete-error-filter)] 
+----------------------------------
+jit/startup time      : 90.7572ms
+moved types parse time: 62ms
+candidates parse time : 2ms
+C# parse time         : 236ms
+candidates check time : 92ms
+console write time    : 0ms
+
