@@ -71,7 +71,6 @@ public class Teleporter : MonoBehaviour
                 Speaker sp = General.SearchChildComponent<Speaker>(pc.transform);
                 // 终止npc的移动动作
                 if (sp) {
-                    sp.scene = target_scene; // 将最近的场景对象名称赋给speaker的scene属性
                     if(sp.action=="move" || sp.action == "mov")
                     {
                         sp.action = "";
