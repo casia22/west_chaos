@@ -6,7 +6,7 @@ public class WeaponCtrl: MonoBehaviour
 {
     public GameObject bulletPrefab; // 子弹预制体
     public float bulletSpeed = 10f; // 子弹速度
-    public AudioSource shotSound; // 出厂音效
+    public AudioClip stuckSound;
     public Animator anim;
     
     public void Attack(Vector3 direction)
@@ -38,9 +38,17 @@ public class WeaponCtrl: MonoBehaviour
         // 根据方向计算子弹旋转角度
         float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
         bulletRb.rotation = angle - 90f;
-        
-        // 播放射击音效// 声音不可以停止
-        if(shotSound) shotSound.Play();
-        
+    }
+    
+    public void WeaponStuck()
+    {
+        // 创建一个临时的GameObject来播放音效，以避免在子弹销毁后音效中断
+        GameObject tempAudioSource = new GameObject("TempFireAudio");
+        tempAudioSource.transform.position = transform.position;
+        AudioSource audioSource = tempAudioSource.AddComponent<AudioSource>();
+        audioSource.clip = stuckSound;
+        audioSource.volume = 1.0f;
+        audioSource.Play(); // 播放音效
+        Destroy(tempAudioSource, stuckSound.length); // 在音效播放完毕后销毁这个临时的GameObject
     }
 }

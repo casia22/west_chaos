@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   itemName: bullet
   itemImage: {fileID: -7426417008130601713, guid: 8ca9dc75ab5784c71b58cfeb9224a0bd, type: 3}
-  itemType: 0
+  itemType: 3
   itemInfo: The bullet that can be picked up.

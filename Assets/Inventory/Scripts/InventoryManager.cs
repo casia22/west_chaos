@@ -11,17 +11,9 @@ public class InventoryManager : MonoBehaviour
     // 单例模式的实例变量，确保游戏中只有一个InventoryManager实例。
     static InventoryManager instance;
 
-    // 存储玩家背包数据的Inventory对象。
     public Inventory bag;
-
-    // 用于存放物品槽的GameObject，通常是一个UI面板。
     public GameObject slotGrid;
-
-    // 物品槽的预制体，用于动态生成物品槽。
-    // public Slot slotPrefab;
     public GameObject emptySlot;
-
-    // 用于显示选中物品信息的Text组件。
     public Text itemInformation;
 
     public List<GameObject> slots = new List<GameObject>();
@@ -140,10 +132,8 @@ public class InventoryManager : MonoBehaviour
                 case Item.ItemType.Equipment:
                     break;
                 case Item.ItemType.Weapon:
-                    // todo if bullet in items, then reduce bullet
-                    // 检查是否存在名为bullet的物品在物品中，并减少子弹数量
                     List<Item> items = instance.bag.GetItems();
-                    for (int i = 0; i < items.Count; i++)
+                    for (int i = 0; i < items.Count; i++)  // 检查是否存在名为bullet的物品在物品中，并减少子弹数量
                     {
                         if (items[i] != null && items[i].itemName.Equals("bullet", StringComparison.OrdinalIgnoreCase))
                         {
@@ -151,14 +141,15 @@ public class InventoryManager : MonoBehaviour
                             Vector3 mousePosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
                             mousePosition.z = 0f;
         
-                            // 计算子弹方向
-                            Vector3 direction = (mousePosition - player.transform.position).normalized;
+                            Vector3 direction = (mousePosition - player.transform.position).normalized;  // 计算子弹方向
                             player.GetComponentInChildren<WeaponCtrl>().Attack(direction);
                             instance.bag.ReduceItemCount(items[i], 1); // 减少一个子弹
                             Debug.Log("Used one bullet");
                             break; // 假设只需要使用一个子弹，找到并减少数量后即退出循环
                         }
                     }
+                    Debug.Log("No bullet");
+                    player.GetComponentInChildren<WeaponCtrl>().WeaponStuck();
                     break;
                 case Item.ItemType.Material:
                     break;

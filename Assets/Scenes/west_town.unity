@@ -125824,7 +125824,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   bulletPrefab: {fileID: 1199142810249688235, guid: 760c9c6a5fb46e64ba7fed4981f9f08e, type: 3}
   bulletSpeed: 10
-  shotSound: {fileID: 0}
+  stuckSound: {fileID: 8300000, guid: 4112d180a562c462b9f978d4fbdbcfee, type: 3}
   anim: {fileID: 1302203614}
 --- !u!1001 &1661974236
 PrefabInstance:
