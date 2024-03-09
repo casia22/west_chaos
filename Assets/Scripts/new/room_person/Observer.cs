@@ -103,5 +103,10 @@ public class Observer : MonoBehaviour
         // 使用Concat()方法拼接两个列表
         speaker.observation.items = itemInSight.Concat(objectInSight).ToList();
         speaker.observation.locations = locationInSight;
+        // 更新当前地点，每隔1秒更新一次
+        if (Time.frameCount % 60 == 0)
+        {
+            GetCurrentScene();
+        }
     }
 }
