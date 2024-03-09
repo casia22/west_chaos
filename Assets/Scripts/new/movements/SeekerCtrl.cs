@@ -10,6 +10,7 @@ public class SeekerCtrl : MonoBehaviour
     public AIDestinationSetter destSetter;
     public float arriveDistanceThreshold=1f;
     public float maxToleranceTime=50f;
+    public bool keepUpAfterArrive = false;
     
     [DisplayOnly] public bool wanaMove;
     [DisplayOnly] public Transform target;
@@ -30,6 +31,8 @@ public class SeekerCtrl : MonoBehaviour
     private bool getHit=false;
     private Vector3 turn_axis;
     private float default_endReachedDistance;
+    private float default_maxSpeed;
+    private bool default_keepUpAfterArrive;
 
     float cac_dist2D(Transform orin, Transform target)
     {
@@ -73,6 +76,7 @@ public class SeekerCtrl : MonoBehaviour
             moveStatus = "fail";
             moveFeedback = "被东西卡住了。";
             isStatusUpdated = true;
+            stop();
         }
         else //错误在开始进行动作时触发该函数，则重新关闭已出发标志，让未来继续触发
         {
@@ -84,6 +88,7 @@ public class SeekerCtrl : MonoBehaviour
         moveStatus = "fail";
         moveFeedback = "移动好久都没到。";
         isStatusUpdated = true;
+        stop();
     }
     
     void action_success_func()
@@ -91,6 +96,7 @@ public class SeekerCtrl : MonoBehaviour
         moveStatus = "done";
         moveFeedback = $"成功抵达了{targetName}。";
         isStatusUpdated = true;
+        if (!keepUpAfterArrive) stop();
         Debug.Log($"action success *********************************");
     }
     
@@ -106,6 +112,8 @@ public class SeekerCtrl : MonoBehaviour
         isStatusUpdated = false;
         isTransported = false;
         default_endReachedDistance = aiPath.endReachedDistance;
+        default_maxSpeed = aiPath.maxSpeed;
+        default_keepUpAfterArrive = keepUpAfterArrive;
     }
 
     void FixedUpdate()
@@ -173,10 +181,12 @@ public class SeekerCtrl : MonoBehaviour
             moveStatus = "acting";
             stuckTime = 0f;
             aiPath.endReachedDistance = default_endReachedDistance; //默认还原aipath预设的停止位置
+            aiPath.maxSpeed = default_maxSpeed;
+            keepUpAfterArrive = default_keepUpAfterArrive;
         }
     }
     
-    public void reset()//受外部控制
+    public void stop()//受外部控制
     {
         destSetter.target = null;
         target = null;

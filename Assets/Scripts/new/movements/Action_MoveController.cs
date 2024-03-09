@@ -37,7 +37,7 @@ public class Action_MoveController : MonoBehaviour
             }
             else if (speaker.action=="")
             {
-                seekctrl.reset();
+                seekctrl.stop();
             }
         }
         
