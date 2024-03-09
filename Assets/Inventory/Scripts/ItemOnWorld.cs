@@ -20,19 +20,20 @@ public class ItemOnWorld : MonoBehaviour
             
                 if (bag != null)
                 {
-                    AddNewItem(bag);
+                    bag.AddItem(thisItem);
+                    InventoryManager.RefreshItem();
                     Destroy(gameObject);
+                    // if (thisItem.itemType == Item.ItemType.Consumable)
+                    // {
+                    //     bag.AddItem(thisItem);
+                    //     InventoryManager.RefreshItem();
+                    //     Destroy(gameObject);
+                    // }
                 }
             }
         }
     }
-
     
-    public void AddNewItem(Inventory bag)
-    {
-        bag.AddItem(thisItem);
-        InventoryManager.RefreshItem();
-    }
     
     public void SetupItem(Item newItem)
     {

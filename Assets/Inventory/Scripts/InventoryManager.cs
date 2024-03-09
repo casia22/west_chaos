@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -25,7 +26,9 @@ public class InventoryManager : MonoBehaviour
 
     public List<GameObject> slots = new List<GameObject>();
     
-    public AttackByClick attackByClick;
+    public GameObject player;
+
+    
 
     // Awake方法在脚本实例被加载时调用。
     void Awake()
@@ -82,7 +85,7 @@ public class InventoryManager : MonoBehaviour
             instance.bag.GetItems().Count > 0)
         {
             // 使用第一个物品
-            instance.bag.UseItem(instance.bag.GetItemById(0));
+            UseItem(instance.bag.GetItemById(0));
             RefreshItem();
             Debug.Log("click");
         }
@@ -121,6 +124,45 @@ public class InventoryManager : MonoBehaviour
         {
             // 如果找不到玩家，返回默认值
             return (Vector3.zero, Quaternion.identity);
+        }
+    }
+    
+    // 使用物品
+    public void UseItem(Item item)
+    {
+        if (item != null)
+        {
+            switch (item.itemType)
+            {
+                case Item.ItemType.Consumable:
+                    instance.bag.ReduceItemCount(item, 1);
+                    break;
+                case Item.ItemType.Equipment:
+                    break;
+                case Item.ItemType.Weapon:
+                    // todo if bullet in items, then reduce bullet
+                    // 检查是否存在名为bullet的物品在物品中，并减少子弹数量
+                    List<Item> items = instance.bag.GetItems();
+                    for (int i = 0; i < items.Count; i++)
+                    {
+                        if (items[i] != null && items[i].itemName.Equals("bullet", StringComparison.OrdinalIgnoreCase))
+                        {
+                            // 获取鼠标位置
+                            Vector3 mousePosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
+                            mousePosition.z = 0f;
+        
+                            // 计算子弹方向
+                            Vector3 direction = (mousePosition - player.transform.position).normalized;
+                            player.GetComponentInChildren<WeaponCtrl>().Attack(direction);
+                            instance.bag.ReduceItemCount(items[i], 1); // 减少一个子弹
+                            Debug.Log("Used one bullet");
+                            break; // 假设只需要使用一个子弹，找到并减少数量后即退出循环
+                        }
+                    }
+                    break;
+                case Item.ItemType.Material:
+                    break;
+            }
         }
     }
 }
