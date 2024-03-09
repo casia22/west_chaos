@@ -5,10 +5,11 @@ using UnityEngine;
 public class ItemOnWorld : MonoBehaviour
 {
     public Item thisItem;
+    public SpriteRenderer spriteRenderer;
     
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.gameObject.CompareTag("human"))
+        if (other.gameObject.CompareTag("human") || other.gameObject.CompareTag("Player"))
         {
             // PlayerControl是挂载在NPC或玩家上的脚本，用于引用Inventory ScriptableObject
             PlayerControl playerScript = other.GetComponent<PlayerControl>();
@@ -31,5 +32,11 @@ public class ItemOnWorld : MonoBehaviour
     {
         bag.AddItem(thisItem);
         InventoryManager.RefreshItem();
+    }
+    
+    public void SetupItem(Item newItem)
+    {
+        thisItem = newItem;
+        spriteRenderer.sprite = newItem.itemImage;
     }
 }
