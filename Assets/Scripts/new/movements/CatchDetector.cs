@@ -11,9 +11,11 @@ public class CatchDetector : MonoBehaviour
     [DisplayOnly] public bool captured = false;
     [DisplayOnly] public bool captured2Jail = false;
 
-    [DisplayOnly] [SerializeField] private GameObject obj = null;
+    [DisplayOnly] [SerializeField] private GameObject saved_obj = null;
     [DisplayOnly] [SerializeField] private Rigidbody2D rb = null;
     [SerializeField] private RigidbodyParameters rb_parameters=new RigidbodyParameters();
+    [DisplayOnly] [SerializeField] private bool isPlayer;
+    //[DisplayOnly] [SerializeField] private string tag;
     
     // 创建一个用于保存刚体参数的结构体
     struct RigidbodyParameters
@@ -50,9 +52,13 @@ public class CatchDetector : MonoBehaviour
     {
         transform.DetachChildren();
         captured=false;
+        captured2Jail=false;
     }
     private void restrict_object(GameObject obj)
     {
+        saved_obj = obj;
+        //tag = obj.tag;
+        //obj.tag = "untagged";
         //将other.gameObject变成当前物体的子物体
         obj.transform.SetParent(transform);
         //将other.gameObject的位置设为当前物体的位置
@@ -60,6 +66,9 @@ public class CatchDetector : MonoBehaviour
         Rigidbody2D temp_rb = obj.GetComponent<Rigidbody2D>();
         //save the rigidbody of the obj
         save_parameters(temp_rb, ref rb_parameters);
+        PlayerControl tmp_pc = obj.GetComponent<PlayerControl>();
+        isPlayer = tmp_pc.isPlayer;
+        tmp_pc.isPlayer = false;
         //删除obj的刚体
         Destroy(temp_rb);
         //set the collider of the obj to trigger//这是为了避免抓住的人与其他物体发生碰撞
@@ -77,6 +86,8 @@ public class CatchDetector : MonoBehaviour
         obj.transform.position = jail.position;
         //add the rigidbody to the obj and set the parameter of saved rb to the obj's rb
         set_parameters(obj.AddComponent<Rigidbody2D>(), rb_parameters);
+        obj.GetComponent<PlayerControl>().isPlayer = isPlayer;
+        //obj.tag = tag;
         //set the collider of the obj to normal
         obj.GetComponent<Collider2D>().isTrigger = false;
         //set the obj sr to normal
@@ -86,7 +97,7 @@ public class CatchDetector : MonoBehaviour
         sr.GetComponent<Animator>().enabled = true;
         //reset the catchTargetName and obj //to avoid the released object to be caught again
         catchTargetName = "";
-        obj = null;
+        saved_obj = null;
     }
     //****捕获与释放****//
     
@@ -96,15 +107,14 @@ public class CatchDetector : MonoBehaviour
         PlayerControl pc = other.GetComponent<PlayerControl>();
         if (pc && catchTargetName == pc.name && !captured)
         {
-            obj = other.gameObject;
-            restrict_object(obj);
+            restrict_object(other.gameObject);
             captured = true;
         }
 
         if (captured && other.name == jailObjName)
         {
             release_all();
-            free_object(obj,other.transform);
+            free_object(saved_obj,other.transform);
             captured2Jail = true;
         }
     }

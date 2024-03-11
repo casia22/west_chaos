@@ -63,9 +63,10 @@ public class SeekerCtrl : MonoBehaviour
     {
         float dist = Vector3.Distance(transform.position, last_position);
         isMoving = (dist > 0.01f);
-        isTransported = (dist > 2f);
+        isTransported = (dist > 10f);
         if (isMoving) stuckTime = 0f;
         else if(stuckTime<maxToleranceTime) stuckTime += position_check_timestep;
+        last_position = transform.position;
     }
     
     void move_fail_by_stuck()
@@ -161,9 +162,6 @@ public class SeekerCtrl : MonoBehaviour
             CancelInvoke("action_success_func");
             action_success_func();
         }
-        
-        last_position = transform.position;
-        
     }
 
     public void start_moving(string target_name, Transform the_target)//受外部控制，强制被移动

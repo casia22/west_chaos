@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 public class Action_CatchController : MonoBehaviour
 {
@@ -9,8 +10,12 @@ public class Action_CatchController : MonoBehaviour
     public SeekerCtrl seekctrl;
     public GameObject catchHand;
     public PlayerControl topScript;
+    public Transform transportTarget;
     public Transform jailTarget;
-
+    public Transform outOfJailTarget_option;
+    
+    private uint status_num = 0;
+    [SerializeField] private string status = "";
     private CatchDetector catchDetector;
 
     public void Start()
@@ -34,6 +39,7 @@ public class Action_CatchController : MonoBehaviour
                     if (anchor != null && anchor.name.Contains(speaker.actionObject))
                     {
                         seekctrl.start_moving(speaker.actionObject, anchor.transform);
+                        status_num = 1;
                         seekctrl.aiPath.endReachedDistance = 0f;//与pick逻辑相同，不要留有余量
                         seekctrl.keepUpAfterArrive = true;
                         catchDetector.catchTargetName = anchor.name;
@@ -51,10 +57,18 @@ public class Action_CatchController : MonoBehaviour
         //custom接收
         if (speaker.action == "catch")
         {
-            if (catchDetector.captured)//这是一个中间成功信号
+            if (catchDetector.captured && status_num<2)//这是一个中间成功信号
+            {
+                seekctrl.start_moving(transportTarget.name, transportTarget);
+                seekctrl.aiPath.endReachedDistance = 0f;//不要留有余量
+                status_num = 2;
+            }
+            if (seekctrl.isStatusUpdated && seekctrl.moveStatus == "done" && status_num == 2)
             {
                 seekctrl.start_moving(jailTarget.name, jailTarget);
                 seekctrl.aiPath.endReachedDistance = 0f;//不要留有余量
+                status_num = 3;
+                seekctrl.isStatusUpdated = false;
             }
             if (catchDetector.captured2Jail)
             {
@@ -62,8 +76,19 @@ public class Action_CatchController : MonoBehaviour
                 speaker.actionFeedback = $"成功抓获{speaker.actionObject}并送到了监狱。";
                 speaker.flag_GetAction = true;
                 seekctrl.isStatusUpdated = false;
+                status_num = 4;
+                if (outOfJailTarget_option)
+                {
+                    seekctrl.start_moving(outOfJailTarget_option.name, outOfJailTarget_option);
+                    seekctrl.aiPath.endReachedDistance = 0f;//不要留有余量
+                }
             }
-            if (seekctrl.moveStatus == "fail")
+            
+            
+            
+            
+            
+            if (seekctrl.isStatusUpdated && seekctrl.moveStatus == "fail" && status_num != 4)
             {
                 if (seekctrl.moveFeedback.Contains("卡住"))
                 {
@@ -80,7 +105,32 @@ public class Action_CatchController : MonoBehaviour
                     speaker.flag_GetAction = true;
                     seekctrl.isStatusUpdated = false;
                 }
+                status = "";
+            }
 
+            if (seekctrl.isStatusUpdated && seekctrl.moveStatus == "done" && status_num == 4)
+            {
+                status_num = 0;
+            }
+            
+            //对status_num的各个值，赋予status不同名字
+            switch (status_num)
+            {
+                case 0: //idle
+                    status = "";
+                    break;
+                case 1: //catching
+                    status = "抓捕中";
+                    break;
+                case 2: //transporting
+                    status = "运送中";
+                    break;
+                case 3: //jailing
+                    status = "关押中";
+                    break;
+                case 4: //outOfJail
+                    status = "离开中";
+                    break;
             }
         }
     }
