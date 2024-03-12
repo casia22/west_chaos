@@ -58,10 +58,12 @@ public class ItemToDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDr
         }
         else
         {
-            // 拖拽到了UI界面之外，考虑删除或丢弃物品
-            thisItem = bag.GetItem(currentItemID);
-            bag.RemoveItem(thisItem);
-            Destroy(gameObject); // 销毁拖拽的物品GameObject
+            transform.SetParent(originalParent); // 将当前物品的父对象设置为原来的父对象（Slot），确保它显示在UI界面上。
+            transform.position = originalParent.position;
+            // // 拖拽到了UI界面之外，考虑删除或丢弃物品
+            // thisItem = bag.GetItemById(currentItemID);
+            // bag.RemoveItem(thisItem);
+            // Destroy(gameObject); // 销毁拖拽的物品GameObject
 
         }
         GetComponent<CanvasGroup>().blocksRaycasts = true;
