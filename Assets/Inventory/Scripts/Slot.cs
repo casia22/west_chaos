@@ -42,6 +42,7 @@ public class Slot : MonoBehaviour
 
         slotItem = item;
         slotImage.sprite = item.itemImage;
+        slotImage.SetNativeSize();
         slotCount.text = count.ToString();
     }
 }
