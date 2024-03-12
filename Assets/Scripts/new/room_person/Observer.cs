@@ -43,6 +43,7 @@ public class Observer : MonoBehaviour
             {
                 min_distance = distance; // 更新最小距离
                 speaker.scene = sc.name; // 将最近的场景对象名称赋给speaker的scene属性
+                speaker.scene_obj = sc; // 将最近的场景对象赋给speaker的scene_obj属性
             }
         }
     }
