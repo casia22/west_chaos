@@ -151,6 +151,29 @@ public struct FullActionFormat
     public List<string> parameters;//["你吃饭了没？"],
 }
 
+
+// Talk Module 20240312
+// Player to NPC 对话包格式
+[Serializable]
+public struct TalkFormat
+{
+    public string func; // talk2npc
+    public string npcName; 
+    public string time; //"2021-01-01 12:00:00", # 游戏世界的时间戳
+    public string scenarioName;
+    public NPCStateFormat npcState;
+    public string playerName;
+    public string speechContent;
+    public List<string> itemsVisible;
+    public string state;
+}
+
+
+
+
+
+
+
 //the dialog ctrl class for every scene
 public class DialogScene
 {
@@ -287,6 +310,28 @@ public class DialogScene
 
         SendData(confirm_data);
     }
+    
+    // 创建并发送Talk包
+    public void Talk2Npc(string npcName, string scenarioName, NPCStateFormat npcState, string playerName, string speechContent, List<string> itemsVisible, string state)
+    {
+        TalkFormat talkData = new TalkFormat
+        {
+            func = "talk2npc",
+            npcName = npcName,
+            time = time,
+            scenarioName = scenarioName,
+            npcState = npcState,
+            playerName = playerName,
+            speechContent = speechContent,
+            itemsVisible = itemsVisible,
+            state = state
+        };
+        SendData(talkData);
+    }
+    
+    
+    
+    
     public void WakeNpcUp(string npc_name, string scenario_name, ObservationFormat obsv, string pos="")
     {//创建并发送启动动作包
         WakeUpFormat wkup = new WakeUpFormat
