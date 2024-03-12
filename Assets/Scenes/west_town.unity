@@ -24999,17 +24999,6 @@ MonoBehaviour:
   name: 
   childrenObjs: []
   realPoint: {fileID: 0}
---- !u!114 &619878601 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4256843139185337513, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
-  m_PrefabInstance: {fileID: 92009519}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0d0b652f32a2cc243917e4028fa0f046, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!4 &621761065 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5024267654758530813, guid: ce67c1d1cbf10b640b2b492d94de397e, type: 3}
@@ -25076,10 +25065,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   showObject: {fileID: 1210247274}
   textObject: {fileID: 1287155161}
-  dropDown: {fileID: 619878601}
   inputField: {fileID: 644567698}
   playerSpeaker: {fileID: 635025183}
-  pre_num_speakersCanTalk: 0
+  godsHand: {fileID: 1488848537}
+  targetName: 
 --- !u!1001 &641510915
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -123157,10 +123146,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 71139cc66bd8b4494923c89de2e4147f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  speaker: {fileID: 0}
   eIconPrefab: {fileID: 2491923523562525813, guid: 006b6611cd679499187d95a90acf524a, type: 3}
   talkUI: {fileID: 2063245522}
-  godsHand: {fileID: 1488848537}
+  playerTextInput: {fileID: 635025186}
 --- !u!58 &1459913250
 CircleCollider2D:
   m_ObjectHideFlags: 0

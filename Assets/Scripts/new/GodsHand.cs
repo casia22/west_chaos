@@ -8,6 +8,7 @@ using System.Collections.Generic;
 using System.Collections;
 using System;
 using System.Threading.Tasks;
+using Debug = UnityEngine.Debug;
 
 //NPC包
 [Serializable]
@@ -375,7 +376,7 @@ public class DialogScene
     private void SendData(object data)
     {
         string json = JsonUtility.ToJson(data);
-        UnityEngine.Debug.Log($"Packet sent: {json}");
+        Debug.Log($"Packet sent: {json}");
         json = $"@1@1@{json}";
         byte[] bytes = Encoding.UTF8.GetBytes(json);
         //add seperator
@@ -452,6 +453,11 @@ public class GodsHand : MonoBehaviour
                 room.chatRequest = false;
             }
         }
+    }
+    
+    public void Talk2Npc(string npcName, string speechContent, string playerName, string state)
+    {
+        scene.Talk2Npc(npcName, "", new NPCStateFormat(), playerName, speechContent, new List<string>(), state);   
     }
 
     void genAction_WakeUp_Done()

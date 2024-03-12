@@ -5,12 +5,11 @@ using System.Linq;
 
 public class TalkModule : MonoBehaviour
 {
-    public Speaker speaker;
     public GameObject eIconPrefab;
     private GameObject eIconInstance;
     private List<Transform> nearbyNPCs = new List<Transform>();
     public GameObject talkUI;
-    public GodsHand godsHand;
+    public PlayerTextInput playerTextInput;
 
     private void UpdateEIconPosition()
     {
@@ -64,9 +63,7 @@ public class TalkModule : MonoBehaviour
 
     void StartTalking()
     {
-        // 对话逻辑
-        Debug.Log("Starting conversation with " + speaker.name);
         talkUI.SetActive(true);
-        // 这里可以实现更详细的对话逻辑
+        playerTextInput.targetName = nearbyNPCs[0].name;
     }
 }
