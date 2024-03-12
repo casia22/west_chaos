@@ -15,9 +15,7 @@ public class InventoryManager : MonoBehaviour
     public GameObject slotGrid;
     public GameObject emptySlot;
     public Text itemInformation;
-
     public List<GameObject> slots = new List<GameObject>();
-    
     public GameObject player;
 
     
@@ -107,10 +105,9 @@ public class InventoryManager : MonoBehaviour
     // 这个方法返回玩家的位置和旋转
     private static (Vector3 position, Quaternion rotation) GetPlayerTransform()
     {
-        GameObject player = GameObject.FindGameObjectWithTag("Player");
-        if (player != null)
+        if (instance.player != null)
         {
-            return (player.transform.position, player.transform.rotation);
+            return (instance.player.transform.position, instance.player.transform.rotation);
         }
         else
         {
