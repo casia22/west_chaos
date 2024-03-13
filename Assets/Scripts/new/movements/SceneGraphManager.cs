@@ -97,7 +97,7 @@ public class SceneGraphManager : MonoBehaviour
                 Teleporter targetTeleporter = targetNode.GetComponent<Teleporter>();
                 if (node.name=="警局入口"&&targetNode.name=="警局入口")
                 {
-                    Debug.Log("E");
+                    Debug.Log("警局入口");
                 }
                 if (node.name == targetNode.name && targetTeleporter == null && !graph[node].Contains(targetNode))
                 {

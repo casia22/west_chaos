@@ -432,7 +432,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 7734963261278194053}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: PlayerSpeachInput, Assembly-CSharp
         m_MethodName: on_button_click
         m_Mode: 1
@@ -1713,9 +1713,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7734963261278194052}
-  - component: {fileID: 7734963261278194055}
   - component: {fileID: 7734963261278194054}
-  - component: {fileID: 7734963261278194053}
   m_Layer: 6
   m_Name: "\u73A9\u5BB6\u5BF9\u8BDD\u7CFB\u7EDF"
   m_TagString: Untagged
@@ -1738,21 +1736,6 @@ Transform:
   m_Father: {fileID: 8280388511602121655}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &7734963261278194055
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7734963261278194051}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f42d486da5ab8114cbae6081093353b2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  speakersCanTalk: []
-  convID: 
-  currentWords: 
 --- !u!58 &7734963261278194054
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -1769,24 +1752,6 @@ CircleCollider2D:
   m_Offset: {x: 0, y: 0}
   serializedVersion: 2
   m_Radius: 2.3043814
---- !u!114 &7734963261278194053
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7734963261278194051}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 429d89dc3eac54a47ad51bd55ab414f1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  showObject: {fileID: 8280388511439725392}
-  textObject: {fileID: 8280388510315245877}
-  dropDown: {fileID: 4256843139185337513}
-  inputField: {fileID: 3791271173997597402}
-  playerSpeaker: {fileID: 7734963261278194055}
-  pre_num_speakersCanTalk: 0
 --- !u!1 &8101399627488433219
 GameObject:
   m_ObjectHideFlags: 0
@@ -1847,6 +1812,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   speaker: {fileID: 8280388511602121649}
+  seekctrl: {fileID: 0}
   seekctrl: {fileID: 4648593834139064752}
   timeoutWakeUpEnable: 0
   sceneLanguagePathFinder: {fileID: 0}
@@ -2880,6 +2846,7 @@ MonoBehaviour:
   inRoom: 0
   room: {fileID: 0}
   onSpeaking: 0
+  action_SpeakController: {fileID: 0}
   needWakeUp: 1
   flag_GetAction: 0
   action: 

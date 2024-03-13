@@ -23,6 +23,8 @@ public class Action_MoveController : MonoBehaviour
     
     void Update()
     {
+        //如果没有seekerctrl，就不执行
+        if (seekctrl is null) return;
         //发送
         if (speaker.flag_GetAction)
         {
@@ -31,7 +33,7 @@ public class Action_MoveController : MonoBehaviour
             {
                 foreach (Anchor anchor in anchors)//寻找move动作的目标
                 {
-                    if (anchor != null && anchor.name == speaker.actionObject)
+                    if (anchor is not null && anchor.name == speaker.actionObject)
                     {
                         List<GameObject> path = sceneLanguagePathFinder.FindPath(speaker.scene_obj, anchor.realPoint);
                         seekctrl.start_moving_one_by_one(path);
@@ -42,6 +44,7 @@ public class Action_MoveController : MonoBehaviour
             else if (speaker.action=="")
             {
                 seekctrl.stop();
+                // seekctrl.reset();
             }
         }
         

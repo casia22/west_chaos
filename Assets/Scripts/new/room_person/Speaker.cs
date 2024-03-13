@@ -44,6 +44,7 @@ public class Speaker : MonoBehaviour
     public ChatRoom room = null;
     [DisplayOnly]
     public bool onSpeaking;
+    public Action_SpeakController action_SpeakController;
 
 
     //动作
@@ -78,6 +79,20 @@ public class Speaker : MonoBehaviour
         pre_args = actionArgs;
         preWords = tx.text;
         //test
+        // onSpeaking = true;
+        // FullActionFormat actionTemp = new FullActionFormat{
+        //     npc_name = "土匪Red",
+        //     action = "move",
+        //     @object = "银行入口",
+        //     parameters = new List<string>{}
+        // };
+        // flag_GetAction = true;
+        // action = actionTemp.action;
+        // actionObject = actionTemp.@object;
+        // actionArgs = actionTemp.parameters;
+        // Speak("我要去找牛仔John");
+        // preWords = tx.text;
+        
         needWakeUp = false;
     }
 
@@ -110,6 +125,12 @@ public class Speaker : MonoBehaviour
         pre_args = actionArgs;
         pre_wanaChat = wanaChat;
         preWords = tx.text;
+    }
+    
+    public void Speak(string words)
+    {
+        tx.text = words;
+        action_SpeakController.StartSpeaking(words);
     }
     
 }

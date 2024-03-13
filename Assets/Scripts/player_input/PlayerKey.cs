@@ -12,46 +12,46 @@ public class PlayerKey : MonoBehaviour
 
     void Update()
     {
-        // 如果E键被按下且当前未在计时（即未按下E键）
-        if (Input.GetKeyDown(KeyCode.E))
-        {
-            // 如果聊天框未打开，则打开聊天框
-            if (!isPaused)
-            {
-                isPaused = true;
-                dialogObj.SetActive(true);
-                Debug.Log("Chat opened.");
-            }
-            // 开始计时
-            isPressing = true;
-            timePressedStart = Time.time;
-        }
-
-        // 如果正在按下E键，并且已经按下了足够长的时间
-        if (isPressing && Time.time - timePressedStart > longPressDuration)
-        {
-            // 检查是否仍然按着E键
-            if (Input.GetKey(KeyCode.E))
-            {
-                // 满足长按条件，关闭聊天框
-                isPaused = false;
-                dialogObj.SetActive(false);
-                Debug.Log("Chat closed after long press.");
-                isPressing = false; // 重置按键状态
-            }
-        }
-
-        // 如果E键被释放，重置按键状态
-        if (Input.GetKeyUp(KeyCode.E))
-        {
-            isPressing = false;
-        }
-        // 如果玩家按下esc键，关闭聊天框
-        if (Input.GetKeyDown(KeyCode.Escape))
-        {
-            isPaused = false;
-            dialogObj.SetActive(false);
-            Debug.Log("Chat closed by esc.");
-        }
+        // // 如果E键被按下且当前未在计时（即未按下E键）
+        // if (Input.GetKeyDown(KeyCode.E))
+        // {
+        //     // 如果聊天框未打开，则打开聊天框
+        //     if (!isPaused)
+        //     {
+        //         isPaused = true;
+        //         dialogObj.SetActive(true);
+        //         Debug.Log("Chat opened.");
+        //     }
+        //     // 开始计时
+        //     isPressing = true;
+        //     timePressedStart = Time.time;
+        // }
+        //
+        // // 如果正在按下E键，并且已经按下了足够长的时间
+        // if (isPressing && Time.time - timePressedStart > longPressDuration)
+        // {
+        //     // 检查是否仍然按着E键
+        //     if (Input.GetKey(KeyCode.E))
+        //     {
+        //         // 满足长按条件，关闭聊天框
+        //         isPaused = false;
+        //         dialogObj.SetActive(false);
+        //         Debug.Log("Chat closed after long press.");
+        //         isPressing = false; // 重置按键状态
+        //     }
+        // }
+        //
+        // // 如果E键被释放，重置按键状态
+        // if (Input.GetKeyUp(KeyCode.E))
+        // {
+        //     isPressing = false;
+        // }
+        // // 如果玩家按下esc键，关闭聊天框
+        // if (Input.GetKeyDown(KeyCode.Escape))
+        // {
+        //     isPaused = false;
+        //     dialogObj.SetActive(false);
+        //     Debug.Log("Chat closed by esc.");
+        // }
     }
 }
