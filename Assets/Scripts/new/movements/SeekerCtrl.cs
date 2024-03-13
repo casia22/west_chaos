@@ -34,8 +34,10 @@ public class SeekerCtrl : MonoBehaviour
     private bool getHit=false;
     private Vector3 turn_axis;
     private float default_endReachedDistance;
+    private float default_slowdownDistance;
     private float default_maxSpeed;
     private bool default_keepUpAfterArrive;
+    private bool set_to_default_when_ContinueMove;
 
     float cac_dist2D(Transform orin, Transform target)
     {
@@ -120,7 +122,7 @@ public class SeekerCtrl : MonoBehaviour
         default_endReachedDistance = aiPath.endReachedDistance;
         default_maxSpeed = aiPath.maxSpeed;
         default_keepUpAfterArrive = keepUpAfterArrive;
-        
+        default_slowdownDistance = aiPath.slowdownDistance;
     }
 
     void FixedUpdate()
@@ -175,7 +177,7 @@ public class SeekerCtrl : MonoBehaviour
         }
     }
 
-    public void start_moving(string target_name, Transform the_target)//受外部控制，强制被移动
+    public void start_moving(string target_name, Transform the_target, bool set_to_default=true)//受外部控制，强制被移动
     {
         wanaMove = true;
         if (!destSetter.target || target_name != destSetter.target.gameObject.name||the_target!=destSetter.target)//收到新物体
@@ -189,15 +191,20 @@ public class SeekerCtrl : MonoBehaviour
             CancelInvoke("action_success_func");
             moveStatus = "acting";
             stuckTime = 0f;
-            aiPath.endReachedDistance = default_endReachedDistance; //默认还原aipath预设的停止位置
-            aiPath.maxSpeed = default_maxSpeed;
-            keepUpAfterArrive = default_keepUpAfterArrive;
+            if (set_to_default)
+            {
+                aiPath.endReachedDistance = default_endReachedDistance; //默认还原aipath预设的停止位置
+                aiPath.slowdownDistance = default_slowdownDistance;
+                aiPath.maxSpeed = default_maxSpeed;
+                keepUpAfterArrive = default_keepUpAfterArrive;
+            }
         }
     }
     // 修改start_moving_one_by_one函数以初始化npc_path_nodes_left列表，并开始移动到第一个目标
-    public void start_moving_one_by_one(List<GameObject> path)
+    public void start_moving_one_by_one(List<GameObject> path, bool set_to_default=false)
     {
         isContinueMove= true;
+        set_to_default_when_ContinueMove = set_to_default;
         // 初始化或更新路径节点列表
         npc_path_nodes_left = new List<GameObject>(path);
         npc_path_nodes = new List<GameObject>(path);
@@ -206,7 +213,7 @@ public class SeekerCtrl : MonoBehaviour
         {
             // 设置第一个节点为当前目标并开始移动
             GameObject firstNode = npc_path_nodes_left[0];
-            start_moving(firstNode.name, firstNode.transform);
+            start_moving(firstNode.name, firstNode.transform, set_to_default);
         }
     }
     
@@ -214,13 +221,13 @@ public class SeekerCtrl : MonoBehaviour
     void CheckArrivalAndMoveNext()
     {
         // 如果我们有路径节点待访问，并且当前有目标
-        if (npc_path_nodes_left.Count > 0 && target != null)
+        if (npc_path_nodes_left.Count > 0 && target is not null)
         {
             // 计算到当前目标的距离
             float distanceToCurrentTarget = Vector3.Distance(transform.position, target.position);
 
             // 如果target带有teleporter组件，那么交给teleporter来决定该目的地是否到达
-            if (target.GetComponent<Teleporter>() != null)
+            if (target.GetComponent<Teleporter>() is not null)
             {
                 return;
             }
@@ -245,7 +252,7 @@ public class SeekerCtrl : MonoBehaviour
         {
             // 设置下一个节点为目标
             GameObject nextNode = npc_path_nodes_left[0];
-            start_moving(nextNode.name, nextNode.transform);
+            start_moving(nextNode.name, nextNode.transform, set_to_default_when_ContinueMove);
                     
         }
         else

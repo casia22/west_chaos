@@ -48,6 +48,16 @@ public class CatchDetector : MonoBehaviour
     
     
     //****捕获与释放****//
+    private GameObject invoke_obj;
+    private void be_controllable()
+    {
+        invoke_obj.GetComponent<PlayerControl>().isPlayer = isPlayer;
+        //set the obj sr to normal
+        SpriteRenderer sr = invoke_obj.GetComponentInChildren<SpriteRenderer>();
+        sr.color = new Color(1f, 1f, 1f, 1);
+        //begin the animation
+        sr.GetComponent<Animator>().enabled = true;
+    }
     public void release_all()
     {
         transform.DetachChildren();
@@ -86,15 +96,13 @@ public class CatchDetector : MonoBehaviour
         obj.transform.position = jail.position;
         //add the rigidbody to the obj and set the parameter of saved rb to the obj's rb
         set_parameters(obj.AddComponent<Rigidbody2D>(), rb_parameters);
-        obj.GetComponent<PlayerControl>().isPlayer = isPlayer;
+        // invoke the be_controllable method with arg obj
+        invoke_obj = obj;
+        CancelInvoke("be_controllable");
+        Invoke("be_controllable", 3f);
         //obj.tag = tag;
         //set the collider of the obj to normal
         obj.GetComponent<Collider2D>().isTrigger = false;
-        //set the obj sr to normal
-        SpriteRenderer sr = obj.GetComponentInChildren<SpriteRenderer>();
-        sr.color = new Color(1f, 1f, 1f, 1);
-        //begin the animation
-        sr.GetComponent<Animator>().enabled = true;
         //reset the catchTargetName and obj //to avoid the released object to be caught again
         catchTargetName = "";
         saved_obj = null;
