@@ -206,6 +206,7 @@ public class ChatRoom : MonoBehaviour
     // 获取聊天室所在的场景信息。
     void GetScene()
     {
+        // 获取scene的方法
         GameObject[] scs = GameObject.FindGameObjectsWithTag("scene");
         float min_distance = -1f;
         foreach (GameObject sc in scs)

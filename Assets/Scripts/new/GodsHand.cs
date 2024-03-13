@@ -217,46 +217,46 @@ public class DialogScene
         string receivedData = "";
         while (!this.thread_stop)
         {
-            //UnityEngine.Debug.Log("listening");
+            Debug.Log("listening");
             byte[] data = this.sock.Receive(ref localEndPoint);
-            string packet = Encoding.UTF8.GetString(data); //UnityEngine.Debug.LogFormat("get packet: {0}", packet);
+            string packet = Encoding.UTF8.GetString(data); //Debug.LogFormat("get packet: {0}", packet);
             string[] parts = packet.Split('@');
             string lastPart = parts[parts.Length - 1];
             receivedData+=lastPart;
             if (receivedData.EndsWith("}")) //多包机制下，此为收到最后一个包
             {
-                //UnityEngine.Debug.LogFormat("get contents: {0}", receivedData);
-                if (receivedData.Contains("\"inited"))
+                Debug.LogFormat("get contents: {0}", receivedData);
+                if (receivedData.Contains("\"inited")) // 初始化成功
                 {
                     num_initialized += 1;
-                    UnityEngine.Debug.Log($"Successful initialization. {num_initialized}");
-                }else if (receivedData.Contains("\"conversation"))
+                    Debug.Log($"Successful initialization. {num_initialized}");
+                }else if (receivedData.Contains("\"conversation")) // 收到对话
                 {
-                    //UnityEngine.Debug.Log(json_data.location);
-                    //foreach (LinesFormat line in json_data.lines) UnityEngine.Debug.Log(line.words);
+                    //Debug.Log(json_data.location);
+                    //foreach (LinesFormat line in json_data.lines) Debug.Log(line.words);
                     if (receivedData.Contains("one_line"))
                     {
                         SingleLineFormat json_data = JsonUtility.FromJson<SingleLineFormat>(receivedData);
-                        UnityEngine.Debug.Log($"Get Conversation.{JsonUtility.ToJson(json_data)}");
+                        Debug.Log($"Get Conversation.{JsonUtility.ToJson(json_data)}");
                         receivedLines.Add(json_data);
                     }
                     else
                     {
                         ReceiveConvFormat json_data = JsonUtility.FromJson<ReceiveConvFormat>(receivedData);
-                        UnityEngine.Debug.Log($"Get Conversation.{JsonUtility.ToJson(json_data)}");
+                        Debug.Log($"Get Conversation.{JsonUtility.ToJson(json_data)}");
                         receivedConvs.Add(json_data);
                     }
                     flag_ConvReceived = true;
                 }else if (receivedData.Contains("\"action"))
                 {
                     FullActionFormat json_data = JsonUtility.FromJson<FullActionFormat>(receivedData);
-                    UnityEngine.Debug.Log($"Get Action. {JsonUtility.ToJson(json_data)}");
+                    Debug.Log($"Get Action. {JsonUtility.ToJson(json_data)}");
                     receivedActions.Add(json_data); flag_ActReceived = true;
                 }
                 receivedData = ""; //收到最后一个包，重置收到的内容
             }
         }
-        //UnityEngine.Debug.Log(this.thread_stop);
+        //Debug.Log(this.thread_stop);
     }
     public void InitEngine(string scene_name, List<NPCData> npc = null)
     {//创建并发送场景启动包(to npc_engine)
@@ -296,7 +296,7 @@ public class DialogScene
             memory_k = memory_k,
             length = length
         };
-        //UnityEngine.Debug.Log(JsonUtility.ToJson(conversation_data));
+        //Debug.Log(JsonUtility.ToJson(conversation_data));
         SendData(conversation_data);
         return conversation_data;
     }
@@ -440,7 +440,7 @@ public class GodsHand : MonoBehaviour
 
         // 启动Python进程
         process = Process.Start(startInfo);
-        UnityEngine.Debug.Log("运行外部程序成功！");
+        Debug.Log("运行外部程序成功！");
     }
     
     void genConversations()
@@ -455,9 +455,9 @@ public class GodsHand : MonoBehaviour
         }
     }
     
-    public void Talk2Npc(string npcName, string speechContent, string playerName, string state)
+    public void Talk2Npc(string playerName, string npcName, string scenarioName, string speechContent, List<string> itemsVisible, string state)
     {
-        scene.Talk2Npc(npcName, "", new NPCStateFormat(), playerName, speechContent, new List<string>(), state);   
+        scene.Talk2Npc(npcName, scenarioName, new NPCStateFormat(), playerName, speechContent, itemsVisible, state);
     }
 
     void genAction_WakeUp_Done()
@@ -483,7 +483,7 @@ public class GodsHand : MonoBehaviour
 
     void not_start()
     {
-        UnityEngine.Debug.Log("engine not start yet");
+        Debug.Log("engine not start yet");
     }
     IEnumerator DelayedStart(float delayInSeconds)
     {
@@ -517,7 +517,7 @@ public class GodsHand : MonoBehaviour
         {
             all_start = true;
             CancelInvoke("not_start");
-            UnityEngine.Debug.Log($"initialization Done: {scene.num_initialized}");
+            Debug.Log($"initialization Done: {scene.num_initialized}");
             scene.num_initialized = -1;
         }
         if (all_start)//调试时用true
@@ -527,8 +527,8 @@ public class GodsHand : MonoBehaviour
             {
                 if (useStream)
                 {
-                    rooms.RemoveAll(item => item == null);//清空丢失的元素
-                    UnityEngine.Debug.Log("分配到房间");
+                    rooms.RemoveAll(item => item == null); // 清空丢失的元素
+                    Debug.Log("分配到房间");
                     if (scene.receivedLines.Count > 0)
                     {
                         SingleLineFormat line = scene.receivedLines[0];
@@ -536,7 +536,7 @@ public class GodsHand : MonoBehaviour
                         {
                             if (line.location == room.location)
                             {
-                                UnityEngine.Debug.Log($"分配对话到{room.location}");
+                                Debug.Log($"分配对话到{room.location}");
                                 room.receiveLines.Add(line); room.getConv = true;
                             }
                         }
@@ -553,7 +553,7 @@ public class GodsHand : MonoBehaviour
                         {
                             if (conv.location == room.location)
                             {
-                                UnityEngine.Debug.Log($"分配对话到{room.location}");
+                                Debug.Log($"分配对话到{room.location}");
                                 room.receiveConv = conv; room.getConv = true;
                                 t.Add(conv);
                             }
@@ -579,14 +579,14 @@ public class GodsHand : MonoBehaviour
                         {
                             if (sp.allowActDirectly)
                             {
-                                UnityEngine.Debug.Log($"分配动作到{sp.name}。");
+                                Debug.Log($"分配动作到{sp.name}。");
                                 sp.action = act.action; sp.actionObject = act.@object; sp.actionArgs = act.parameters;
                                 sp.flag_GetAction = true;//用于speaker中判断收到动作
                                 t.Add(act);
                             }
                             else
                             {
-                                UnityEngine.Debug.Log($"{sp.name}正在等待对话，动作分配失败。");
+                                Debug.Log($"{sp.name}正在等待对话，动作分配失败。");
                             }
                         }
                     }
@@ -602,14 +602,15 @@ public class GodsHand : MonoBehaviour
 
     private void OnDestroy()
     {
-        UnityEngine.Debug.Log("OnDestroy");
+        Debug.Log("OnDestroy");
         scene.Dispose();
         //scene.sock.Close();
         process.Close();
     }
+    
     private void OnApplicationQuit()
     {
-        UnityEngine.Debug.Log("OnApplicationQuit");
+        Debug.Log("OnApplicationQuit");
         scene.Dispose();
         //scene.sock.Close();
         process.Close();

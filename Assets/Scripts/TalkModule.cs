@@ -7,25 +7,28 @@ public class TalkModule : MonoBehaviour
 {
     public GameObject eIconPrefab;
     private GameObject eIconInstance;
-    private List<Transform> nearbyNPCs = new List<Transform>();
+    [DisplayOnly]
+    public List<GameObject> nearbyNpcs = new List<GameObject>();
+    [DisplayOnly]
+    public GameObject closestNpc; 
     public GameObject talkUI;
     public PlayerTextInput playerTextInput;
 
     private void UpdateEIconPosition()
     {
-        if (nearbyNPCs.Count > 0)
+        if (nearbyNpcs.Count > 0)
         {
             // 找到距离玩家最近的NPC
-            Transform closestNPC = nearbyNPCs.OrderBy(npc => (npc.position - transform.position).sqrMagnitude).First();
+            closestNpc = nearbyNpcs.OrderBy(npc => (npc.transform.position - transform.position).sqrMagnitude).First();
             
             // 更新E图标的位置到最近的NPC头上
             if (eIconInstance != null)
             {
-                eIconInstance.transform.position = closestNPC.position + new Vector3(0, 1, 0); // 假设NPC的“头”是在其位置向上1单位
+                eIconInstance.transform.position = closestNpc.transform.position + new Vector3(0, 1, 0); // 假设NPC的“头”是在其位置向上1单位
             }
             else
             {
-                eIconInstance = Instantiate(eIconPrefab, closestNPC.position + new Vector3(0, 1, 0), Quaternion.identity);
+                eIconInstance = Instantiate(eIconPrefab, closestNpc.transform.position + new Vector3(0, 1, 0), Quaternion.identity);
                 eIconInstance.SetActive(true);
             }
         }
@@ -39,31 +42,38 @@ public class TalkModule : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (!nearbyNPCs.Contains(other.transform))
+        if (!nearbyNpcs.Contains(other.gameObject))
         {
-            nearbyNPCs.Add(other.transform);
+            nearbyNpcs.Add(other.gameObject);
         }
         UpdateEIconPosition();
     }
 
     private void OnTriggerExit2D(Collider2D other)
     {
-        nearbyNPCs.Remove(other.transform);
+        nearbyNpcs.Remove(other.gameObject);
         UpdateEIconPosition();
     }
 
     void Update()
     {
         // 如果玩家在范围内并且按下了E键，则开始对话
-        if (nearbyNPCs.Count > 0 && Input.GetKeyDown(KeyCode.E))
+        if (closestNpc is not null && Input.GetKeyDown(KeyCode.E))
         {
-            StartTalking();
+            if (talkUI.activeSelf)
+            {
+                talkUI.SetActive(false);
+            }
+            else
+            {
+                StartTalking();
+            }
         }
     }
 
     void StartTalking()
     {
         talkUI.SetActive(true);
-        playerTextInput.targetName = nearbyNPCs[0].name;
+        playerTextInput.SetTargetName(closestNpc.name);
     }
 }
