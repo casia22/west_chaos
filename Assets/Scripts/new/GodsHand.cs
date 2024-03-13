@@ -662,12 +662,15 @@ public class GodsHand : MonoBehaviour
                     if (sp.name == talkResult.npcName)
                     {
                         sp.onSpeaking = true;
-                        // sp.preWords = talkResult.answer;
+                        sp.onSpeaking = true;
                         sp.flag_GetAction = true;
-                        sp.action = talkResult.actions[0].action;
-                        sp.actionObject = talkResult.actions[0].@object;
-                        sp.actionArgs = talkResult.actions[0].parameters;
+                        FullActionFormat actionTemp = talkResult.actions[0];
+                        sp.action = actionTemp.action;
+                        sp.actionObject = actionTemp.@object;
+                        sp.actionArgs = actionTemp.parameters;
                         sp.Speak(talkResult.answer);
+                        sp.preWords = talkResult.answer;
+
                     }
                 }
                 scene.receivedTalkResults.RemoveAt(0);
