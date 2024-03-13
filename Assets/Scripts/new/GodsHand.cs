@@ -27,13 +27,13 @@ public struct NPCData
     public string desc;
     public NPCStateFormat npc_state;
 }
+
 public struct InitFormat
 {
     public string func;
     public string scene_name;
     public string language;
     public List<NPCData> npc;
-    
 }
 
 //请求对话指令格式
@@ -46,7 +46,9 @@ public struct GenConvFormat
     public string scenario_name;
     public string location;
     public string topic;
+
     public List<NPCStateFormat> npc_states;
+
     //玩家
     public string starting;
     public string player_desc;
@@ -61,6 +63,7 @@ public struct ActionFormat
     public string type;
     public string args;
 }
+
 [Serializable]
 public struct LinesFormat
 {
@@ -71,6 +74,7 @@ public struct LinesFormat
     public string words;
     public ActionFormat action;
 }
+
 public struct ReceiveConvFormat
 {
     public string name;
@@ -79,6 +83,7 @@ public struct ReceiveConvFormat
     public int length;
     public List<LinesFormat> lines;
 }
+
 public struct SingleLineFormat
 {
     public string name;
@@ -88,6 +93,7 @@ public struct SingleLineFormat
     public int index;
     public LinesFormat one_line;
 }
+
 //re_create_conversation游戏端发给引擎的包
 public struct reGenConversation
 {
@@ -96,8 +102,8 @@ public struct reGenConversation
     public string id; //"123456789",  # conversation对象的索引号
     public string character; // "警长",  # 新加入角色的名称
     public string interruption; //"大家好呀，你们刚刚在说什么",  # 玩家插入的说话内容
-    public string player_desc;// "玩家是一个疯狂的冒险者，喜欢吃圆圆的东西",  # 玩家的描述，可选留空
-    public string length;// "M"  # 可以选择的剧本长度，S M L X 可选。 
+    public string player_desc; // "玩家是一个疯狂的冒险者，喜欢吃圆圆的东西",  # 玩家的描述，可选留空
+    public string length; // "M"  # 可以选择的剧本长度，S M L X 可选。 
 }
 
 //游戏端传给引擎端的确认收到对话格式
@@ -119,37 +125,37 @@ public struct ObservationFormat
 //启动动作包格式
 public struct WakeUpFormat
 {
-    public string func;//"wake_up",
+    public string func; //"wake_up",
     public string npc_name;
     public string scenario_name;
     public NPCStateFormat npc_state;
-    public string time;//"2021-01-01 12:00:00", # 游戏世界的时间戳
+    public string time; //"2021-01-01 12:00:00", # 游戏世界的时间戳
 }
 
 //动作执行完成包格式
 public struct ActionDone
 {
-    public string func;//"action_done"
-    public string npc_name;//"李大妈",
-    public string status;//"success/fail",
-    public string time;//"2021-01-01 12:00:00", # 游戏世界的时间戳
+    public string func; //"action_done"
+    public string npc_name; //"李大妈",
+    public string status; //"success/fail",
+    public string time; //"2021-01-01 12:00:00", # 游戏世界的时间戳
     public string scenario_name;
     public NPCStateFormat npc_state;
-    public string action;//"mov",
-    public string @object;//"李大爷家",
-    public List<string> parameters;//[],
-    public string reason;//"", # "王大妈在去往‘警察局’的路上被李大爷打断"
+    public string action; //"mov",
+    public string @object; //"李大爷家",
+    public List<string> parameters; //[],
+    public string reason; //"", # "王大妈在去往‘警察局’的路上被李大爷打断"
 }
 
 
 //接收到的动作格式
 public struct FullActionFormat
 {
-    public string name;//"action",
-    public string npc_name;//"王大妈",
-    public string action;//"chat",
-    public string @object;// 李大爷",
-    public List<string> parameters;//["你吃饭了没？"],
+    public string name; //"action",
+    public string npc_name; //"王大妈",
+    public string action; //"chat",
+    public string @object; // 李大爷",
+    public List<string> parameters; //["你吃饭了没？"],
 }
 
 
@@ -159,7 +165,7 @@ public struct FullActionFormat
 public struct TalkFormat
 {
     public string func; // talk2npc
-    public string npcName; 
+    public string npcName;
     public string time; //"2021-01-01 12:00:00", # 游戏世界的时间戳
     public string scenarioName;
     public NPCStateFormat npcState;
@@ -169,10 +175,14 @@ public struct TalkFormat
     public string state;
 }
 
-
-
-
-
+// 收到的对话结果
+public struct TalkResultFormat
+{
+    public string name;
+    public string npcName;
+    public string answer;
+    public List<FullActionFormat> actions;
+}
 
 
 //the dialog ctrl class for every scene
@@ -193,8 +203,10 @@ public class DialogScene
     public List<ReceiveConvFormat> receivedConvs = new List<ReceiveConvFormat>();
     public List<SingleLineFormat> receivedLines = new List<SingleLineFormat>();
     public List<FullActionFormat> receivedActions = new List<FullActionFormat>();
+    public List<TalkResultFormat> receivedTalkResults = new List<TalkResultFormat>();
 
-    public DialogScene(string targetUrl = "::1", int targetPort = 8199, int listenPort = 8084, string lang="e", string time="")
+    public DialogScene(string targetUrl = "::1", int targetPort = 8199, int listenPort = 8084, string lang = "e",
+        string time = "")
     {
         this.targetUrl = targetUrl;
         this.targetPort = targetPort;
@@ -208,9 +220,10 @@ public class DialogScene
         this.thread_stop = false;
         this.num_initialized = 0;
     }
-    
+
     public void Listen()
-    {//接收包
+    {
+        //接收包
         IPEndPoint localEndPoint = new IPEndPoint(IPAddress.IPv6Loopback, this.listenPort);
         this.sock.Client.Bind(localEndPoint);
 
@@ -222,7 +235,7 @@ public class DialogScene
             string packet = Encoding.UTF8.GetString(data); //Debug.LogFormat("get packet: {0}", packet);
             string[] parts = packet.Split('@');
             string lastPart = parts[parts.Length - 1];
-            receivedData+=lastPart;
+            receivedData += lastPart;
             if (receivedData.EndsWith("}")) //多包机制下，此为收到最后一个包
             {
                 Debug.LogFormat("get contents: {0}", receivedData);
@@ -230,7 +243,8 @@ public class DialogScene
                 {
                     num_initialized += 1;
                     Debug.Log($"Successful initialization. {num_initialized}");
-                }else if (receivedData.Contains("\"conversation")) // 收到对话
+                }
+                else if (receivedData.Contains("\"conversation")) // 收到对话
                 {
                     //Debug.Log(json_data.location);
                     //foreach (LinesFormat line in json_data.lines) Debug.Log(line.words);
@@ -246,20 +260,31 @@ public class DialogScene
                         Debug.Log($"Get Conversation.{JsonUtility.ToJson(json_data)}");
                         receivedConvs.Add(json_data);
                     }
+
                     flag_ConvReceived = true;
-                }else if (receivedData.Contains("\"action"))
+                }
+                else if (receivedData.Contains("\"action"))
                 {
                     FullActionFormat json_data = JsonUtility.FromJson<FullActionFormat>(receivedData);
                     Debug.Log($"Get Action. {JsonUtility.ToJson(json_data)}");
-                    receivedActions.Add(json_data); flag_ActReceived = true;
+                    receivedActions.Add(json_data);
+                    flag_ActReceived = true;
+                }
+                else if (receivedData.Contains("\"talk_result"))
+                {
+                    TalkResultFormat jsonData = JsonUtility.FromJson<TalkResultFormat>(receivedData);
+                    Debug.Log($"Get Talk Result. {JsonUtility.ToJson(jsonData)}");
+                    receivedTalkResults.Add(jsonData);
                 }
                 receivedData = ""; //收到最后一个包，重置收到的内容
             }
         }
         //Debug.Log(this.thread_stop);
     }
+
     public void InitEngine(string scene_name, List<NPCData> npc = null)
-    {//创建并发送场景启动包(to npc_engine)
+    {
+        //创建并发送场景启动包(to npc_engine)
         InitFormat init_data = new InitFormat
         {
             func = "init",
@@ -270,18 +295,23 @@ public class DialogScene
 
         SendData(init_data);
     }
-    public GenConvFormat GenerateConversation(bool use_stream, Dictionary<string,Speaker> npc, string scenario_name, string location, string topic, string starting="",string player_desc="", int memory_k=3, string length="S")
-    {//创建并发送请求对话包
-        List<NPCStateFormat>  temp_tates = new List<NPCStateFormat>();
-        foreach(Speaker sp in npc.Values)
+
+    public GenConvFormat GenerateConversation(bool use_stream, Dictionary<string, Speaker> npc, string scenario_name,
+        string location, string topic, string starting = "", string player_desc = "", int memory_k = 3,
+        string length = "S")
+    {
+        //创建并发送请求对话包
+        List<NPCStateFormat> temp_tates = new List<NPCStateFormat>();
+        foreach (Speaker sp in npc.Values)
         {
             temp_tates.Add(new NPCStateFormat()
             {
                 position = sp.location,
-                observation=sp.observation,
-                backpack= new List<string>()
+                observation = sp.observation,
+                backpack = new List<string>()
             });
         }
+
         GenConvFormat conversation_data = new GenConvFormat
         {
             func = "create_conversation",
@@ -300,8 +330,10 @@ public class DialogScene
         SendData(conversation_data);
         return conversation_data;
     }
+
     public void ConfirmConversation(string conversationId, int index)
-    {//创建并发送“确认收到对话”包
+    {
+        //创建并发送“确认收到对话”包
         ConfirmFormat confirm_data = new ConfirmFormat
         {
             func = "confirm_conversation_line",
@@ -311,9 +343,10 @@ public class DialogScene
 
         SendData(confirm_data);
     }
-    
+
     // 创建并发送Talk包
-    public void Talk2Npc(string npcName, string scenarioName, NPCStateFormat npcState, string playerName, string speechContent, List<string> itemsVisible, string state)
+    public void Talk2Npc(string npcName, string scenarioName, NPCStateFormat npcState, string playerName,
+        string speechContent, List<string> itemsVisible, string state)
     {
         TalkFormat talkData = new TalkFormat
         {
@@ -329,49 +362,52 @@ public class DialogScene
         };
         SendData(talkData);
     }
-    
-    
-    
-    
-    public void WakeNpcUp(string npc_name, string scenario_name, ObservationFormat obsv, string pos="")
-    {//创建并发送启动动作包
+
+
+    public void WakeNpcUp(string npc_name, string scenario_name, ObservationFormat obsv, string pos = "")
+    {
+        //创建并发送启动动作包
         WakeUpFormat wkup = new WakeUpFormat
         {
             func = "wake_up",
             npc_name = npc_name,
-            scenario_name= scenario_name,
-            npc_state =new NPCStateFormat
+            scenario_name = scenario_name,
+            npc_state = new NPCStateFormat
             {
                 position = pos,
-                observation= obsv,
+                observation = obsv,
                 backpack = new List<string>(),
             },
             time = time,
         };
         SendData(wkup);
     }
-    public void ConfirmActionDone(string npc_name, string scenario_name, string action, string obj, List<string> parameters, ObservationFormat obsv, string status="success", string pos="", string reason="")
-    {//创建并发送动作完成包
+
+    public void ConfirmActionDone(string npc_name, string scenario_name, string action, string obj,
+        List<string> parameters, ObservationFormat obsv, string status = "success", string pos = "", string reason = "")
+    {
+        //创建并发送动作完成包
         ActionDone actionDone = new ActionDone
         {
             func = "action_done",
             npc_name = npc_name,
-            status = status,//"success/fail",
-            time = time,//"2021-01-01 12:00:00", # 游戏世界的时间戳
+            status = status, //"success/fail",
+            time = time, //"2021-01-01 12:00:00", # 游戏世界的时间戳
             scenario_name = scenario_name,
-            npc_state =new NPCStateFormat
+            npc_state = new NPCStateFormat
             {
-                position=pos,
-                observation=obsv,
-                backpack=new List<string>(),
+                position = pos,
+                observation = obsv,
+                backpack = new List<string>(),
             },
-            action = action,//"mov",
-            @object = obj,//"李大爷家",
-            parameters = parameters,//[],
-            reason = reason,//"", # "王大妈在去往‘警察局’的路上被李大爷打断"
+            action = action, //"mov",
+            @object = obj, //"李大爷家",
+            parameters = parameters, //[],
+            reason = reason, //"", # "王大妈在去往‘警察局’的路上被李大爷打断"
         };
         SendData(actionDone);
-}
+    }
+
     //发送包
     private void SendData(object data)
     {
@@ -388,6 +424,7 @@ public class DialogScene
 
         this.sock.Send(bytes, bytes.Length, this.targetUrl, this.targetPort);
     }
+
     //退出
     public void Dispose()
     {
@@ -403,25 +440,23 @@ public class GodsHand : MonoBehaviour
     // 程序
     Process process;
     public List<string> scene_names;
+
     public enum Language
     {
         English,
         Chinese
     }
+
     public Language language;
     public bool useStream;
-    
-    [DisplayOnly]
-    public string time = "";
-    [DisplayOnly]
-    public List<ChatRoom> rooms;
-    [DisplayOnly]
-    public List<Speaker> speakers;
 
-    [HideInInspector]
-    public DialogScene scene;
+    [DisplayOnly] public string time = "";
+    [DisplayOnly] public List<ChatRoom> rooms;
+    [DisplayOnly] public List<Speaker> speakers;
 
-    private bool all_start=false;
+    [HideInInspector] public DialogScene scene;
+
+    private bool all_start = false;
     private string[] language_choice = { "e", "c" };
     private string language_str;
 
@@ -429,33 +464,36 @@ public class GodsHand : MonoBehaviour
     {
         // 设置Python脚本路径和参数
         string scriptPath = Application.dataPath + "/" + "Scripts/NPCEngine.py";
-        string arguments = "";  // 传递给Python脚本的参数，以空格分隔
+        string arguments = ""; // 传递给Python脚本的参数，以空格分隔
 
         // 创建一个进程启动信息
         ProcessStartInfo startInfo = new ProcessStartInfo();
-        startInfo.FileName = "python";  // Python解释器的路径，如果已经设置了环境变量，可以直接使用"python"
-        startInfo.Arguments = $"\"{scriptPath}\" {arguments}"; ;  // 构造命令行参数
-        startInfo.UseShellExecute = false;  // 不使用操作系统的shell启动进程
-        startInfo.CreateNoWindow = true;  // 不创建新窗口
+        startInfo.FileName = "python"; // Python解释器的路径，如果已经设置了环境变量，可以直接使用"python"
+        startInfo.Arguments = $"\"{scriptPath}\" {arguments}";
+        ; // 构造命令行参数
+        startInfo.UseShellExecute = false; // 不使用操作系统的shell启动进程
+        startInfo.CreateNoWindow = true; // 不创建新窗口
 
         // 启动Python进程
         process = Process.Start(startInfo);
         Debug.Log("运行外部程序成功！");
     }
-    
+
     void genConversations()
     {
-        foreach(ChatRoom room in rooms)
+        foreach (ChatRoom room in rooms)
         {
             if (room.chatRequest)
             {
-                scene.GenerateConversation(use_stream: useStream, npc: room.members, room.scene, room.location, room.topic, starting: room.interruptSpeech);
+                scene.GenerateConversation(use_stream: useStream, npc: room.members, room.scene, room.location,
+                    room.topic, starting: room.interruptSpeech);
                 room.chatRequest = false;
             }
         }
     }
-    
-    public void Talk2Npc(string playerName, string npcName, string scenarioName, string speechContent, List<string> itemsVisible, string state)
+
+    public void Talk2Npc(string playerName, string npcName, string scenarioName, string speechContent,
+        List<string> itemsVisible, string state)
     {
         scene.Talk2Npc(npcName, scenarioName, new NPCStateFormat(), playerName, speechContent, itemsVisible, state);
     }
@@ -466,16 +504,20 @@ public class GodsHand : MonoBehaviour
         {
             if (sp.needWakeUp)
             {
-                scene.WakeNpcUp(npc_name:sp.name, scenario_name:sp.scene, obsv:sp.observation, sp.location);
+                scene.WakeNpcUp(npc_name: sp.name, scenario_name: sp.scene, obsv: sp.observation, sp.location);
                 sp.needWakeUp = false;
             }
-            if (sp.actionStatus=="done")
+
+            if (sp.actionStatus == "done")
             {
-                scene.ConfirmActionDone(sp.name, sp.scene, sp.action, sp.actionObject, sp.actionArgs, sp.observation, "success", sp.location, sp.actionFeedback);
+                scene.ConfirmActionDone(sp.name, sp.scene, sp.action, sp.actionObject, sp.actionArgs, sp.observation,
+                    "success", sp.location, sp.actionFeedback);
                 sp.actionStatus = "has successed";
-            }else if(sp.actionStatus == "fail")
+            }
+            else if (sp.actionStatus == "fail")
             {
-                scene.ConfirmActionDone(sp.name, sp.scene, sp.action, sp.actionObject, sp.actionArgs, sp.observation, "fail", sp.location, sp.actionFeedback);
+                scene.ConfirmActionDone(sp.name, sp.scene, sp.action, sp.actionObject, sp.actionArgs, sp.observation,
+                    "fail", sp.location, sp.actionFeedback);
                 sp.actionStatus = "has failed";
             }
         }
@@ -485,29 +527,32 @@ public class GodsHand : MonoBehaviour
     {
         Debug.Log("engine not start yet");
     }
+
     IEnumerator DelayedStart(float delayInSeconds)
     {
         yield return new WaitForSeconds(delayInSeconds); // 等待指定的秒数
         //runProcess();//在非debug时启动这句话
         //Task.Delay(2000).Wait();
-        
-        
+
+
         // 发送初始化包
-        foreach(string sc in scene_names)
+        foreach (string sc in scene_names)
         {
             scene.InitEngine(sc, null);
         }
-        speakers = new List<Speaker>(); 
+
+        speakers = new List<Speaker>();
         rooms = new List<ChatRoom>();
         speakers.AddRange(FindObjectsOfType<Speaker>());
         rooms.AddRange(FindObjectsOfType<ChatRoom>());
-        InvokeRepeating("not_start",10f,10f);
+        InvokeRepeating("not_start", 10f, 10f);
     }
+
     private void Start()
     {
         language_str = language_choice[(int)language];
         if (time == "") time = General.getTime(language_str);
-        scene = new DialogScene(lang: language_str, time:time);
+        scene = new DialogScene(lang: language_str, time: time);
         StartCoroutine(DelayedStart(1)); // 游戏在启动后等待1秒后再开始请求NPC行为
     }
 
@@ -520,10 +565,11 @@ public class GodsHand : MonoBehaviour
             Debug.Log($"initialization Done: {scene.num_initialized}");
             scene.num_initialized = -1;
         }
-        if (all_start)//调试时用true
+
+        if (all_start) //调试时用true
         {
-            genConversations();//扫描每一个room，符合者为其申请Conversation
-            if (scene.flag_ConvReceived)//收到npc_engine的Conv包
+            genConversations(); //扫描每一个room，符合者为其申请Conversation
+            if (scene.flag_ConvReceived) //收到npc_engine的Conv包
             {
                 if (useStream)
                 {
@@ -537,41 +583,47 @@ public class GodsHand : MonoBehaviour
                             if (line.location == room.location)
                             {
                                 Debug.Log($"分配对话到{room.location}");
-                                room.receiveLines.Add(line); room.getConv = true;
+                                room.receiveLines.Add(line);
+                                room.getConv = true;
                             }
                         }
+
                         scene.receivedLines.RemoveAt(0);
                     }
                 }
                 else
                 {
                     List<ReceiveConvFormat> t = new List<ReceiveConvFormat>();
-                    rooms.RemoveAll(item => item == null);//清空丢失的元素
-                    foreach (ReceiveConvFormat conv in scene.receivedConvs)//分配Conversation
+                    rooms.RemoveAll(item => item == null); //清空丢失的元素
+                    foreach (ReceiveConvFormat conv in scene.receivedConvs) //分配Conversation
                     {
                         foreach (ChatRoom room in rooms)
                         {
                             if (conv.location == room.location)
                             {
                                 Debug.Log($"分配对话到{room.location}");
-                                room.receiveConv = conv; room.getConv = true;
+                                room.receiveConv = conv;
+                                room.getConv = true;
                                 t.Add(conv);
                             }
                         }
                     }
-                    foreach (ReceiveConvFormat conv in t)//删除已经分配好的Conversation
+
+                    foreach (ReceiveConvFormat conv in t) //删除已经分配好的Conversation
                     {
                         scene.receivedConvs.Remove(conv);
                     }
                 }
+
                 scene.flag_ConvReceived = false;
             }
-            genAction_WakeUp_Done();//生成动作结束的包
+
+            genAction_WakeUp_Done(); //生成动作结束的包
             if (scene.flag_ActReceived)
             {
                 List<FullActionFormat> t = new List<FullActionFormat>();
-                speakers.RemoveAll(item => item == null);//安全起见，清空丢失的元素
-                foreach (FullActionFormat act in scene.receivedActions)//分配Action
+                speakers.RemoveAll(item => item == null); //安全起见，清空丢失的元素
+                foreach (FullActionFormat act in scene.receivedActions) //分配Action
                 {
                     foreach (Speaker sp in speakers)
                     {
@@ -580,8 +632,10 @@ public class GodsHand : MonoBehaviour
                             if (sp.allowActDirectly)
                             {
                                 Debug.Log($"分配动作到{sp.name}。");
-                                sp.action = act.action; sp.actionObject = act.@object; sp.actionArgs = act.parameters;
-                                sp.flag_GetAction = true;//用于speaker中判断收到动作
+                                sp.action = act.action;
+                                sp.actionObject = act.@object;
+                                sp.actionArgs = act.parameters;
+                                sp.flag_GetAction = true; //用于speaker中判断收到动作
                                 t.Add(act);
                             }
                             else
@@ -591,11 +645,32 @@ public class GodsHand : MonoBehaviour
                         }
                     }
                 }
-                foreach (FullActionFormat act in t)//删除已经分配好的Actions
+
+                foreach (FullActionFormat act in t) //删除已经分配好的Actions
                 {
                     scene.receivedActions.Remove(act);
                 }
+
                 scene.flag_ActReceived = false;
+            }
+            
+            if (scene.receivedTalkResults.Count > 0)
+            {
+                TalkResultFormat talkResult = scene.receivedTalkResults[0];
+                foreach (Speaker sp in speakers)
+                {
+                    if (sp.name == talkResult.npcName)
+                    {
+                        sp.onSpeaking = true;
+                        // sp.preWords = talkResult.answer;
+                        sp.flag_GetAction = true;
+                        sp.action = talkResult.actions[0].action;
+                        sp.actionObject = talkResult.actions[0].@object;
+                        sp.actionArgs = talkResult.actions[0].parameters;
+                        sp.Speak(talkResult.answer);
+                    }
+                }
+                scene.receivedTalkResults.RemoveAt(0);
             }
         }
     }
@@ -607,7 +682,7 @@ public class GodsHand : MonoBehaviour
         //scene.sock.Close();
         process.Close();
     }
-    
+
     private void OnApplicationQuit()
     {
         Debug.Log("OnApplicationQuit");
@@ -615,5 +690,4 @@ public class GodsHand : MonoBehaviour
         //scene.sock.Close();
         process.Close();
     }
-
 }

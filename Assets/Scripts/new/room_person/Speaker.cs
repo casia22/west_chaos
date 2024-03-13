@@ -43,6 +43,7 @@ public class Speaker : MonoBehaviour
     public ChatRoom room = null;
     [DisplayOnly]
     public bool onSpeaking;
+    public Action_SpeakController action_SpeakController;
 
 
     //动作
@@ -77,6 +78,7 @@ public class Speaker : MonoBehaviour
         pre_args = actionArgs;
         preWords = tx.text;
         //test
+        
         needWakeUp = false;
     }
 
@@ -109,6 +111,12 @@ public class Speaker : MonoBehaviour
         pre_args = actionArgs;
         pre_wanaChat = wanaChat;
         preWords = tx.text;
+    }
+    
+    public void Speak(string words)
+    {
+        tx.text = words;
+        action_SpeakController.StartSpeaking(words);
     }
     
 }

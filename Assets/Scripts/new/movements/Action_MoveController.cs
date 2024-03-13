@@ -20,6 +20,8 @@ public class Action_MoveController : MonoBehaviour
     
     void Update()
     {
+        //如果没有seekerctrl，就不执行
+        if (seekctrl is null) return;
         //发送
         if (speaker.flag_GetAction)
         {
@@ -28,7 +30,7 @@ public class Action_MoveController : MonoBehaviour
             {
                 foreach (Anchor anchor in anchors)//寻找move动作的目标
                 {
-                    if (anchor != null && anchor.name == speaker.actionObject)
+                    if (anchor is not null && anchor.name == speaker.actionObject)
                     {
                         seekctrl.start_moving(speaker.actionObject, anchor.realPoint.transform);
                         break;
@@ -37,7 +39,7 @@ public class Action_MoveController : MonoBehaviour
             }
             else if (speaker.action=="")
             {
-                seekctrl.reset();
+                // seekctrl.reset();
             }
         }
         
@@ -53,15 +55,15 @@ public class Action_MoveController : MonoBehaviour
             }
         }
         
-        // //卡住控制
-        // if (seekctrl.stuckTime > 5f)
-        // {
-        //     speaker.wanaChat = true;//希望在房间哪里停下来就触发对话
-        // }
-        // if (seekctrl.stuckTime > 100f)//留给动作控制
-        // {
-        //     if(timeoutWakeUpEnable) speaker.needWakeUp = true;//大于500就触发对话
-        //     seekctrl.stuckTime = 0f;
-        // }
+        //卡住控制
+        if (seekctrl.stuckTime > 5f)
+        {
+            speaker.wanaChat = true;//希望在房间哪里停下来就触发对话
+        }
+        if (seekctrl.stuckTime > 100f)//留给动作控制
+        {
+            if(timeoutWakeUpEnable) speaker.needWakeUp = true;//大于500就触发对话
+            seekctrl.stuckTime = 0f;
+        }
     }
 }
