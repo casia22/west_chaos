@@ -43,6 +43,7 @@ public class Observer : MonoBehaviour
             {
                 min_distance = distance; // 更新最小距离
                 speaker.scene = sc.name; // 将最近的场景对象名称赋给speaker的scene属性
+                speaker.scene_obj = sc; // 将最近的场景对象赋给speaker的scene_obj属性
             }
         }
     }
@@ -103,5 +104,10 @@ public class Observer : MonoBehaviour
         // 使用Concat()方法拼接两个列表
         speaker.observation.items = itemInSight.Concat(objectInSight).ToList();
         speaker.observation.locations = locationInSight;
+        // 更新当前地点，每隔1秒更新一次
+        if (Time.frameCount % 60 == 0)
+        {
+            GetCurrentScene();
+        }
     }
 }

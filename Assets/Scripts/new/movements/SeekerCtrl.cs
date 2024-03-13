@@ -10,6 +10,7 @@ public class SeekerCtrl : MonoBehaviour
     public AIDestinationSetter destSetter;
     public float arriveDistanceThreshold=1f;
     public float maxToleranceTime=50f;
+    public bool keepUpAfterArrive = false;
     
     [DisplayOnly] public bool wanaMove;
     [DisplayOnly] public Transform target;
@@ -24,12 +25,17 @@ public class SeekerCtrl : MonoBehaviour
     [DisplayOnly] public bool stuck_checking_in_execution;
     [DisplayOnly] public bool failure_checking_started;
     [DisplayOnly] public bool success_checking_started;
-
+    [DisplayOnly] public List<GameObject> npc_path_nodes_left;
+    [DisplayOnly] public List<GameObject> npc_path_nodes;
+    [DisplayOnly] public bool isContinueMove= false;
+    
     private float position_check_timestep=1f;
     private Vector3 last_position;
     private bool getHit=false;
     private Vector3 turn_axis;
     private float default_endReachedDistance;
+    private float default_maxSpeed;
+    private bool default_keepUpAfterArrive;
 
     float cac_dist2D(Transform orin, Transform target)
     {
@@ -60,9 +66,10 @@ public class SeekerCtrl : MonoBehaviour
     {
         float dist = Vector3.Distance(transform.position, last_position);
         isMoving = (dist > 0.01f);
-        isTransported = (dist > 2f);
+        isTransported = (dist > 10f);
         if (isMoving) stuckTime = 0f;
         else if(stuckTime<maxToleranceTime) stuckTime += position_check_timestep;
+        last_position = transform.position;
     }
     
     void move_fail_by_stuck()
@@ -73,6 +80,7 @@ public class SeekerCtrl : MonoBehaviour
             moveStatus = "fail";
             moveFeedback = "被东西卡住了。";
             isStatusUpdated = true;
+            stop();
         }
         else //错误在开始进行动作时触发该函数，则重新关闭已出发标志，让未来继续触发
         {
@@ -84,13 +92,15 @@ public class SeekerCtrl : MonoBehaviour
         moveStatus = "fail";
         moveFeedback = "移动好久都没到。";
         isStatusUpdated = true;
+        stop();
     }
     
     void action_success_func()
-    {//返回成功
+    {
         moveStatus = "done";
         moveFeedback = $"成功抵达了{targetName}。";
         isStatusUpdated = true;
+        if (!keepUpAfterArrive) stop();
         Debug.Log($"action success *********************************");
     }
     
@@ -105,11 +115,21 @@ public class SeekerCtrl : MonoBehaviour
         last_position = transform.position;
         isStatusUpdated = false;
         isTransported = false;
+        // set aipath
+        aiPath.endReachedDistance = arriveDistanceThreshold;
         default_endReachedDistance = aiPath.endReachedDistance;
+        default_maxSpeed = aiPath.maxSpeed;
+        default_keepUpAfterArrive = keepUpAfterArrive;
+        
     }
 
     void FixedUpdate()
     {
+        if (isContinueMove)
+        {
+            CheckArrivalAndMoveNext();
+            return;
+        }
         if (wanaMove && getHit)//wanaMove被外部控制，被碰
         {
             getHit = Slow_Rotate2D(turn_axis, 60f, 0.6f);//若还没移动完则继续
@@ -153,15 +173,12 @@ public class SeekerCtrl : MonoBehaviour
             CancelInvoke("action_success_func");
             action_success_func();
         }
-        
-        last_position = transform.position;
-        
     }
 
     public void start_moving(string target_name, Transform the_target)//受外部控制，强制被移动
     {
         wanaMove = true;
-        if (!destSetter.target || target_name != destSetter.target.gameObject.name)//收到新物体
+        if (!destSetter.target || target_name != destSetter.target.gameObject.name||the_target!=destSetter.target)//收到新物体
         {
             aiPath.isStopped = false;
             targetName = target_name;
@@ -173,10 +190,73 @@ public class SeekerCtrl : MonoBehaviour
             moveStatus = "acting";
             stuckTime = 0f;
             aiPath.endReachedDistance = default_endReachedDistance; //默认还原aipath预设的停止位置
+            aiPath.maxSpeed = default_maxSpeed;
+            keepUpAfterArrive = default_keepUpAfterArrive;
+        }
+    }
+    // 修改start_moving_one_by_one函数以初始化npc_path_nodes_left列表，并开始移动到第一个目标
+    public void start_moving_one_by_one(List<GameObject> path)
+    {
+        isContinueMove= true;
+        // 初始化或更新路径节点列表
+        npc_path_nodes_left = new List<GameObject>(path);
+        npc_path_nodes = new List<GameObject>(path);
+
+        if (npc_path_nodes_left.Count > 0)
+        {
+            // 设置第一个节点为当前目标并开始移动
+            GameObject firstNode = npc_path_nodes_left[0];
+            start_moving(firstNode.name, firstNode.transform);
         }
     }
     
-    public void reset()//受外部控制
+    
+    void CheckArrivalAndMoveNext()
+    {
+        // 如果我们有路径节点待访问，并且当前有目标
+        if (npc_path_nodes_left.Count > 0 && target != null)
+        {
+            // 计算到当前目标的距离
+            float distanceToCurrentTarget = Vector3.Distance(transform.position, target.position);
+
+            // 如果target带有teleporter组件，那么交给teleporter来决定该目的地是否到达
+            if (target.GetComponent<Teleporter>() != null)
+            {
+                return;
+            }
+            
+            // 非传送组件。如果距离小于到达阈值则认为已到达
+            if (distanceToCurrentTarget < arriveDistanceThreshold)
+            {
+                // 当前目标的名字
+                Debug.Log(npc_path_nodes_left[0].name);
+                // 移除已到达的节点
+                npc_path_nodes_left.RemoveAt(0);
+                moveNext();
+                
+            }
+        }
+    }
+
+    public void moveNext()
+    {
+        // 检查是否还有更多的节点要访问
+        if (npc_path_nodes_left.Count > 0)
+        {
+            // 设置下一个节点为目标
+            GameObject nextNode = npc_path_nodes_left[0];
+            start_moving(nextNode.name, nextNode.transform);
+                    
+        }
+        else
+        {
+            // 如果没有更多节点，停止移动
+            action_success_func();
+            isContinueMove = false;
+        }
+    }
+    
+    public void stop()//受外部控制
     {
         destSetter.target = null;
         target = null;

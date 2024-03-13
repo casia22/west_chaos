@@ -798,13 +798,53 @@ C# parse time         : 304ms
 candidates check time : 310ms
 console write time    : 0ms
 
-[api-updater (non-obsolete-error-filter)] 2024/3/8 23:12:02 : Starting /Applications/Unity/Hub/Editor/2020.3.48f1/Unity.app/Contents/Tools/ScriptUpdater/APIUpdater.NonObsoleteApiUpdaterDetector.exe
+[api-updater (non-obsolete-error-filter)] 2024/3/6 19:43:39 : Starting /Applications/Unity/Unity.app/Contents/Tools/ScriptUpdater/APIUpdater.NonObsoleteApiUpdaterDetector.exe
 [api-updater (non-obsolete-error-filter)] 
 ----------------------------------
-jit/startup time      : 381.56ms
-moved types parse time: 118ms
-candidates parse time : 4ms
-C# parse time         : 394ms
-candidates check time : 92ms
-console write time    : 1ms
+jit/startup time      : 849.94ms
+moved types parse time: 86ms
+candidates parse time : 1ms
+C# parse time         : 324ms
+candidates check time : 59ms
+console write time    : 0ms
+
+[api-updater (non-obsolete-error-filter)] 2024/3/6 19:44:18 : Starting /Applications/Unity/Unity.app/Contents/Tools/ScriptUpdater/APIUpdater.NonObsoleteApiUpdaterDetector.exe
+[api-updater (non-obsolete-error-filter)] 
+----------------------------------
+jit/startup time      : 117.613ms
+moved types parse time: 75ms
+candidates parse time : 2ms
+C# parse time         : 873ms
+candidates check time : 97ms
+console write time    : 2ms
+
+[api-updater (non-obsolete-error-filter)] 2024/3/6 23:07:40 : Starting /Applications/Unity/Unity.app/Contents/Tools/ScriptUpdater/APIUpdater.NonObsoleteApiUpdaterDetector.exe
+[api-updater (non-obsolete-error-filter)] 
+----------------------------------
+jit/startup time      : 344.715ms
+moved types parse time: 59ms
+candidates parse time : 1ms
+C# parse time         : 322ms
+candidates check time : 54ms
+console write time    : 4ms
+
+[api-updater (non-obsolete-error-filter)] 2024/3/8 15:22:02 : Starting /Applications/Unity/Unity.app/Contents/Tools/ScriptUpdater/APIUpdater.NonObsoleteApiUpdaterDetector.exe
+[api-updater (non-obsolete-error-filter)] 
+----------------------------------
+jit/startup time      : 197.327ms
+moved types parse time: 77ms
+candidates parse time : 1ms
+C# parse time         : 372ms
+candidates check time : 81ms
+console write time    : 0ms
+
+[api-updater (non-obsolete-error-filter)] 2024/3/9 0:47:41 : Starting /Applications/Unity/Unity.app/Contents/Tools/ScriptUpdater/APIUpdater.NonObsoleteApiUpdaterDetector.exe
+[api-updater (non-obsolete-error-filter)] 
+----------------------------------
+jit/startup time      : 149.976ms
+moved types parse time: 70ms
+candidates parse time : 2ms
+C# parse time         : 323ms
+candidates check time : 50ms
+console write time    : 0ms
 

@@ -12,6 +12,7 @@ public class Speaker : MonoBehaviour
     public string preWords;
     [DisplayOnly]
     public string scene;
+    public GameObject scene_obj;
     [DisplayOnly]
     public string location;
     [DisplayOnly]
