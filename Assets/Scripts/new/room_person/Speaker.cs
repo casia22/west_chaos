@@ -79,6 +79,19 @@ public class Speaker : MonoBehaviour
         pre_args = actionArgs;
         preWords = tx.text;
         //test
+        // onSpeaking = true;
+        // FullActionFormat actionTemp = new FullActionFormat{
+        //     npc_name = "土匪Red",
+        //     action = "move",
+        //     @object = "银行入口",
+        //     parameters = new List<string>{}
+        // };
+        // flag_GetAction = true;
+        // action = actionTemp.action;
+        // actionObject = actionTemp.@object;
+        // actionArgs = actionTemp.parameters;
+        // Speak("我要去找牛仔John");
+        // preWords = tx.text;
         
         needWakeUp = false;
     }

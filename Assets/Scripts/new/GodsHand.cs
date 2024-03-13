@@ -149,6 +149,7 @@ public struct ActionDone
 
 
 //接收到的动作格式
+[Serializable]
 public struct FullActionFormat
 {
     public string name; //"action",
@@ -165,21 +166,22 @@ public struct FullActionFormat
 public struct TalkFormat
 {
     public string func; // talk2npc
-    public string npcName;
+    public string npc_name;
     public string time; //"2021-01-01 12:00:00", # 游戏世界的时间戳
-    public string scenarioName;
-    public NPCStateFormat npcState;
-    public string playerName;
-    public string speechContent;
-    public List<string> itemsVisible;
+    public string scenario_name;
+    public NPCStateFormat npc_state;
+    public string player_name;
+    public string speech_content;
+    public List<string> items_visible;
     public string state;
 }
 
 // 收到的对话结果
+[Serializable]
 public struct TalkResultFormat
 {
     public string name;
-    public string npcName;
+    public string npc_name;
     public string answer;
     public List<FullActionFormat> actions;
 }
@@ -239,15 +241,16 @@ public class DialogScene
             if (receivedData.EndsWith("}")) //多包机制下，此为收到最后一个包
             {
                 Debug.LogFormat("get contents: {0}", receivedData);
-                if (receivedData.Contains("\"inited")) // 初始化成功
+                // 解析收到的包
+                if (receivedData.Contains("{\"name\": \"inited\"")) // 初始化成功
                 {
+                    Debug.Log("Successful initialization.");
                     num_initialized += 1;
                     Debug.Log($"Successful initialization. {num_initialized}");
                 }
-                else if (receivedData.Contains("\"conversation")) // 收到对话
+                else if (receivedData.Contains("{\"name\": \"conversation\"")) // 收到对话
                 {
-                    //Debug.Log(json_data.location);
-                    //foreach (LinesFormat line in json_data.lines) Debug.Log(line.words);
+                    Debug.Log("Get Conversation.");
                     if (receivedData.Contains("one_line"))
                     {
                         SingleLineFormat json_data = JsonUtility.FromJson<SingleLineFormat>(receivedData);
@@ -263,20 +266,22 @@ public class DialogScene
 
                     flag_ConvReceived = true;
                 }
-                else if (receivedData.Contains("\"action"))
+                else if (receivedData.Contains("{\"name\": \"action\"")) // 收到动作
                 {
+                    Debug.Log("Get Action.");
                     FullActionFormat json_data = JsonUtility.FromJson<FullActionFormat>(receivedData);
                     Debug.Log($"Get Action. {JsonUtility.ToJson(json_data)}");
                     receivedActions.Add(json_data);
                     flag_ActReceived = true;
                 }
-                else if (receivedData.Contains("\"talk_result"))
+                else if (receivedData.Contains("{\"name\": \"talk_result\"")) // 收到对话结果
                 {
+                    Debug.Log("Get Talk Result.");
                     TalkResultFormat jsonData = JsonUtility.FromJson<TalkResultFormat>(receivedData);
                     Debug.Log($"Get Talk Result. {JsonUtility.ToJson(jsonData)}");
                     receivedTalkResults.Add(jsonData);
                 }
-                receivedData = ""; //收到最后一个包，重置收到的内容
+                receivedData = ""; // 收到最后一个包，重置收到的内容
             }
         }
         //Debug.Log(this.thread_stop);
@@ -351,13 +356,13 @@ public class DialogScene
         TalkFormat talkData = new TalkFormat
         {
             func = "talk2npc",
-            npcName = npcName,
+            npc_name = npcName,
             time = time,
-            scenarioName = scenarioName,
-            npcState = npcState,
-            playerName = playerName,
-            speechContent = speechContent,
-            itemsVisible = itemsVisible,
+            scenario_name = scenarioName,
+            npc_state = npcState,
+            player_name = playerName,
+            speech_content = speechContent,
+            items_visible = itemsVisible,
             state = state
         };
         SendData(talkData);
@@ -481,15 +486,14 @@ public class GodsHand : MonoBehaviour
 
     void genConversations()
     {
-        foreach (ChatRoom room in rooms)
-        {
-            if (room.chatRequest)
-            {
-                scene.GenerateConversation(use_stream: useStream, npc: room.members, room.scene, room.location,
-                    room.topic, starting: room.interruptSpeech);
-                room.chatRequest = false;
-            }
-        }
+        // foreach (ChatRoom room in rooms)
+        // {
+        //     if (room.chatRequest)
+        //     { scene.GenerateConversation(use_stream: useStream, npc: room.members, room.scene, room.location,
+        //             room.topic, starting: room.interruptSpeech);
+        //         room.chatRequest = false;
+        //     }
+        // }
     }
 
     public void Talk2Npc(string playerName, string npcName, string scenarioName, string speechContent,
@@ -621,7 +625,7 @@ public class GodsHand : MonoBehaviour
             genAction_WakeUp_Done(); //生成动作结束的包
             if (scene.flag_ActReceived)
             {
-                List<FullActionFormat> t = new List<FullActionFormat>();
+                List<FullActionFormat> actions = new List<FullActionFormat>();
                 speakers.RemoveAll(item => item == null); //安全起见，清空丢失的元素
                 foreach (FullActionFormat act in scene.receivedActions) //分配Action
                 {
@@ -636,7 +640,7 @@ public class GodsHand : MonoBehaviour
                                 sp.actionObject = act.@object;
                                 sp.actionArgs = act.parameters;
                                 sp.flag_GetAction = true; //用于speaker中判断收到动作
-                                t.Add(act);
+                                actions.Add(act);
                             }
                             else
                             {
@@ -646,7 +650,7 @@ public class GodsHand : MonoBehaviour
                     }
                 }
 
-                foreach (FullActionFormat act in t) //删除已经分配好的Actions
+                foreach (FullActionFormat act in actions) //删除已经分配好的Actions
                 {
                     scene.receivedActions.Remove(act);
                 }
@@ -659,17 +663,17 @@ public class GodsHand : MonoBehaviour
                 TalkResultFormat talkResult = scene.receivedTalkResults[0];
                 foreach (Speaker sp in speakers)
                 {
-                    if (sp.name == talkResult.npcName)
+                    if (sp.name == talkResult.npc_name)
                     {
                         sp.onSpeaking = true;
-                        sp.onSpeaking = true;
+                        var actionTemp = talkResult.actions[0];
                         sp.flag_GetAction = true;
-                        FullActionFormat actionTemp = talkResult.actions[0];
                         sp.action = actionTemp.action;
                         sp.actionObject = actionTemp.@object;
                         sp.actionArgs = actionTemp.parameters;
                         sp.Speak(talkResult.answer);
                         sp.preWords = talkResult.answer;
+                        break;
 
                     }
                 }

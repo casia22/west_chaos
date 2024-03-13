@@ -432,7 +432,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 7734963261278194053}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: PlayerSpeachInput, Assembly-CSharp
         m_MethodName: on_button_click
         m_Mode: 1
@@ -1713,9 +1713,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7734963261278194052}
-  - component: {fileID: 7734963261278194055}
   - component: {fileID: 7734963261278194054}
-  - component: {fileID: 7734963261278194053}
   m_Layer: 6
   m_Name: "\u73A9\u5BB6\u5BF9\u8BDD\u7CFB\u7EDF"
   m_TagString: Untagged
@@ -1738,21 +1736,6 @@ Transform:
   m_Father: {fileID: 8280388511602121655}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &7734963261278194055
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7734963261278194051}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f42d486da5ab8114cbae6081093353b2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  speakersCanTalk: []
-  convID: 
-  currentWords: 
 --- !u!58 &7734963261278194054
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -1769,24 +1752,6 @@ CircleCollider2D:
   m_Offset: {x: 0, y: 0}
   serializedVersion: 2
   m_Radius: 2.3043814
---- !u!114 &7734963261278194053
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7734963261278194051}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 429d89dc3eac54a47ad51bd55ab414f1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  showObject: {fileID: 8280388511439725392}
-  textObject: {fileID: 8280388510315245877}
-  dropDown: {fileID: 4256843139185337513}
-  inputField: {fileID: 3791271173997597402}
-  playerSpeaker: {fileID: 7734963261278194055}
-  pre_num_speakersCanTalk: 0
 --- !u!1 &8101399627488433219
 GameObject:
   m_ObjectHideFlags: 0
@@ -1834,7 +1799,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   speaker: {fileID: 8280388511602121649}
   seekctrl: {fileID: 4648593834139064752}
-  seekctrl: {fileID: 0}
 --- !u!114 &5908189879624023032
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1849,8 +1813,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   speaker: {fileID: 8280388511602121649}
   seekctrl: {fileID: 0}
-  seekctrl: {fileID: 4648593834139064752}
   timeoutWakeUpEnable: 0
+  sceneLanguagePathFinder: {fileID: 0}
   anchors: []
 --- !u!1 &8280388510137401449
 GameObject:
@@ -2112,6 +2076,7 @@ MonoBehaviour:
   isPlayer: 0
   nameTxt: {fileID: 8280388512009477346}
   bag: {fileID: 0}
+  lookDirection: {x: 0, y: 0}
   anim: {fileID: 8280388510852572646}
   redbox_canOpen: 0
   sword_canCollect: 0
@@ -2215,6 +2180,7 @@ MonoBehaviour:
   destSetter: {fileID: 0}
   arriveDistanceThreshold: 1.5
   maxToleranceTime: 50
+  keepUpAfterArrive: 0
   wanaMove: 0
   target: {fileID: 0}
   targetName: 
@@ -2228,6 +2194,9 @@ MonoBehaviour:
   stuck_checking_in_execution: 0
   failure_checking_started: 0
   success_checking_started: 0
+  npc_path_nodes_left: []
+  npc_path_nodes: []
+  isContinueMove: 0
 --- !u!82 &278344741778570294
 AudioSource:
   m_ObjectHideFlags: 0
@@ -2338,8 +2307,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   isDead: 0
   guiManager: {fileID: 0}
-  bloodParticle: {fileID: 4862209307846101100, guid: 1691cfd709fe647d2a1438892ebab757,
-    type: 3}
+  bloodParticle: {fileID: 4862209307846101100, guid: 1691cfd709fe647d2a1438892ebab757, type: 3}
   NPCSprite: {fileID: 8280388510852572641}
   aipath: {fileID: 0}
 --- !u!114 &1972737640942576597
@@ -2533,8 +2501,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: -2985951961245068601, guid: 95ceed95df7e1445cb37fbd0e1d9dd6a,
-    type: 3}
+  m_Sprite: {fileID: -2985951961245068601, guid: 95ceed95df7e1445cb37fbd0e1d9dd6a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2679,7 +2646,8 @@ MonoBehaviour:
   sceneTag: scene
   agentTags:
   - human
-  objectTags: [obj]
+  objectTags:
+  - obj
   itemTags:
   - item
   locationTags: []
@@ -2862,6 +2830,7 @@ MonoBehaviour:
   tx: {fileID: 8280388510315245877}
   preWords: 
   scene: 
+  scene_obj: {fileID: 0}
   location: 
   convID: 
   currentState: 
@@ -2876,6 +2845,7 @@ MonoBehaviour:
   inRoom: 0
   room: {fileID: 0}
   onSpeaking: 0
+  action_SpeakController: {fileID: 0}
   needWakeUp: 1
   flag_GetAction: 0
   action: 
