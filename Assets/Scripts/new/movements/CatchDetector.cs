@@ -89,6 +89,8 @@ public class CatchDetector : MonoBehaviour
         sr.color = new Color(0.5f, 1f, 0.5f, 1);
         // stop animation
         sr.GetComponent<Animator>().enabled = false;
+        // 更改Tag为Untagged
+        obj.tag = "Untagged";
     }
     private void free_object(GameObject obj,Transform jail)
     {
@@ -106,6 +108,8 @@ public class CatchDetector : MonoBehaviour
         //reset the catchTargetName and obj //to avoid the released object to be caught again
         catchTargetName = "";
         saved_obj = null;
+        // 将tag改为human
+        obj.tag = "human";
     }
     //****捕获与释放****//
     
