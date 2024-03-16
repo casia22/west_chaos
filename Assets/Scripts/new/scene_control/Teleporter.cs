@@ -49,19 +49,6 @@ public class Teleporter : MonoBehaviour
         {   
             
             GameObject pc = other.gameObject; //NPC对象
-            
-            
-            // 将碰撞到的物体的位置设置为目标传送点的位置
-            // if (randomBias > 0)
-            // {
-            //     float delta_x = ((float)random.NextDouble() * 2f - 1f)*randomBias;
-            //     float delta_y = ((float)random.NextDouble() * 2f - 1f)*randomBias;
-            //     pc.transform.position = obj.position + new Vector3(delta_x, delta_y, 0);
-            // }
-            // else
-            // {
-            //     pc.transform.position = obj.position;
-            // }
             other.gameObject.transform.position = obj.position;
             
             // 如果是human标签，那么充值NPC的寻路目标为空，然后计算出当前scenario名字给当前NPC的speaker对象
@@ -69,11 +56,23 @@ public class Teleporter : MonoBehaviour
             {
                 
                 Speaker sp = General.SearchChildComponent<Speaker>(pc.transform);
-                // 终止npc的移动动作
+                SeekerCtrl sc = General.SearchChildComponent<SeekerCtrl>(pc.transform);
+                
+                // 如果human对象的sc中最近的一个node包含teleporter，那么就移除这个node，视为到达
+                GameObject node = sc.npc_path_nodes_left[0];
+                if (node.GetComponent<Teleporter>()!=null)
+                {
+                    sc.npc_path_nodes_left.RemoveAt(0);
+                    sc.moveNext();
+                }
+                    
+                
+                // 终止npc的移动动作,在npc是非连续行为的时候
                 if (sp) {
-                    if(sp.action=="move" || sp.action == "mov")
+                    if((sp.action=="move" || sp.action == "mov") && !sc.isContinueMove)
                     {
                         sp.action = "";
+                        
                     }
                 
                 }

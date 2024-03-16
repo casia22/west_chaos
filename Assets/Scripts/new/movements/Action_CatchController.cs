@@ -10,10 +10,13 @@ public class Action_CatchController : MonoBehaviour
     public SeekerCtrl seekctrl;
     public GameObject catchHand;
     public PlayerControl topScript;
-    public Transform transportTarget;
+    public GameObject jailScene;
     public Transform jailTarget;
-    public Transform outOfJailTarget_option;
-    
+    public List<GameObject> inoutOfJailTargets;
+    //场景manager
+    public SceneGraphManager sceneLanguagePathFinder;
+
+    private Transform catchTarget;
     private uint status_num = 0;
     [SerializeField] private string status = "";
     private CatchDetector catchDetector;
@@ -33,42 +36,50 @@ public class Action_CatchController : MonoBehaviour
         {
             if (speaker.action == "catch" && speaker.actionObject != "") //后一个条件是为了防止空字符串，因为空字符串会在Contains处匹配到所有的物体
             {
-                GameObject[] items = GameObject.FindGameObjectsWithTag("human"); //"item"为自定义的item标签
-                foreach (GameObject anchor in items)//寻找move动作的目标
+                GameObject[] humans = GameObject.FindGameObjectsWithTag("human"); //"item"为自定义的item标签
+                foreach (GameObject guy in humans)//寻找move动作的目标
                 {
-                    if (anchor != null && anchor.name.Contains(speaker.actionObject))
+                    if (guy is not null && guy.name.Contains(speaker.actionObject)) //找到了目标人物
                     {
-                        seekctrl.start_moving(speaker.actionObject, anchor.transform);
+                        catchTarget = guy.transform;
+                        List<GameObject> path = sceneLanguagePathFinder.FindPath(speaker.scene_obj, guy.transform.Find("soul").GetComponent<Speaker>().scene_obj);
+                        seekctrl.start_moving_one_by_one(path,set_to_default:false); //开始移动
                         status_num = 1;
                         seekctrl.aiPath.endReachedDistance = 0f;//与pick逻辑相同，不要留有余量
+                        seekctrl.aiPath.slowdownDistance = 0f;
+                        seekctrl.aiPath.maxSpeed = 6f;
                         seekctrl.keepUpAfterArrive = true;
-                        catchDetector.catchTargetName = anchor.name;
+                        catchDetector.catchTargetName = guy.name;
                         //将catchHand的子物体脱离其控制
                         catchDetector.release_all();
-                        //seekctrl重置
-                        seekctrl.aiPath.endReachedDistance = 0f;
-                        seekctrl.aiPath.maxSpeed = 6f;
                         break;
                     }
                 }
             }
         }
+
+        
+
         
         //custom接收
         if (speaker.action == "catch")
         {
-            if (catchDetector.captured && status_num<2)//这是一个中间成功信号
+            if (status_num == 1 && !seekctrl.isContinueMove)//正式去抓
             {
-                seekctrl.start_moving(transportTarget.name, transportTarget);
-                seekctrl.aiPath.endReachedDistance = 0f;//不要留有余量
+                seekctrl.start_moving(catchTarget.name, catchTarget, set_to_default: false);
+                seekctrl.isStatusUpdated = false;
                 status_num = 2;
             }
-            if (seekctrl.isStatusUpdated && seekctrl.moveStatus == "done" && status_num == 2)
+            if (catchDetector.captured && status_num<3)//这是一个中间成功信号
             {
-                seekctrl.start_moving(jailTarget.name, jailTarget);
-                seekctrl.aiPath.endReachedDistance = 0f;//不要留有余量
+                List<GameObject> path = sceneLanguagePathFinder.FindPath(speaker.scene_obj, jailScene);
+                seekctrl.start_moving_one_by_one(path); //开始移动
                 status_num = 3;
-                seekctrl.isStatusUpdated = false;
+            }
+            if (status_num == 3 && !seekctrl.isContinueMove)
+            {
+                seekctrl.start_moving_one_by_one(inoutOfJailTargets); //开始移动
+                status_num = 4;
             }
             if (catchDetector.captured2Jail)
             {
@@ -76,12 +87,6 @@ public class Action_CatchController : MonoBehaviour
                 speaker.actionFeedback = $"成功抓获{speaker.actionObject}并送到了监狱。";
                 speaker.flag_GetAction = true;
                 seekctrl.isStatusUpdated = false;
-                status_num = 4;
-                if (outOfJailTarget_option)
-                {
-                    seekctrl.start_moving(outOfJailTarget_option.name, outOfJailTarget_option);
-                    seekctrl.aiPath.endReachedDistance = 0f;//不要留有余量
-                }
             }
             
             
@@ -122,14 +127,14 @@ public class Action_CatchController : MonoBehaviour
                 case 1: //catching
                     status = "抓捕中";
                     break;
-                case 2: //transporting
+                case 2: //catching2
+                    status = "疯狂追捕中";
+                    break;
+                case 3: //transporting
                     status = "运送中";
                     break;
-                case 3: //jailing
+                case 4: //jailing
                     status = "关押中";
-                    break;
-                case 4: //outOfJail
-                    status = "离开中";
                     break;
             }
         }

@@ -7,6 +7,7 @@ public class Action_MoveController : MonoBehaviour
     public Speaker speaker;
     public SeekerCtrl seekctrl;
     public bool timeoutWakeUpEnable = false;
+    public SceneGraphManager sceneLanguagePathFinder;
     [DisplayOnly] public List<Anchor> anchors;
     
     void Start()
@@ -16,6 +17,8 @@ public class Action_MoveController : MonoBehaviour
         {
             anchors.Add(cp);
         }
+        // 获取全局唯一的SceneGraphManager
+        sceneLanguagePathFinder = FindObjectOfType<SceneGraphManager>();
     }
     
     void Update()
@@ -30,7 +33,8 @@ public class Action_MoveController : MonoBehaviour
                 {
                     if (anchor != null && anchor.name == speaker.actionObject)
                     {
-                        seekctrl.start_moving(speaker.actionObject, anchor.realPoint.transform);
+                        List<GameObject> path = sceneLanguagePathFinder.FindPath(speaker.scene_obj, anchor.realPoint);
+                        seekctrl.start_moving_one_by_one(path);
                         break;
                     }
                 }

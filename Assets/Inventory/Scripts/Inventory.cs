@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -8,7 +9,6 @@ public class Inventory : ScriptableObject
     [SerializeField] private List<Item> items = new List<Item>();
     [SerializeField] private List<int> counts = new List<int>();
     public GameObject itemPrefab;
-
     
     // 获取物品列表
     public List<Item> GetItems()
@@ -157,28 +157,6 @@ public class Inventory : ScriptableObject
             SpawnItemOnGround(item, count, spawnPosition, spawnRotation);
             // 减少物品数量
             ReduceItemCount(item, count);
-        }
-    }
-    
-    // 使用物品
-    public void UseItem(Item item)
-    {
-        if (item != null)
-        {
-            switch (item.itemType)
-            {
-                case Item.ItemType.Consumable:
-                    ReduceItemCount(item, 1);
-                    break;
-                case Item.ItemType.Equipment:
-                    break;
-                case Item.ItemType.Weapon:
-                    // todo if bullet in items, then reduce bullet
-                    ReduceItemCount(item, 1);
-                    break;
-                case Item.ItemType.Material:
-                    break;
-            }
         }
     }
 }
