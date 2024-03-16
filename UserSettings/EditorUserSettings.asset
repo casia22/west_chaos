@@ -5,6 +5,12 @@ EditorUserSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 4
   m_ConfigSettings:
+    RecentlyUsedSceneGuid-0:
+      value: 01535654030008035c56587013255c44474f4f787c2c7e607c2c4f66e6e2313b
+      flags: 0
+    RecentlyUsedSceneGuid-1:
+      value: 01055250520c0f5a5c5c597b137b0844474f4c78297a206628281832b0b7623c
+      flags: 0
     RecentlyUsedScenePath-0:
       value: 22424703114646620408092c17024c0313030b651f2b233e283a5200e1e53a3db2a923e7ee2e26
       flags: 0
@@ -43,9 +49,13 @@ EditorUserSettings:
   m_VCDebugCmd: 0
   m_VCDebugOut: 0
   m_SemanticMergeMode: 2
+  m_DesiredImportWorkerCount: 2
+  m_StandbyImportWorkerCount: 2
+  m_IdleImportWorkerShutdownDelay: 60000
   m_VCShowFailedCheckout: 1
   m_VCOverwriteFailedCheckoutAssets: 1
   m_VCProjectOverlayIcons: 1
   m_VCHierarchyOverlayIcons: 1
   m_VCOtherOverlayIcons: 1
   m_VCAllowAsyncUpdate: 1
+  m_ArtifactGarbageCollection: 1

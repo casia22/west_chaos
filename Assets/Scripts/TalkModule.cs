@@ -5,60 +5,77 @@ using System.Linq;
 
 public class TalkModule : MonoBehaviour
 {
-    public GameObject eIconPrefab;
-    private GameObject eIconInstance;
-    [DisplayOnly]
-    public List<GameObject> nearbyNpcs = new List<GameObject>();
-    [DisplayOnly]
-    public GameObject closestNpc; 
+    [DisplayOnly] public List<GameObject> nearbyNpcs = new List<GameObject>();
+    [DisplayOnly] public GameObject closestNpc = null;
+    [DisplayOnly] public GameObject currentNpc;
     public GameObject talkUI;
     public PlayerTextInput playerTextInput;
     public PlayerKey playerKey;
 
-    private void UpdateEIconPosition()
+    private void UpdateEButton()
     {
         if (nearbyNpcs.Count > 0)
         {
-            // 找到距离玩家最近的NPC
-            closestNpc = nearbyNpcs.OrderBy(npc => (npc.transform.position - transform.position).sqrMagnitude).First();
-            
-            // 更新E图标的位置到最近的NPC头上
-            if (eIconInstance != null)
+
+            // 找到最近的NPC
+            GameObject currentClosestNpc =
+                nearbyNpcs.OrderBy(npc => (npc.transform.position - transform.position).sqrMagnitude).First();
+            Debug.Log(currentClosestNpc.name);
+
+            // 如果最近的NPC发生了变化，就把上一个NPC的E键按钮隐藏
+            if (currentClosestNpc != closestNpc)
             {
-                eIconInstance.transform.position = closestNpc.transform.position + new Vector3(0, 1, 0); // 假设NPC的“头”是在其位置向上1单位
+                if (closestNpc is not null)
+                {
+                    closestNpc.transform.Find("Canvas").Find("EButton").gameObject.SetActive(false);
+                }
+
+                closestNpc = currentClosestNpc;
             }
-            else
+
+            // 把最近的NPC的E键按钮显示出来
+            Transform eButton = closestNpc.transform.Find("Canvas").Find("EButton");
+            if (eButton is not null)
             {
-                eIconInstance = Instantiate(eIconPrefab, closestNpc.transform.position + new Vector3(0, 1, 0), Quaternion.identity);
-                eIconInstance.SetActive(true);
+                eButton.gameObject.SetActive(true);
             }
         }
-        else if (eIconInstance != null)
+        else
         {
-            // 如果没有NPC附近，隐藏E图标
-            closestNpc = null;
-            Destroy(eIconInstance);
-            eIconInstance = null;
+            if (closestNpc is not null)
+            {
+                closestNpc.transform.Find("Canvas").Find("EButton").gameObject.SetActive(false);
+                closestNpc = null;
+            }
         }
     }
-
+    
+    
+    // 进入NPC范围
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (!nearbyNpcs.Contains(other.transform.parent.parent.gameObject))
+        currentNpc = other.transform.parent.parent.gameObject;
+        // 将当前NPC添加到列表中
+        if (!nearbyNpcs.Contains(currentNpc))
         {
-            nearbyNpcs.Add(other.transform.parent.parent.gameObject);
+            nearbyNpcs.Add(currentNpc);
         }
-        UpdateEIconPosition();
     }
 
+    // 离开NPC范围
     private void OnTriggerExit2D(Collider2D other)
     {
-        nearbyNpcs.Remove(other.transform.parent.parent.gameObject);
-        UpdateEIconPosition();
+        currentNpc = other.transform.parent.parent.gameObject;
+        // 将当前NPC从列表中移除
+        if (nearbyNpcs.Contains(currentNpc))
+        {
+            nearbyNpcs.Remove(currentNpc);
+        }
     }
 
     void Update()
     {
+        UpdateEButton();
         // 如果玩家在范围内并且按下了E键，则开始对话
         if (closestNpc is not null && Input.GetKeyDown(KeyCode.E) && !playerKey.isPaused)
         {
@@ -67,11 +84,18 @@ public class TalkModule : MonoBehaviour
             playerTextInput.SetMode(PlayerTextInput.ModeType.TalkMode);
             talkUI.SetActive(true);
         }
+
         // 如果玩家按下esc键，关闭聊天框
         if (Input.GetKeyDown(KeyCode.Escape))
         {
             playerKey.isPaused = false;
             talkUI.SetActive(false);
         }
+    }
+    
+    void Start()
+    {
+        closestNpc = null;
+        currentNpc = null;
     }
 }

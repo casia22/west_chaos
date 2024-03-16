@@ -24,7 +24,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 200}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 36464
+  controlID: 41734
 --- !u!114 &2
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -142,7 +142,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 200}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 36465
+  controlID: 41735
 --- !u!114 &4
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -167,7 +167,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 100}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 36466
+  controlID: 41736
 --- !u!114 &5
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -225,10 +225,10 @@ MonoBehaviour:
     m_OverlaysVisible: 1
   m_SceneHierarchy:
     m_TreeViewState:
-      scrollPos: {x: 0, y: 519}
+      scrollPos: {x: 0, y: 670}
       m_SelectedIDs: b885feff
       m_LastClickedID: -96840
-      m_ExpandedIDs: 687dfeff7685feff9c85feffa685feffb885fefff688feff84b1ffffa4b1ffffbab9ffff40bdffff7ef9ffff98faffff86630000ba6800007a6d000012e9000070e900008cf10000d8f10000def10000c6f20000d4f7000080f8000046fa0000dc9a0a00c49f0a0000a20a00
+      m_ExpandedIDs: 687dfeff7685feff9c85feffa685feffb885feff4e88feff9888fefff688feff84b1ffffa4b1ffffbab9ffff40bdffff7ef9ffff98faffff86630000ba6800007a6d000012e9000070e900008cf10000d8f10000def10000c6f20000d4f7000080f8000046fa00000e920a00a6990a00f2990a00f8990a00dc9a0a00129b0a00c49f0a0000a20a00
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -244,7 +244,7 @@ MonoBehaviour:
         m_IsRenaming: 0
         m_OriginalEventType: 11
         m_IsRenamingFilename: 0
-        m_ClientGUIView: {fileID: 0}
+        m_ClientGUIView: {fileID: 5}
       m_SearchString: 
     m_ExpandedScenes: []
     m_CurrenRootInstanceID: 0
@@ -582,9 +582,9 @@ MonoBehaviour:
   m_PlayAudio: 0
   m_AudioPlay: 0
   m_Position:
-    m_Target: {x: 29.835213, y: 7.9272, z: -0.02443537}
+    m_Target: {x: 77.09403, y: 108.27795, z: -0.61214864}
     speed: 2
-    m_Value: {x: 29.835213, y: 7.9272, z: -0.02443537}
+    m_Value: {x: 77.09403, y: 108.27795, z: -0.61214864}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -635,9 +635,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 5.5020337
+    m_Target: 84.53322
     speed: 2
-    m_Value: 5.5020337
+    m_Value: 84.53322
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -729,22 +729,22 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Prefabs/NPCPrefabs
+    - Assets/Scripts
     m_Globs: []
     m_OriginalText: 
     m_FilterByTypeIntersection: 0
   m_ViewMode: 1
   m_StartGridSize: 73
   m_LastFolders:
-  - Assets/Prefabs/NPCPrefabs
+  - Assets/Scripts
   m_LastFoldersGridSize: 73
   m_LastProjectPath: /Users/linsir/Files/THU/CogniMatrix/Demo/west_chaos
   m_LockTracker:
     m_IsLocked: 0
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 48.0011}
-    m_SelectedIDs: e02b0400
-    m_LastClickedID: 273376
+    scrollPos: {x: 0, y: 32}
+    m_SelectedIDs: f4590000
+    m_LastClickedID: 23028
     m_ExpandedIDs: 00000000ee590000f2590000f659000000ca9a3bffffff7f
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -825,7 +825,7 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
     m_NewAssetIndexInList: -1
-    m_ScrollPosition: {x: 0, y: 0}
+    m_ScrollPosition: {x: 0, y: 12}
     m_GridSize: 73
   m_SkipHiddenPackages: 0
   m_DirectoriesAreaWidth: 207
@@ -877,8 +877,8 @@ MonoBehaviour:
     y: 0
     width: 367
     height: 806
-  m_MinSize: {x: 275, y: 50}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 276, y: 71}
+  m_MaxSize: {x: 4001, y: 4021}
   m_ActualView: {fileID: 13}
   m_Panes:
   - {fileID: 13}
