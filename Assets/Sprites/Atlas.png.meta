@@ -3527,6 +3527,27 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Atlas_10
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 203
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3365f3dde8b914effbf4fb9b7ed6150d
+      internalID: -559908267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     physicsShape: []
     bones: []
@@ -3540,6 +3561,7 @@ TextureImporter:
     nameFileIdTable:
       Atlas_0: 4018074224661003100
       Atlas_1: -4869357254534750094
+      Atlas_10: 986722446
       Atlas_100: -349028749020191069
       Atlas_101: 2676561953846364279
       Atlas_102: 5150473195151649443

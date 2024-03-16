@@ -9,7 +9,6 @@ public class TalkModule : MonoBehaviour
     [DisplayOnly] public GameObject closestNpc = null;
     [DisplayOnly] public GameObject currentNpc;
     public GameObject talkUI;
-    public PlayerTextInput playerTextInput;
     public PlayerKey playerKey;
 
     private void UpdateEButton()
@@ -80,6 +79,7 @@ public class TalkModule : MonoBehaviour
         if (closestNpc is not null && Input.GetKeyDown(KeyCode.E) && !playerKey.isPaused)
         {
             playerKey.isPaused = true;
+            PlayerTextInput playerTextInput = talkUI.GetComponent<PlayerTextInput>();
             playerTextInput.SetTargetName(closestNpc.name);
             playerTextInput.SetMode(PlayerTextInput.ModeType.TalkMode);
             talkUI.SetActive(true);
