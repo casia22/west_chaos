@@ -5558,6 +5558,10 @@ PrefabInstance:
       value: 10.753494
       objectReference: {fileID: 0}
     - target: {fileID: 5016944723336554041, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: bag
+      value: 
+      objectReference: {fileID: 11400000, guid: 975c026f3a29a472cb449ed3c475d13c, type: 2}
+    - target: {fileID: 5016944723336554041, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: coneVision
       value: 
       objectReference: {fileID: 1242549530}

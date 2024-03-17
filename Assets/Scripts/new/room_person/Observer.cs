@@ -16,8 +16,10 @@ public class Observer : MonoBehaviour
     public List<string> locationTags; // 观察者可以观察的位置标签列表
     private Transform topParentTrans; // 顶级父对象的Transform组件引用
     public ConeVision coneVision; // 视野范围组件的引用
+    [Tooltip("The inventory of the bag.")]
+    public Inventory bag;
     
-    
+    [DisplayOnly] public List<string> itemInBag = new List<string>();
     
     private void Start()
     {   // 获取本NPC的名字
@@ -48,6 +50,20 @@ public class Observer : MonoBehaviour
         }
     }
 
+    void GetCurrentBagInfo()
+    {
+        List<Item> items = bag.GetItems();
+        List<int> couts = bag.GetCounts();
+        itemInBag.Clear();
+        for(int i = 0; i < items.Count; i++)
+        {
+            // item的名字+'*'+item.count的字符串
+            // c#整数变字符串:
+            string item_info=items[i].name+"*"+couts[i].ToString();
+            itemInBag.Add(item_info);
+        }
+        speaker.npcState.backpack = itemInBag;
+    }
     // private void OnTriggerEnter2D(Collider2D other)
     // {
     //     // 当其他Collider2D对象进入这个触发器
@@ -77,6 +93,7 @@ public class Observer : MonoBehaviour
         // 将观察列表分为人物、物品、位置三个部分
         List<string> personInSight = new List<string>();
         List<string> itemInSight = new List<string>();
+        
         List<string> objectInSight = new List<string>();
         List<string> locationInSight = new List<string>();
         // 遍历观察列表
@@ -100,14 +117,16 @@ public class Observer : MonoBehaviour
         }
         
         // 更新观察列表
-        speaker.observation.people = personInSight;
+        speaker.npcState.observation.people = personInSight;
         // 使用Concat()方法拼接两个列表
-        speaker.observation.items = itemInSight.Concat(objectInSight).ToList();
-        speaker.observation.locations = locationInSight;
+        speaker.npcState.observation.items = itemInSight.Concat(objectInSight).ToList();
+        //speaker.observation.
+        speaker.npcState.observation.locations = locationInSight;
         // 更新当前地点，每隔1秒更新一次
         if (Time.frameCount % 60 == 0)
         {
             GetCurrentScene();
+            GetCurrentBagInfo();
         }
     }
 }

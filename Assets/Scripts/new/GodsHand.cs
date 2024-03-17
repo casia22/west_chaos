@@ -274,12 +274,7 @@ public class DialogScene
         List<NPCStateFormat>  temp_tates = new List<NPCStateFormat>();
         foreach(Speaker sp in npc.Values)
         {
-            temp_tates.Add(new NPCStateFormat()
-            {
-                position = sp.location,
-                observation=sp.observation,
-                backpack= new List<string>()
-            });
+            temp_tates.Add(sp.npcState);
         }
         GenConvFormat conversation_data = new GenConvFormat
         {
@@ -332,24 +327,19 @@ public class DialogScene
     
     
     
-    public void WakeNpcUp(string npc_name, string scenario_name, ObservationFormat obsv, string pos="")
+    public void WakeNpcUp(string npc_name, string scenario_name, NPCStateFormat npc_state)
     {//创建并发送启动动作包
         WakeUpFormat wkup = new WakeUpFormat
         {
             func = "wake_up",
             npc_name = npc_name,
             scenario_name= scenario_name,
-            npc_state =new NPCStateFormat
-            {
-                position = pos,
-                observation= obsv,
-                backpack = new List<string>(),
-            },
+            npc_state = npc_state,
             time = time,
         };
         SendData(wkup);
     }
-    public void ConfirmActionDone(string npc_name, string scenario_name, string action, string obj, List<string> parameters, ObservationFormat obsv, string status="success", string pos="", string reason="")
+    public void ConfirmActionDone(string npc_name, string scenario_name, string action, string obj, List<string> parameters, NPCStateFormat npc_state, string status="success", string reason="")
     {//创建并发送动作完成包
         ActionDone actionDone = new ActionDone
         {
@@ -358,12 +348,7 @@ public class DialogScene
             status = status,//"success/fail",
             time = time,//"2021-01-01 12:00:00", # 游戏世界的时间戳
             scenario_name = scenario_name,
-            npc_state =new NPCStateFormat
-            {
-                position=pos,
-                observation=obsv,
-                backpack=new List<string>(),
-            },
+            npc_state = npc_state,
             action = action,//"mov",
             @object = obj,//"李大爷家",
             parameters = parameters,//[],
@@ -460,16 +445,16 @@ public class GodsHand : MonoBehaviour
         {
             if (sp.needWakeUp)
             {
-                scene.WakeNpcUp(npc_name:sp.name, scenario_name:sp.scene, obsv:sp.observation, sp.location);
+                scene.WakeNpcUp(npc_name:sp.name, scenario_name:sp.scene, npc_state:sp.npcState);
                 sp.needWakeUp = false;
             }
             if (sp.actionStatus=="done")
             {
-                scene.ConfirmActionDone(sp.name, sp.scene, sp.action, sp.actionObject, sp.actionArgs, sp.observation, "success", sp.location, sp.actionFeedback);
+                scene.ConfirmActionDone(sp.name, sp.scene, sp.action, sp.actionObject, sp.actionArgs, sp.npcState, "success", sp.actionFeedback);
                 sp.actionStatus = "has successed";
             }else if(sp.actionStatus == "fail")
             {
-                scene.ConfirmActionDone(sp.name, sp.scene, sp.action, sp.actionObject, sp.actionArgs, sp.observation, "fail", sp.location, sp.actionFeedback);
+                scene.ConfirmActionDone(sp.name, sp.scene, sp.action, sp.actionObject, sp.actionArgs, sp.npcState, "fail", sp.actionFeedback);
                 sp.actionStatus = "has failed";
             }
         }
