@@ -104,7 +104,6 @@ public class InventoryManager : MonoBehaviour
                             // 获取鼠标位置
                             Vector3 mousePosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
                             mousePosition.z = 0f;
-        
                             Vector3 direction = (mousePosition - player.transform.position).normalized;  // 计算子弹方向
                             player.GetComponentInChildren<WeaponCtrl>().Attack(direction);
                             instance.bag.ReduceItemCount(items[i], 1); // 减少一个子弹
