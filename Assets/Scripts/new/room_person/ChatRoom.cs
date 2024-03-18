@@ -279,7 +279,7 @@ public class ChatRoom : MonoBehaviour
         {
             delayed_request();
             members.Add(other_speaker.name, other_speaker);
-            other_speaker.location = location; other_speaker.inRoom = true;
+            other_speaker.npcState.position = location; other_speaker.inRoom = true;
             UnityEngine.Debug.Log($"{this.location}增加一个成员：{other_speaker.name}");
             other_speaker.room = this;
         }
@@ -293,7 +293,7 @@ public class ChatRoom : MonoBehaviour
         {
             delayed_request();
             members.Remove(other_speaker.name);
-            other_speaker.location = ""; other_speaker.tx.text = ""; other_speaker.inRoom = false;
+            other_speaker.npcState.position = ""; other_speaker.tx.text = ""; other_speaker.inRoom = false;
             UnityEngine.Debug.Log($"{this.location}减少一个成员：{other_speaker.name}");
             other_speaker.allowActDirectly = true;
             if (other_speaker.room == this) other_speaker.room = null;

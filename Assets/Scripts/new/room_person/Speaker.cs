@@ -1,5 +1,6 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
+using Unity.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -8,42 +9,32 @@ public class Speaker : MonoBehaviour
     public bool isPlayer = false;
     public string name = "";
     public Text tx = null;
-    [DisplayOnly]
-    public string preWords;
-    [DisplayOnly]
-    public string scene;
+    [DisplayOnly] public string preWords;
+    [DisplayOnly] public string scene;
     public GameObject scene_obj;
-    [DisplayOnly]
-    public string location;
-    [DisplayOnly]
-    public string convID;
-    [DisplayOnly]
-    public string currentState = "";
-    [DisplayOnly]
-    public ObservationFormat observation = new ObservationFormat
-    {
+    [DisplayOnly] public string convID;
+    [DisplayOnly] public string currentState = "";
+    [DisplayOnly] public float speakPriority;
+    [DisplayOnly] public float stuckTime = 0f;
 
-        people = new List<string>(),
-        items = new List<string>(),
-        locations = new List<string>(),
+    [DisplayOnly] public NPCStateFormat npcState = new NPCStateFormat
+    {
+        observation = new ObservationFormat
+        {
+            people = new List<string>(),
+            items = new List<string>(),
+            locations = new List<string>(),
+        },
+        backpack = new List<string>(),
+        position = "",
     };
-    [DisplayOnly]
-    public float speakPriority;
-    [DisplayOnly]
-    public float stuckTime = 0f;
-    
 
     //信号变量(状态变量)
-    [DisplayOnly]
-    public bool wanaChat=true;//控制是否可以碰撞生成动态房间
-    [DisplayOnly]
-    public bool allowActDirectly=true;//控制是否接收action方面传来的动作
-    [DisplayOnly]
-    public bool inRoom;
-    [DisplayOnly]
-    public ChatRoom room = null;
-    [DisplayOnly]
-    public bool onSpeaking;
+    [DisplayOnly] public bool wanaChat=true;//控制是否可以碰撞生成动态房间
+    [DisplayOnly] public bool allowActDirectly=true;//控制是否接收action方面传来的动作
+    [DisplayOnly] public bool inRoom;
+    [DisplayOnly] public ChatRoom room = null;
+    [DisplayOnly] public bool onSpeaking;
     public Action_SpeakController action_SpeakController;
 
 
@@ -109,7 +100,7 @@ public class Speaker : MonoBehaviour
     }
     private void Update()
     {
-        this.convID = this.location; //temp
+        this.convID = this.npcState.position; //temp
         if (action == "" || action == null) actionStatus = "nothing to do";
         if ((pre_action != action) || (pre_object != actionObject) || (pre_args != actionArgs)) flag_GetAction = true;//手工修改时
         else flag_GetAction = false;
