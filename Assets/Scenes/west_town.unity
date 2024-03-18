@@ -5753,6 +5753,10 @@ PrefabInstance:
       propertyPath: isPlayer
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8280388510429542721, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: inventoryManager
+      value: 
+      objectReference: {fileID: 1895598867}
     - target: {fileID: 8280388510429542726, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: m_Mass
       value: 1000
@@ -50697,6 +50701,11 @@ MonoBehaviour:
 Transform:
   m_CorrespondingSourceObject: {fileID: 5024267654758530813, guid: ce67c1d1cbf10b640b2b492d94de397e, type: 3}
   m_PrefabInstance: {fileID: 859220535}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &835482030 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8280388510429542720, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+  m_PrefabInstance: {fileID: 92009519}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &837819834
 GameObject:
@@ -283455,7 +283464,7 @@ MonoBehaviour:
   emptySlot: {fileID: 8769497772875372071, guid: 886dc1f85008f4fadbdbe210a028619b, type: 3}
   itemInformation: {fileID: 0}
   slots: []
-  player: {fileID: 0}
+  player: {fileID: 835482030}
 --- !u!4 &1899245543 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 253909303450405427, guid: 4cbe1f0b8332d41aa89dfd806e8c7819, type: 3}
