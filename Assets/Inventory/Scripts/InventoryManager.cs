@@ -68,39 +68,6 @@ public class InventoryManager : MonoBehaviour
         }
     }
 
-    void Update()
-    {
-        // 监听鼠标左键点击事件
-        if (Input.GetMouseButtonDown(0) && !EventSystem.current.IsPointerOverGameObject() &&
-            instance.bag.GetItems().Count > 0)
-        {
-            // 使用第一个物品
-            UseItem(instance.bag.GetItemById(0));
-            RefreshItem();
-            Debug.Log("click");
-        }
-        // 监听键盘G键，用于丢弃物品
-        if (Input.GetKeyDown(KeyCode.G))
-        {
-            // 丢弃第一个物品
-            Item item = instance.bag.GetItemById(0);
-            Debug.Log("Drop item " + item.itemName);
-            (Vector3 playerPosition, Quaternion playerRotation) = GetPlayerTransform();
-            Debug.Log("playerPosition " + playerPosition);
-            Debug.Log("playerRotation " + playerRotation);
-
-            // 物品成功生成后减少背包内的数量
-            instance.bag.ReduceItemCount(item, 1);
-            instance.bag.SpawnItemOnGround(item, 1, playerPosition, playerRotation);
-
-            // todo 确保物品生成后有一个无法被立即拾取的时间窗口
-
-            // 更新物品槽信息
-            RefreshItem();
-        }
-    }
-    
-
     
     // 这个方法返回玩家的位置和旋转
     private static (Vector3 position, Quaternion rotation) GetPlayerTransform()
@@ -151,6 +118,27 @@ public class InventoryManager : MonoBehaviour
                 case Item.ItemType.Material:
                     break;
             }
+            RefreshItem();
         }
+    }
+    
+    // 丢弃物品
+    public void DropItem()
+    {
+        // 丢弃第一个物品
+        Item item = instance.bag.GetItemById(0);
+        Debug.Log("Drop item " + item.itemName);
+        (Vector3 playerPosition, Quaternion playerRotation) = GetPlayerTransform();
+        Debug.Log("playerPosition " + playerPosition);
+        Debug.Log("playerRotation " + playerRotation);
+
+        // 物品成功生成后减少背包内的数量
+        instance.bag.ReduceItemCount(item, 1);
+        instance.bag.SpawnItemOnGround(item, 1, playerPosition, playerRotation);
+
+        // todo 确保物品生成后有一个无法被立即拾取的时间窗口
+
+        // 更新物品槽信息
+        RefreshItem();
     }
 }
