@@ -17,5 +17,5 @@ MonoBehaviour:
   - {fileID: 11400000, guid: a4746d3451b7b4f0fa7fcabc4e414140, type: 2}
   - {fileID: 0}
   - {fileID: 0}
-  counts: 2d000000020000000000000000000000
+  counts: 01000000020000000000000000000000
   itemPrefab: {fileID: 2830161094422450850, guid: 38c4dc37184bf40b3a0b50fce95b645a, type: 3}

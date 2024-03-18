@@ -54,7 +54,7 @@ public class PlayerTextInput : MonoBehaviour
                 Invoke("hide_dialog_frame", 1f); // 设定时间后隐藏对话框
                 string sceneName = GetSceneName();
                 CloseDialog();
-                godsHand.Talk2Npc(playerSpeaker.gameObject.transform.parent.name, targetName, sceneName, inputField.text, playerSpeaker.npcState.observation.items, playerSpeaker.currentState);
+                godsHand.Talk2Npc(playerSpeaker.gameObject.transform.parent.name, targetName, sceneName, inputField.text, playerSpeaker.npcState.backpack, playerSpeaker.currentState);
             }
             else if (mode == ModeType.ConversationMode)
             {

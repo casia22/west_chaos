@@ -19,7 +19,7 @@ public class TalkModule : MonoBehaviour
             // 找到最近的NPC
             GameObject currentClosestNpc =
                 nearbyNpcs.OrderBy(npc => (npc.transform.position - transform.position).sqrMagnitude).First();
-            Debug.Log(currentClosestNpc.name);
+            // Debug.Log(currentClosestNpc.name);
 
             // 如果最近的NPC发生了变化，就把上一个NPC的E键按钮隐藏
             if (currentClosestNpc != closestNpc)

@@ -59,8 +59,9 @@ public class Observer : MonoBehaviour
         {
             // item的名字+'*'+item.count的字符串
             // c#整数变字符串:
-            string item_info=items[i].name+"*"+couts[i].ToString();
-            itemInBag.Add(item_info);
+            if (items[i] is null) continue;
+            string itemInfo = items[i].name + "*"+couts[i].ToString();
+            itemInBag.Add(itemInfo);
         }
         speaker.npcState.backpack = itemInBag;
     }
