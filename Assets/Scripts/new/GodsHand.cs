@@ -482,7 +482,14 @@ public class GodsHand : MonoBehaviour
     public void Talk2Npc(string playerName, string npcName, string scenarioName, string speechContent,
         List<string> itemsVisible, string state)
     {
-        scene.Talk2Npc(npcName, scenarioName, new NPCStateFormat(), playerName, speechContent, itemsVisible, state);
+        foreach (Speaker sp in speakers)
+        {
+            if (sp.name == npcName)
+            {
+                scene.Talk2Npc(npcName, scenarioName, sp.npcState, playerName, speechContent, itemsVisible, state);
+                break;
+            }
+        }
     }
 
     void genAction_WakeUp_Done()
