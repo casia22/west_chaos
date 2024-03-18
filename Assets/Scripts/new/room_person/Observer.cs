@@ -19,7 +19,14 @@ public class Observer : MonoBehaviour
     [Tooltip("The inventory of the bag.")]
     public Inventory bag;
     
+    
+    // 按照tag对观察列表进行分类
+    // 将观察列表分为人物、物品、位置三个部分
+    [DisplayOnly] public List<string> personInSight = new List<string>();
+    [DisplayOnly] public List<string> itemInSight = new List<string>();
     [DisplayOnly] public List<string> itemInBag = new List<string>();
+    [DisplayOnly] public List<string> objectInSight = new List<string>();
+    [DisplayOnly] public List<string> locationInSight = new List<string>();
     
     private void Start()
     {   // 获取本NPC的名字
@@ -90,18 +97,18 @@ public class Observer : MonoBehaviour
     {
         // 根据射线观察周围的物体，获得观察列表(包含自身tag)
         List<string> targetsInSight = new List<string>(coneVision.targetsInSight);
-        // 按照tag对观察列表进行分类
-        // 将观察列表分为人物、物品、位置三个部分
-        List<string> personInSight = new List<string>();
-        List<string> itemInSight = new List<string>();
+        //清空躲类观察列表
+        personInSight.Clear();
+        itemInSight.Clear();
+        objectInSight.Clear();
+        locationInSight.Clear();
         
-        List<string> objectInSight = new List<string>();
-        List<string> locationInSight = new List<string>();
         // 遍历观察列表
         foreach (string targetName in targetsInSight)
         {
             // 根据tag分类
-            if (agentTags.Contains(targetName.Split(':')[0])) personInSight.Add(targetName.Split(':')[1]);
+            if (agentTags.Contains(targetName.Split(':')[0]) && speaker.name != targetName.Split(':')[1])
+                personInSight.Add(targetName.Split(':')[1]);
             else if (itemTags.Contains(targetName.Split(':')[0])) objectInSight.Add(targetName);
             else if (itemTags.Contains(targetName.Split(':')[0])) itemInSight.Add(targetName);
             else if (locationTags.Contains(targetName.Split(':')[0])) locationInSight.Add(targetName.Split(':')[1]);
@@ -112,10 +119,10 @@ public class Observer : MonoBehaviour
         objectInSight = new List<string>(new HashSet<string>(objectInSight));
         locationInSight = new List<string>(new HashSet<string>(locationInSight));
         //如果personInSight仅仅长度为1，那么清空
-        if (personInSight.Count == 1)
-        {
-            personInSight.Clear();
-        }
+        // if (personInSight.Count == 1)
+        // {
+        //     personInSight.Clear();
+        // }
         
         // 更新观察列表
         speaker.npcState.observation.people = personInSight;
