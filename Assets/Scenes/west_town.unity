@@ -5441,6 +5441,38 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3135058111018706982, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3135058111018706982, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3135058111018706982, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3135058111018706982, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2063245524}
+    - target: {fileID: 3135058111018706982, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3135058111018706982, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: on_button_click
+      objectReference: {fileID: 0}
+    - target: {fileID: 3135058111018706982, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: PlayerTextInput, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3135058111018706982, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: PlayerSpeachInput, Assembly-CSharp
+      objectReference: {fileID: 0}
     - target: {fileID: 3249353439415059963, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -5749,6 +5781,10 @@ PrefabInstance:
       propertyPath: bag
       value: 
       objectReference: {fileID: 11400000, guid: 975c026f3a29a472cb449ed3c475d13c, type: 2}
+    - target: {fileID: 8280388510429542721, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+      propertyPath: plk
+      value: 
+      objectReference: {fileID: 1488848538}
     - target: {fileID: 8280388510429542721, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: isPlayer
       value: 1
@@ -290451,6 +290487,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 27477902108633046, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
   m_PrefabInstance: {fileID: 92009519}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2063245524 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4470528206535073245, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
+  m_PrefabInstance: {fileID: 92009519}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2063245522}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fb2f4079da5e43ae82c07667f05267f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &2065339378
 PrefabInstance:
   m_ObjectHideFlags: 0
