@@ -37,7 +37,6 @@ public class PlayerControl : MonoBehaviour
         // 处理角色静止动画
         else
         {
-            anim.SetBool("isMoving", false);
             if (lookDirection.x > 0) anim.SetInteger("moveType", 4);
             if (lookDirection.x < -0.001f) anim.SetInteger("moveType", 3);
             if (lookDirection.y > 0.001f) anim.SetInteger("moveType", 2);
