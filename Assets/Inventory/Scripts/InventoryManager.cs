@@ -128,12 +128,12 @@ public class InventoryManager : MonoBehaviour
         Item item = instance.bag.GetItemById(0);
         Debug.Log("Drop item " + item.itemName);
         (Vector3 playerPosition, Quaternion playerRotation) = GetPlayerTransform();
-        Debug.Log("playerPosition " + playerPosition);
-        Debug.Log("playerRotation " + playerRotation);
 
         // 物品成功生成后减少背包内的数量
         instance.bag.ReduceItemCount(item, 1);
-        instance.bag.SpawnItemOnGround(item, 1, playerPosition, playerRotation);
+        
+        // 在玩家位置生成物品
+        instance.bag.SpawnItemOnGround(item, 1, playerPosition, playerRotation, instance.player.GetComponent<PlayerControl>().lookDirection);
 
         // todo 确保物品生成后有一个无法被立即拾取的时间窗口
 

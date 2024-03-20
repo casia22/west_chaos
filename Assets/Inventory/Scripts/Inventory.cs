@@ -123,38 +123,32 @@ public class Inventory : ScriptableObject
     }
     
     // 在地上生成物品的方法
-    public void SpawnItemOnGround(Item item, int count, Vector3 playerPosition, Quaternion playerRotation)
+    public void SpawnItemOnGround(Item item, int count, Vector3 position, Quaternion rotation, Vector2 direction)
     {
         if (item != null && count > 0)
         {
-            // 获取水平和垂直输入值（WASD或箭头键）
-            float horizontalInput = Input.GetAxisRaw("Horizontal");
-            float verticalInput = Input.GetAxisRaw("Vertical");
-            Vector2 playerDirection = new Vector2(horizontalInput, verticalInput).normalized;
-            Debug.Log("playerDirection " + playerDirection);
-            Vector2 forceDirection = playerDirection * 5f; // 根据玩家方向计算力的方向和大小
+            Vector2 forceDirection = direction * 5f; // 根据玩家方向计算力的方向和大小
             
-            // 生成物品的实例
-            // playerPosition + Vector3.right * 2 + Vector3.up * 2
-            GameObject itemObject = Instantiate(itemPrefab, playerPosition + Vector3.right * horizontalInput * 2 + Vector3.up * verticalInput, playerRotation);
+            // 根据direction和position生成物品实例
+            GameObject itemObject = Instantiate(itemPrefab, position + Vector3.right * direction.x + Vector3.up * direction.y, rotation);
             itemObject.GetComponent<ItemOnWorld>().SetupItem(item);
             
             Rigidbody2D rb = itemObject.GetComponent<Rigidbody2D>();
             rb.AddForce(forceDirection, ForceMode2D.Impulse); // 使用冲力模式应用力
-            float angle = Mathf.Atan2(playerDirection.y, playerDirection.x) * Mathf.Rad2Deg;
+            float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
             rb.rotation = angle - 90f;
 
         }
     }
     
     // 丢弃物品
-    public void DropItem(Item item, int count, Vector3 spawnPosition, Quaternion spawnRotation)
+    public void DropItem(Item item, int count, Vector3 spawnPosition, Quaternion spawnRotation, Vector2 spawnDirection)
     {
         // 确保传入的物品和数量有效
         if (item != null && count > 0)
         {
             // 生成物品的实例
-            SpawnItemOnGround(item, count, spawnPosition, spawnRotation);
+            SpawnItemOnGround(item, count, spawnPosition, spawnRotation, spawnDirection);
             // 减少物品数量
             ReduceItemCount(item, count);
         }
