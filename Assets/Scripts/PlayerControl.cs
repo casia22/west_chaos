@@ -14,10 +14,20 @@ public class PlayerControl : MonoBehaviour
     public InventoryManager inventoryManager;
     public PlayerKey plk;
     public Animator anim;
-    [DisplayOnly]public Vector2 lookDirection = new Vector2(0, 0);
-    
+    [DisplayOnly] public Vector2 lookDirection = new Vector2(0, 0);
+
     private void MovePlayer()
     {
+        // 按住Shift键加速
+        if (Input.GetKey(KeyCode.LeftShift))
+        {
+            speed = 10f;
+        }
+        else
+        {
+            speed = 5f;
+        }
+
         // 处理角色位置变化
         Vector2 position = transform.position;
         Vector2 moveValue = new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical"));
@@ -43,7 +53,7 @@ public class PlayerControl : MonoBehaviour
             if (lookDirection.y < 0) anim.SetInteger("moveType", 1);
         }
     }
-    
+
 
     private void Start()
     {
