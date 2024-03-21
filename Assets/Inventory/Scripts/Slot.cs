@@ -14,10 +14,10 @@ public class Slot : MonoBehaviour
 
     public void ItemOnClicked()
     {
-        if (slotItem)
-        {
-            InventoryManager.UpdateItemInfo(slotItem.itemInfo);
-        }
+        // if (slotItem)
+        // {
+        //     InventoryManager.UpdateItemInfo(slotItem.itemInfo);
+        // }
     }
 
     public void highlightSlot(bool highlight)
