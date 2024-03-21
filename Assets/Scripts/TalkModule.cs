@@ -90,6 +90,7 @@ public class TalkModule : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Escape))
         {
             playerKey.isPaused = false;
+            playerKey.showInventory = true;
             talkUI.SetActive(false);
         }
     }
