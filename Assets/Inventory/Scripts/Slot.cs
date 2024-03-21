@@ -39,7 +39,7 @@ public class Slot : MonoBehaviour
             itemInSlot.SetActive(false);
             return;
         }
-
+        itemInSlot.SetActive(true);
         slotItem = item;
         slotImage.sprite = item.itemImage;
         slotImage.SetNativeSize();
