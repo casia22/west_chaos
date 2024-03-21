@@ -7,7 +7,7 @@ using UnityEngine.UI;
 
 public class PlayerTextInput : MonoBehaviour
 {
-    public GameObject showObject; // 显示对象
+    public GameObject showObject; // 玩家游戏对话框对象
     public Text textObject; // 显示文本对象
     public InputField inputField; // 玩家输入文本框
     public Speaker playerSpeaker; // 玩家发言者
@@ -54,7 +54,7 @@ public class PlayerTextInput : MonoBehaviour
                 Invoke("hide_dialog_frame", 1f); // 设定时间后隐藏对话框
                 string sceneName = GetSceneName();
                 godsHand.Talk2Npc(playerSpeaker.gameObject.transform.parent.name, targetName, sceneName, inputField.text, playerSpeaker.npcState.backpack, playerSpeaker.currentState);
-                CloseDialog();
+                CloseInput();
             }
             else if (mode == ModeType.ConversationMode)
             {
@@ -70,10 +70,11 @@ public class PlayerTextInput : MonoBehaviour
         }
     }
     
-    public void CloseDialog()
+    public void CloseInput()
     {
         inputField.text = ""; // 发送消息后清空输入框
         gameObject.SetActive(false);
+        playerKey.showInventory = true;
         playerKey.isPaused = false;
     }
 
