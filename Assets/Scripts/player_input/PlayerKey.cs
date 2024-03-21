@@ -14,14 +14,14 @@ public class PlayerKey : MonoBehaviour
 
     void Update()
     {
-        if (showInventory)
-        {
-            inventoryUI.SetActive(true);
-        }
-        else
-        {
-            inventoryUI.SetActive(false);
-        }
+        // if (showInventory)
+        // {
+        //     inventoryUI.SetActive(true);
+        // }
+        // else
+        // {
+        //     inventoryUI.SetActive(false);
+        // }
         // // 如果E键被按下且当前未在计时（即未按下E键）
         // if (Input.GetKeyDown(KeyCode.E))
         // {
