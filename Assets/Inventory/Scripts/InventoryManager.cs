@@ -103,8 +103,9 @@ public class InventoryManager : MonoBehaviour
                 case Item.ItemType.Material:
                     break;
             }
-            RefreshItem();
         }
+        RefreshItem();
+
     }
     
     // 丢弃物品
