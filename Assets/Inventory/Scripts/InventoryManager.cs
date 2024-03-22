@@ -9,13 +9,12 @@ using UnityEngine.UI;
 public class InventoryManager : MonoBehaviour
 {
     public Inventory bag;
-    public GameObject slotGrid;
     public GameObject emptySlot;
     public Text itemInformation;
     public List<GameObject> slots = new List<GameObject>();
     public GameObject player;
 
-    
+
     // OnEnable方法在对象变为可用或激活状态时调用。
     private void OnEnable()
     {
@@ -27,34 +26,38 @@ public class InventoryManager : MonoBehaviour
     {
         itemInformation.text = itemDescription;
     }
-    
+
     public void RefreshItem()
     {
         // 先删除所有现有的物品槽。
-        for (int i = 0; i < slotGrid.transform.childCount; i++)
+        while (transform.childCount > 0)
         {
-            if (slotGrid.transform.childCount == 0)
-                break;
-            Destroy(slotGrid.transform.GetChild(i).gameObject);
-            slots.Clear();
+            DestroyImmediate(transform.GetChild(0).gameObject);
         }
+
+        Debug.Log("Destroyed all slots.");
+
+        // 清除slots列表中所有的引用。
+        slots.Clear();
 
         List<Item> items = bag.GetItems();
         List<int> counts = bag.GetCounts();
         // 遍历背包中的每个物品，并为每个物品创建新的物品槽。
         for (int i = 0; i < items.Count; i++)
         {
-            slots.Add(Instantiate(emptySlot, slotGrid.transform));
-            slots[i].GetComponent<Slot>().slotID = i;
-            slots[i].GetComponent<Slot>().SetupSlot(items[i], counts[i]);
+            GameObject newSlot = Instantiate(emptySlot, transform);
+            newSlot.GetComponent<Slot>().slotID = i;
+            newSlot.GetComponent<Slot>().SetupSlot(items[i], counts[i]);
+            slots.Add(newSlot);
+
             if (i == 0)
             {
-                slots[i].GetComponent<Slot>().highlightSlot(true);
+                newSlot.GetComponent<Slot>().highlightSlot(true);
             }
         }
     }
 
-    
+
     // 这个方法返回玩家的位置和旋转
     private (Vector3 position, Quaternion rotation) GetPlayerTransform()
     {
@@ -68,7 +71,7 @@ public class InventoryManager : MonoBehaviour
             return (Vector3.zero, Quaternion.identity);
         }
     }
-    
+
     // 使用物品
     public void UseItem(Item item)
     {
@@ -83,20 +86,22 @@ public class InventoryManager : MonoBehaviour
                     break;
                 case Item.ItemType.Weapon:
                     List<Item> items = bag.GetItems();
-                    for (int i = 0; i < items.Count; i++)  // 检查是否存在名为bullet的物品在物品中，并减少子弹数量
+                    for (int i = 0; i < items.Count; i++) // 检查是否存在名为bullet的物品在物品中，并减少子弹数量
                     {
-                        if (items[i] is not null && items[i].itemName.Equals("bullet", StringComparison.OrdinalIgnoreCase))
+                        if (items[i] is not null &&
+                            items[i].itemName.Equals("bullet", StringComparison.OrdinalIgnoreCase))
                         {
                             // 获取鼠标位置
                             Vector3 mousePosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
                             mousePosition.z = 0f;
-                            Vector3 direction = (mousePosition - player.transform.position).normalized;  // 计算子弹方向
+                            Vector3 direction = (mousePosition - player.transform.position).normalized; // 计算子弹方向
                             player.GetComponentInChildren<WeaponCtrl>().Attack(direction);
                             bag.ReduceItemCount(items[i], 1); // 减少一个子弹
                             Debug.Log("Used one bullet");
                             break; // 假设只需要使用一个子弹，找到并减少数量后即退出循环
                         }
                     }
+
                     Debug.Log("No bullet");
                     player.GetComponentInChildren<WeaponCtrl>().WeaponStuck();
                     break;
@@ -104,10 +109,10 @@ public class InventoryManager : MonoBehaviour
                     break;
             }
         }
-        RefreshItem();
 
+        RefreshItem();
     }
-    
+
     // 丢弃物品
     public void DropItem()
     {
@@ -118,9 +123,10 @@ public class InventoryManager : MonoBehaviour
 
         // 物品成功生成后减少背包内的数量
         bag.ReduceItemCount(item, 1);
-        
+
         // 在玩家位置生成物品
-        bag.SpawnItemOnGround(item, 1, playerPosition, playerRotation, player.GetComponent<PlayerControl>().lookDirection);
+        bag.SpawnItemOnGround(item, 1, playerPosition, playerRotation,
+            player.GetComponent<PlayerControl>().lookDirection);
 
         // todo 确保物品生成后有一个无法被立即拾取的时间窗口
 
