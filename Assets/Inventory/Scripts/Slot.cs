@@ -14,17 +14,18 @@ public class Slot : MonoBehaviour
 
     public void ItemOnClicked()
     {
-        if (slotItem)
-        {
-            InventoryManager.UpdateItemInfo(slotItem.itemInfo);
-        }
+        // if (slotItem)
+        // {
+        //     InventoryManager.UpdateItemInfo(slotItem.itemInfo);
+        // }
     }
 
     public void highlightSlot(bool highlight)
     {
         if (highlight)
         {
-            GetComponent<Image>().color = Color.yellow;
+            // 使用颜色FF6300给图片设置颜色, 透明度为0.5
+            GetComponent<Image>().color = new Color(1, 0.39f, 0, 1);
         }
         else
         {
@@ -39,7 +40,7 @@ public class Slot : MonoBehaviour
             itemInSlot.SetActive(false);
             return;
         }
-
+        itemInSlot.SetActive(true);
         slotItem = item;
         slotImage.sprite = item.itemImage;
         slotImage.SetNativeSize();

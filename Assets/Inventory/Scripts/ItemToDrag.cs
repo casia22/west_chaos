@@ -31,7 +31,7 @@ public class ItemToDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDr
         GameObject targetObject = eventData.pointerCurrentRaycast.gameObject;
         if (targetObject != null)
         {
-            if (targetObject.name == "ItemImage") // swap items
+            if (targetObject.name == "ItemImage" || targetObject.name == "ItemCount") // swap items
 
             {
                 transform.SetParent(targetObject.transform.parent.parent); // Slot

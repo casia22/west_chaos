@@ -6,6 +6,7 @@ public class ItemOnWorld : MonoBehaviour
 {
     public Item thisItem;
     public SpriteRenderer spriteRenderer;
+    public InventoryManager inventoryManager;
     
     private void OnTriggerEnter2D(Collider2D other)
     {
@@ -21,7 +22,7 @@ public class ItemOnWorld : MonoBehaviour
                 if (bag != null)
                 {
                     bag.AddItem(thisItem);
-                    InventoryManager.RefreshItem();
+                    inventoryManager.RefreshItem();
                     Destroy(gameObject);
                     // if (thisItem.itemType == Item.ItemType.Consumable)
                     // {

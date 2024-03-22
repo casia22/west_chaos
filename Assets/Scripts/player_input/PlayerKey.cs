@@ -9,9 +9,19 @@ public class PlayerKey : MonoBehaviour
     private bool isPressing = false; // 是否正在按下E键
     private float timePressedStart = 0; // 开始按下E键的时间
     public float longPressDuration = 1.0f; // 定义长按的时间阈值，可以根据需要调整
+    public bool showInventory = true;
+    public GameObject inventoryUI;
 
     void Update()
     {
+        // if (showInventory)
+        // {
+        //     inventoryUI.SetActive(true);
+        // }
+        // else
+        // {
+        //     inventoryUI.SetActive(false);
+        // }
         // // 如果E键被按下且当前未在计时（即未按下E键）
         // if (Input.GetKeyDown(KeyCode.E))
         // {

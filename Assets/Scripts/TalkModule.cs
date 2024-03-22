@@ -79,6 +79,7 @@ public class TalkModule : MonoBehaviour
         if (closestNpc is not null && Input.GetKeyDown(KeyCode.E) && !playerKey.isPaused)
         {
             playerKey.isPaused = true;
+            playerKey.showInventory = false; // 禁用背包
             PlayerTextInput playerTextInput = talkUI.GetComponent<PlayerTextInput>();
             playerTextInput.SetTargetName(closestNpc.name);
             playerTextInput.SetMode(PlayerTextInput.ModeType.TalkMode);
@@ -89,6 +90,7 @@ public class TalkModule : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Escape))
         {
             playerKey.isPaused = false;
+            playerKey.showInventory = true;
             talkUI.SetActive(false);
         }
     }
