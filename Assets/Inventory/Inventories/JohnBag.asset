@@ -15,6 +15,8 @@ MonoBehaviour:
   items:
   - {fileID: 11400000, guid: 7315b0df150b44151bb5e55b73ac9249, type: 2}
   - {fileID: 11400000, guid: a4746d3451b7b4f0fa7fcabc4e414140, type: 2}
+  - {fileID: 11400000, guid: dd0aff39c83cc4ead93a963a23789e60, type: 2}
+  - {fileID: 11400000, guid: 5fe1408fcd0b843a686effbc08462f35, type: 2}
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
@@ -22,7 +24,5 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  counts: 0100000002000000000000000000000000000000000000000000000000000000000000000000000000000000
+  counts: 5a00000052000000560000004600000000000000000000000000000000000000000000000000000000000000
   itemPrefab: {fileID: 2830161094422450850, guid: 38c4dc37184bf40b3a0b50fce95b645a, type: 3}
