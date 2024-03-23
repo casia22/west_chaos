@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.37311947, g: 0.38074014, b: 0.3587274, a: 1}
+  m_IndirectSpecularColor: {r: 0.37311953, g: 0.38074014, b: 0.3587274, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -44430,7 +44430,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8280388510429542720, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: m_Name
-      value: "\u8B66\u957FWoody"
+      value: Sheriff Woody
       objectReference: {fileID: 0}
     - target: {fileID: 8280388510429542720, guid: a369743f25e87fb45a72d8dff273c145, type: 3}
       propertyPath: m_IsActive
@@ -65520,8 +65520,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 466dfb3683dce43a7b8d93de9cca209a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  defaultCursorTexture: {fileID: 2800000, guid: af03cff7bba7e4aa2b1078285d074d3a, type: 3}
-  clickCursorTexture: {fileID: 2800000, guid: 0e0827f17aa244f289b9f951e5c1ded1, type: 3}
+  defaultCursorTexture: {fileID: 0}
+  clickCursorTexture: {fileID: 0}
   hotSpot: {x: 0, y: 0}
 --- !u!4 &1313314818 stripped
 Transform:
@@ -268734,7 +268734,7 @@ MonoBehaviour:
   isPaused: 0
   longPressDuration: 0.23
   showInventory: 1
-  inventoryUI: {fileID: 652910672}
+  inventoryUI: {fileID: 0}
 --- !u!114 &1488848539
 MonoBehaviour:
   m_ObjectHideFlags: 0

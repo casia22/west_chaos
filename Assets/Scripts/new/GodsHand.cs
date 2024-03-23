@@ -242,13 +242,13 @@ public class DialogScene
             {
                 Debug.LogFormat("get contents: {0}", receivedData);
                 // 解析收到的包
-                if (receivedData.Contains("{\"name\": \"inited\"")) // 初始化成功
+                if (receivedData.Contains("\"name\": \"inited\"")) // 初始化成功
                 {
                     Debug.Log("Successful initialization.");
                     num_initialized += 1;
                     Debug.Log($"Successful initialization. {num_initialized}");
                 }
-                else if (receivedData.Contains("{\"name\": \"conversation\"")) // 收到对话
+                else if (receivedData.Contains("\"name\": \"conversation\"")) // 收到对话
                 {
                     Debug.Log("Get Conversation.");
                     if (receivedData.Contains("one_line"))
@@ -266,7 +266,7 @@ public class DialogScene
 
                     flag_ConvReceived = true;
                 }
-                else if (receivedData.Contains("{\"name\": \"action\"")) // 收到动作
+                else if (receivedData.Contains("\"name\": \"action\"")) // 收到动作
                 {
                     Debug.Log("Get Action.");
                     FullActionFormat json_data = JsonUtility.FromJson<FullActionFormat>(receivedData);
@@ -274,7 +274,7 @@ public class DialogScene
                     receivedActions.Add(json_data);
                     flag_ActReceived = true;
                 }
-                else if (receivedData.Contains("{\"name\": \"talk_result\"")) // 收到对话结果
+                else if (receivedData.Contains("\"name\": \"talk_result\"")) // 收到对话结果
                 {
                     Debug.Log("Get Talk Result.");
                     TalkResultFormat jsonData = JsonUtility.FromJson<TalkResultFormat>(receivedData);
@@ -496,7 +496,7 @@ public class GodsHand : MonoBehaviour
     {
         foreach (Speaker sp in speakers)
         {
-            if (sp.needWakeUp)
+            if (sp.needWakeUp && !sp.isPlayer)
             {
                 scene.WakeNpcUp(npc_name:sp.name, scenario_name:sp.scene, npc_state:sp.npcState);
                 sp.needWakeUp = false;
