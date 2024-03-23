@@ -9,9 +9,12 @@ public class Speaker : MonoBehaviour
     public bool isPlayer = false;
     public string name = "";
     public Text tx = null;
+    public Action_SpeakController action_SpeakController;
+    [Tooltip("[optional] The sound of speaking.")]
+    public AudioSource bubbleSound; // 气泡声音的AudioSource组件引用
     [DisplayOnly] public string preWords;
     [DisplayOnly] public string scene;
-    public GameObject scene_obj;
+    [DisplayOnly] public GameObject scene_obj;
     [DisplayOnly] public string convID;
     [DisplayOnly] public string currentState = "";
     [DisplayOnly] public float speakPriority;
@@ -35,26 +38,18 @@ public class Speaker : MonoBehaviour
     [DisplayOnly] public bool inRoom;
     [DisplayOnly] public ChatRoom room = null;
     [DisplayOnly] public bool onSpeaking;
-    public Action_SpeakController action_SpeakController;
-
-
+    
     //动作
-    [DisplayOnly]
-    public bool needWakeUp = true;
-    [DisplayOnly]
-    public bool flag_GetAction = false;
+    [DisplayOnly] public bool needWakeUp = true;
+    [DisplayOnly] public bool flag_GetAction = false;
     //[DisplayOnly]
     public string action="";
     //[DisplayOnly]
     public string actionObject;//作用的目标(单一)
-    [DisplayOnly]
-    public List<string> actionArgs;//动作的参数
-    [DisplayOnly]
-    public string actionStatus;//动作完成状态: nothing to do, acting, fail, done
-    [DisplayOnly]
-    public string actionFeedback;//动作完成反馈(原因)
-    public AudioSource bubbleSound; // 气泡声音的AudioSource组件引用
-
+    [DisplayOnly] public List<string> actionArgs;//动作的参数
+    [DisplayOnly] public string actionStatus;//动作完成状态: nothing to do, acting, fail, done
+    [DisplayOnly] public string actionFeedback;//动作完成反馈(原因)
+    
     private bool pre_wanaChat;
     private string pre_action;
     private string pre_object;

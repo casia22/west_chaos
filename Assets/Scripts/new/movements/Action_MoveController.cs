@@ -65,7 +65,7 @@ public class Action_MoveController : MonoBehaviour
         {
             speaker.wanaChat = true;//希望在房间哪里停下来就触发对话
         }
-        if (seekctrl.stuckTime > 100f)//留给动作控制
+        if (seekctrl.stuckTime >= seekctrl.maxToleranceTime)//留给动作控制
         {
             if(timeoutWakeUpEnable) speaker.needWakeUp = true;//大于500就触发对话
             seekctrl.stuckTime = 0f;
