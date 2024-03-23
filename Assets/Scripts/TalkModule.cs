@@ -81,7 +81,7 @@ public class TalkModule : MonoBehaviour
             playerKey.isPaused = true;
             playerKey.showInventory = false; // 禁用背包
             PlayerTextInput playerTextInput = talkUI.GetComponent<PlayerTextInput>();
-            playerTextInput.SetTargetName(closestNpc.name);
+            playerTextInput.SetTarget(closestNpc.GetComponentInChildren<Speaker>());
             playerTextInput.SetMode(PlayerTextInput.ModeType.TalkMode);
             talkUI.SetActive(true);
         }

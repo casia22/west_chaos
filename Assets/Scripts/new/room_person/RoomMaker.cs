@@ -14,12 +14,11 @@ public class RoomMaker : MonoBehaviour
     private Vector3 dist;
     private bool roomGenerated;
     private float detectRadius;
-    private GodsHand godsHand;
+    public GodsHand godsHand;
     int room_has_made;
     // Start is called before the first frame update
     void Start()
     {
-        godsHand = FindObjectOfType<GodsHand>();
         if (detectColider2D is CircleCollider2D)
         {
             CircleCollider2D detectColider = detectColider2D as CircleCollider2D;

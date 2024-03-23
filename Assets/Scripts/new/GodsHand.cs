@@ -469,14 +469,14 @@ public class GodsHand : MonoBehaviour
 
     void genConversations()
     {
-        // foreach (ChatRoom room in rooms)
-        // {
-        //     if (room.chatRequest)
-        //     { scene.GenerateConversation(use_stream: useStream, npc: room.members, room.scene, room.location,
-        //             room.topic, starting: room.interruptSpeech);
-        //         room.chatRequest = false;
-        //     }
-        // }
+        foreach (ChatRoom room in rooms)
+        {
+            if (room.chatRequest)
+            { scene.GenerateConversation(use_stream: useStream, npc: room.members, room.scene, room.location,
+                    room.topic, starting: room.interruptSpeech);
+                room.chatRequest = false;
+            }
+        }
     }
 
     public void Talk2Npc(string playerName, string npcName, string scenarioName, string speechContent,
