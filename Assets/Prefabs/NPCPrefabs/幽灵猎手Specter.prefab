@@ -255,6 +255,7 @@ MonoBehaviour:
   speaker: {fileID: 7303855034199049773}
   seekctrl: {fileID: 7303855033291367643}
   timeoutWakeUpEnable: 0
+  sceneLanguagePathFinder: {fileID: 0}
   anchors: []
 --- !u!114 &8691188691610927983
 MonoBehaviour:
@@ -877,7 +878,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 9001926086548263961}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: PlayerSpeachInput, Assembly-CSharp
         m_MethodName: on_button_click
         m_Mode: 1
@@ -1669,6 +1670,7 @@ MonoBehaviour:
   destSetter: {fileID: 0}
   arriveDistanceThreshold: 1
   maxToleranceTime: 50
+  keepUpAfterArrive: 0
   wanaMove: 0
   target: {fileID: 0}
   targetName: 
@@ -1682,6 +1684,9 @@ MonoBehaviour:
   stuck_checking_in_execution: 0
   failure_checking_started: 0
   success_checking_started: 0
+  npc_path_nodes_left: []
+  npc_path_nodes: []
+  isContinueMove: 0
 --- !u!50 &7303855033291367642
 Rigidbody2D:
   serializedVersion: 4
@@ -1719,9 +1724,10 @@ MonoBehaviour:
   isPlayer: 0
   nameTxt: {fileID: 7303855034874970494}
   bag: {fileID: 0}
+  inventoryManager: {fileID: 0}
+  plk: {fileID: 0}
   anim: {fileID: 7303855033986119802}
-  redbox_canOpen: 0
-  sword_canCollect: 0
+  lookDirection: {x: 0, y: 0}
 --- !u!82 &1708368452338267280
 AudioSource:
   m_ObjectHideFlags: 0
@@ -2078,7 +2084,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 7303855034199049771}
-  m_RootOrder: 1
+  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &7303855033535192560
 MonoBehaviour:
@@ -2095,6 +2101,7 @@ MonoBehaviour:
   detectColider2D: {fileID: 7303855033535192563}
   speaker: {fileID: 7303855034199049773}
   radiusIncrement: 0.5
+  godsHand: {fileID: 0}
 --- !u!58 &7303855033535192563
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -2142,7 +2149,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 7303855034199049771}
-  m_RootOrder: 3
+  m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!58 &7303855033669931312
 CircleCollider2D:
@@ -2329,15 +2336,7 @@ MonoBehaviour:
   groundLayerMask:
     serializedVersion: 2
     m_Bits: 8
-  tilemapMain: {fileID: 0}
-  tilemapTexture: {fileID: 0}
-  tilemapBank: {fileID: 0}
-  tilemapBar: {fileID: 0}
-  allTileTagsUnderNpc: []
-  tileTagUnderNpcMain: 
-  tileTagUnderNpcTexture: 
-  tileTagUnderNpcBank: 
-  tileTagUnderNpcBar: 
+  tilemaps: []
 --- !u!82 &5667326847822379661
 AudioSource:
   m_ObjectHideFlags: 0
@@ -2464,7 +2463,6 @@ Transform:
   m_LocalScale: {x: 2, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 9001926086548263960}
   - {fileID: 7303855033535192562}
   - {fileID: 7303855034396263377}
   - {fileID: 7303855033669931314}
@@ -2512,17 +2510,22 @@ MonoBehaviour:
   isPlayer: 0
   name: 
   tx: {fileID: 7303855033449704617}
+  action_SpeakController: {fileID: 0}
+  bubbleSound: {fileID: 0}
   preWords: 
   scene: 
-  location: 
+  scene_obj: {fileID: 0}
   convID: 
   currentState: 
-  observation:
-    people: []
-    items: []
-    locations: []
   speakPriority: 0
   stuckTime: 0
+  npcState:
+    position: 
+    observation:
+      people: []
+      items: []
+      locations: []
+    backpack: []
   wanaChat: 1
   allowActDirectly: 1
   inRoom: 0
@@ -2535,7 +2538,6 @@ MonoBehaviour:
   actionArgs: []
   actionStatus: 
   actionFeedback: 
-  bubbleSound: {fileID: 0}
 --- !u!1 &7303855034304839372
 GameObject:
   m_ObjectHideFlags: 0
@@ -2644,7 +2646,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 7303855034199049771}
-  m_RootOrder: 2
+  m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &5920716918454090661
 MonoBehaviour:
@@ -2668,6 +2670,12 @@ MonoBehaviour:
   locationTags:
   - location
   coneVision: {fileID: 1708368452690457370}
+  bag: {fileID: 0}
+  personInSight: []
+  itemInSight: []
+  itemInBag: []
+  objectInSight: []
+  locationInSight: []
 --- !u!114 &1708368452690457370
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3185,89 +3193,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!1 &9001926086548263967
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 9001926086548263960}
-  - component: {fileID: 9001926086548263963}
-  - component: {fileID: 9001926086548263962}
-  - component: {fileID: 9001926086548263961}
-  m_Layer: 6
-  m_Name: "\u73A9\u5BB6\u5BF9\u8BDD\u7CFB\u7EDF"
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &9001926086548263960
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9001926086548263967}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.023499995, z: 0}
-  m_LocalScale: {x: 0.5, y: 0.5, z: 0}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 7303855034199049771}
-  m_RootOrder: 0
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &9001926086548263963
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9001926086548263967}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f42d486da5ab8114cbae6081093353b2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  speakersCanTalk: []
-  convID: 
-  currentWords: 
---- !u!58 &9001926086548263962
-CircleCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9001926086548263967}
-  m_Enabled: 1
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IsTrigger: 1
-  m_UsedByEffector: 0
-  m_UsedByComposite: 0
-  m_Offset: {x: 0, y: 0}
-  serializedVersion: 2
-  m_Radius: 2.3043814
---- !u!114 &9001926086548263961
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9001926086548263967}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 429d89dc3eac54a47ad51bd55ab414f1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  showObject: {fileID: 7303855034304839372}
-  textObject: {fileID: 7303855033449704617}
-  dropDown: {fileID: 3217259284980332853}
-  inputField: {fileID: 2533297904524267334}
-  playerSpeaker: {fileID: 9001926086548263963}
-  pre_num_speakersCanTalk: 0
 --- !u!1 &9016655249321386965
 GameObject:
   m_ObjectHideFlags: 0
