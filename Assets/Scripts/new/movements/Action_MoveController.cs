@@ -36,6 +36,8 @@ public class Action_MoveController : MonoBehaviour
                     if (anchor is not null && anchor.name == speaker.actionObject)
                     {
                         List<GameObject> path = sceneLanguagePathFinder.FindPath(speaker.scene_obj, anchor.realPoint);
+                        
+                        Debug.Log($"Start moving one by one. Path: {path}");
                         seekctrl.start_moving_one_by_one(path);
                         break;
                     }
