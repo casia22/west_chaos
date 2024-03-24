@@ -350,7 +350,7 @@ GameObject:
   - component: {fileID: 6924742337755903374}
   - component: {fileID: 6924742337755903368}
   m_Layer: 6
-  m_Name: convGenerator
+  m_Name: convModule
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -927,7 +927,7 @@ GameObject:
   - component: {fileID: 6924742338442513832}
   - component: {fileID: 6924742338442513839}
   m_Layer: 6
-  m_Name: "\u663E\u793A\u5BF9\u8BDD\u6846"
+  m_Name: ShowDialogFrame
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -993,7 +993,7 @@ GameObject:
   - component: {fileID: 6924742338665811615}
   - component: {fileID: 6924742338665811614}
   m_Layer: 0
-  m_Name: "\u76AE\u80A4"
+  m_Name: Animation
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1338,7 +1338,7 @@ GameObject:
   - component: {fileID: 6924742338807702519}
   - component: {fileID: 6924742338807702512}
   m_Layer: 8
-  m_Name: TalkCollider
+  m_Name: TalkModule
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
