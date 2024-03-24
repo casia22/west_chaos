@@ -301149,7 +301149,7 @@ PrefabInstance:
       objectReference: {fileID: 1267890497}
     - target: {fileID: 6924742337854255157, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
       propertyPath: m_Name
-      value: NpcPrefab
+      value: "\u6B4C\u5973Clara"
       objectReference: {fileID: 0}
     - target: {fileID: 6924742337854255159, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
       propertyPath: guiManager
@@ -301161,11 +301161,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6924742337854255160, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 15.11
+      value: 11.03
       objectReference: {fileID: 0}
     - target: {fileID: 6924742337854255160, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.99
+      value: -4.45
       objectReference: {fileID: 0}
     - target: {fileID: 6924742337854255160, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
       propertyPath: m_LocalPosition.z
@@ -302145,7 +302145,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!58 &8280388510374628724
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -302170,7 +302170,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8280388510374628719}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 11.8, y: -0.6, z: 0}
+  m_LocalPosition: {x: 10.93, y: 0.55, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:

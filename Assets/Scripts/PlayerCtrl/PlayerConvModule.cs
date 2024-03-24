@@ -13,7 +13,7 @@ public class PlayerConvModule : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D other)
     {
         GameObject otherGameObject = other.gameObject;
-        if (otherGameObject.name.StartsWith("chatRoom"))
+        if (otherGameObject.GetComponent<ChatRoom>() is not null)
         {
             chatRoom = otherGameObject.GetComponent<ChatRoom>();
             tButton.SetActive(true);
