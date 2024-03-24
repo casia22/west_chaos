@@ -25,7 +25,7 @@ public class Slot : MonoBehaviour
         if (highlight)
         {
             // 使用颜色FF6300给图片设置颜色, 透明度为0.5
-            GetComponent<Image>().color = new Color(1, 0.39f, 0, 1);
+            // GetComponent<Image>().color = new Color(1, 0.39f, 0, 1);
         }
         else
         {

@@ -35,7 +35,7 @@ public class InventoryManager : MonoBehaviour
             DestroyImmediate(transform.GetChild(0).gameObject);
         }
 
-        Debug.Log("Destroyed all slots.");
+        // Debug.Log("Destroyed all slots.");
 
         // 清除slots列表中所有的引用。
         slots.Clear();
