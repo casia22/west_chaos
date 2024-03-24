@@ -49,20 +49,20 @@ public class Action_TalkController : MonoBehaviour
             }
         }
 
-        if (talkContent is not null && targetName is not null) // For Dubug
-        {
-            Debug.Log($"talkContent: {talkContent}, targetName: {targetName}");
-            HandleMoveAction();
-        }
+        // if (talkContent is not null && targetName is not null) // For Dubug
+        // {
+        //     Debug.Log($"talkContent: {talkContent}, targetName: {targetName}");
+        //     HandleMoveAction();
+        // }
     }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (other.GetComponent<Action_TalkController>() is not null)
         {
-            Debug.Log("make a talk");
             if (talkContent != "" && other.transform.parent.parent.name == targetName)
             {
+                // Debug.Log($"{speaker.name} make a talk with {other.gameObject.name} of {other.GetComponent<Action_TalkController>().speaker.name}");
                 HandleTalkAction();
             }
         }
