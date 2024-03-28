@@ -72,12 +72,7 @@ public class PlayerTextInput : MonoBehaviour
             
             else if (mode == ModeType.ConversationMode) //  如果是群体对话模式
             {
-                if (chatRoom.chatRequest)
-                {
-                    godsHand.scene.GenerateConversation(use_stream: useStream, npc: chatRoom.members, chatRoom.scene, chatRoom.location,
-                        chatRoom.topic, starting: inputField.text);
-                    chatRoom.chatRequest = false;
-                }
+                chatRoom.AddMember(playerSpeaker, inputField.text);
                 CloseInput();
             }
         }

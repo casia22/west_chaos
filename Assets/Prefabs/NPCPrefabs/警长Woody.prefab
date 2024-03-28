@@ -431,7 +431,7 @@ GameObject:
   - component: {fileID: 2166921874338357990}
   - component: {fileID: 2166921874338357993}
   m_Layer: 0
-  m_Name: "\u89D2\u8272\u540D\u5B57Text"
+  m_Name: NpcName
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1139,7 +1139,7 @@ GameObject:
   - component: {fileID: 7853057893893206213}
   - component: {fileID: 7853057893893206212}
   m_Layer: 0
-  m_Name: "\u76AE\u80A4"
+  m_Name: Animation
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1387,7 +1387,7 @@ GameObject:
   - component: {fileID: 2166921875270513320}
   - component: {fileID: 2166921875270513323}
   m_Layer: 6
-  m_Name: "\u663E\u793A\u5BF9\u8BDD\u6846"
+  m_Name: ShowDialogFrame
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

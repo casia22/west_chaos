@@ -39,6 +39,8 @@ public class Teleporter : MonoBehaviour
     void Start()
     {
         GetTargetScene(); // 调用方法获取当前最近的场景对象, 仅计算一次。
+        // tagList = new List<string> { "human", "item", "Player", "bullet"};
+        tagList = new List<string> { "human", "bullet", "item", "Player"};
     }
     
     // 当其他物体进入这个物体的触发器时触发

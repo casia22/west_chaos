@@ -350,7 +350,7 @@ GameObject:
   - component: {fileID: 6924742337755903374}
   - component: {fileID: 6924742337755903368}
   m_Layer: 6
-  m_Name: convGenerator
+  m_Name: convModule
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -927,7 +927,7 @@ GameObject:
   - component: {fileID: 6924742338442513832}
   - component: {fileID: 6924742338442513839}
   m_Layer: 6
-  m_Name: "\u663E\u793A\u5BF9\u8BDD\u6846"
+  m_Name: ShowDialogFrame
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -992,8 +992,9 @@ GameObject:
   - component: {fileID: 6924742338665811608}
   - component: {fileID: 6924742338665811615}
   - component: {fileID: 6924742338665811614}
+  - component: {fileID: 5139013263003782673}
   m_Layer: 0
-  m_Name: "\u76AE\u80A4"
+  m_Name: Skin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1229,6 +1230,32 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 8
   tilemaps: []
+--- !u!61 &5139013263003782673
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6924742338665811613}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: -0.06646347, y: 0.7808037}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0}
+    oldSize: {x: 3, y: 2.75}
+    newSize: {x: 0.48, y: 0.48}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 0.5958824, y: 0.9815569}
+  m_EdgeRadius: 0
 --- !u!1 &6924742338728130056
 GameObject:
   m_ObjectHideFlags: 0
@@ -1338,7 +1365,7 @@ GameObject:
   - component: {fileID: 6924742338807702519}
   - component: {fileID: 6924742338807702512}
   m_Layer: 8
-  m_Name: TalkCollider
+  m_Name: TalkModule
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1431,7 +1458,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6924742338978850209}
-  - component: {fileID: 6924742338978850208}
   - component: {fileID: 6924742338978850215}
   m_Layer: 0
   m_Name: soul
@@ -1459,32 +1485,6 @@ Transform:
   m_Father: {fileID: 6924742337854255160}
   m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!61 &6924742338978850208
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6924742338978850214}
-  m_Enabled: 1
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IsTrigger: 1
-  m_UsedByEffector: 0
-  m_UsedByComposite: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.48, y: 0.48}
-    newSize: {x: 0.48, y: 0.48}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  serializedVersion: 2
-  m_Size: {x: 0.28, y: 0.35}
-  m_EdgeRadius: 0
 --- !u!114 &6924742338978850215
 MonoBehaviour:
   m_ObjectHideFlags: 0

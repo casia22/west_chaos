@@ -87,7 +87,9 @@ public class Action_TalkController : MonoBehaviour
             chatRoomPrefab = Instantiate(chatRoomPrefab, center, Quaternion.identity);
             chatRoomPrefab.name = $"{speaker.name}创建的对话房间";
             ChatRoom chatRoom = chatRoomPrefab.GetComponent<ChatRoom>();
-            chatRoom.InitRoom(center, distance, "", speaker.scene, "", true, new Dictionary<string, Speaker> { { speaker.name, speaker }, { otherSpeaker.name, otherSpeaker } }); 
+            // engine还不能支持npc starting
+            // talkContent
+            chatRoom.InitRoom(center, distance, "", speaker.scene, "", true, new Dictionary<string, Speaker> { { speaker.name, speaker }, { otherSpeaker.name, otherSpeaker } }, ""); 
             godsHand.rooms.Add(chatRoom); // 将ChatRoom添加到GodsHand的rooms列表中
         }
     }
