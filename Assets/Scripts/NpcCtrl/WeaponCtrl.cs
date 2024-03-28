@@ -36,7 +36,7 @@ public class WeaponCtrl : MonoBehaviour
         }
 
         // 创建子弹
-        GameObject bullet = Instantiate(bulletPrefab, transform.position + direction, Quaternion.identity);
+        GameObject bullet = Instantiate(bulletPrefab, transform.position + direction*1.1f, Quaternion.identity);
 
         Rigidbody2D bulletRb = bullet.GetComponent<Rigidbody2D>();
         // 设置子弹速度和方向

@@ -20,7 +20,7 @@ public class Anchor : MonoBehaviour
         realPoint = gameObject;
     }
 
-    void change_child_point()
+    void change_child_point() // 随机选择一个子对象作为真实坐标
     {
         int n = childrenObjs.Count;
         if (n > 0)

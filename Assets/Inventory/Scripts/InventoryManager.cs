@@ -18,8 +18,25 @@ public class InventoryManager : MonoBehaviour
     // OnEnable方法在对象变为可用或激活状态时调用。
     private void OnEnable()
     {
-        // 每次激活物品界面时，刷新物品显示。
+        // 获取玩家对象
+        player = GameObject.FindWithTag("Player");
         RefreshItem();
+    }
+    
+    // start is called before the first frame update
+    private void Start()
+    {
+        // 获取玩家对象
+        player = GameObject.FindWithTag("Player");
+        RefreshItem();
+    }
+    
+    private void InitializeSlotsList()
+    {
+        foreach (Transform child in transform)
+        {
+            slots.Add(child.gameObject);
+        }
     }
 
     public void UpdateItemInfo(string itemDescription)
@@ -29,13 +46,13 @@ public class InventoryManager : MonoBehaviour
 
     public void RefreshItem()
     {
+        InitializeSlotsList();
+        
         // 先删除所有现有的物品槽。
-        while (transform.childCount > 0)
+        foreach (GameObject slot in slots)
         {
-            DestroyImmediate(transform.GetChild(0).gameObject);
+            Destroy(slot);
         }
-
-        // Debug.Log("Destroyed all slots.");
 
         // 清除slots列表中所有的引用。
         slots.Clear();
@@ -45,7 +62,7 @@ public class InventoryManager : MonoBehaviour
         // 遍历背包中的每个物品，并为每个物品创建新的物品槽。
         for (int i = 0; i < items.Count; i++)
         {
-            GameObject newSlot = Instantiate(emptySlot, transform);
+            GameObject newSlot = Instantiate(emptySlot, transform); // transform是当前对象的Transform组件, 用于指定父对象
             newSlot.GetComponent<Slot>().slotID = i;
             newSlot.GetComponent<Slot>().SetupSlot(items[i], counts[i]);
             slots.Add(newSlot);

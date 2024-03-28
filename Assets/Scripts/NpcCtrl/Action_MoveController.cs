@@ -35,6 +35,7 @@ public class Action_MoveController : MonoBehaviour
                 {
                     if (anchor is not null && anchor.name == speaker.actionObject)
                     {
+                        // todo 寻路算法问题
                         List<GameObject> path = sceneLanguagePathFinder.FindPath(speaker.scene_obj, anchor.realPoint);
                         seekctrl.start_moving_one_by_one(path);
                         break;
