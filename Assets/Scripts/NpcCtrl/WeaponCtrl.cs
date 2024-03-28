@@ -1,6 +1,8 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Diagnostics;
 using UnityEngine;
+using Debug = UnityEngine.Debug;
 
 public class WeaponCtrl : MonoBehaviour
 {
@@ -34,6 +36,7 @@ public class WeaponCtrl : MonoBehaviour
             anim.SetTrigger("attack_back");
             // Debug.Log("attack_back");
         }
+        Debug.Log("Attack"+direction);
 
         // 创建子弹
         GameObject bullet = Instantiate(bulletPrefab, transform.position + direction*1.1f, Quaternion.identity);
