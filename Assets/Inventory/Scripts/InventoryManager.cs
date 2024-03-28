@@ -108,10 +108,18 @@ public class InventoryManager : MonoBehaviour
                         if (items[i] is not null &&
                             items[i].itemName.Equals("bullet", StringComparison.OrdinalIgnoreCase))
                         {
-                            // 获取鼠标位置
-                            Vector3 mousePosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
-                            mousePosition.z = 0f;
-                            Vector3 direction = (mousePosition - player.transform.position).normalized; // 计算子弹方向
+                            // 获取鼠标位置（屏幕坐标）
+                            Vector3 mouseScreenPosition = Input.mousePosition;
+
+                            // 注意：这里的z坐标是从相机到物体的距离。根据你的游戏设置调整这个值。
+                            Vector3 mouseWorldPosition = Camera.main.ScreenToWorldPoint(new Vector3(mouseScreenPosition.x, mouseScreenPosition.y, Camera.main.nearClipPlane + 5f));
+
+                            // 保证z坐标为0，如果你的游戏是2D或者是在一个平面上进行的话
+                            mouseWorldPosition.z = 0;
+
+                            // 计算子弹的发射方向：从玩家位置指向鼠标位置
+                            Vector3 direction = (mouseWorldPosition - player.transform.position).normalized;
+
                             player.GetComponentInChildren<WeaponCtrl>().Attack(direction);
                             bag.ReduceItemCount(items[i], 1); // 减少一个子弹
                             Debug.Log("Used one bullet");
