@@ -64,7 +64,6 @@ public class PlayerTextInput : MonoBehaviour
                     foreach (KeyValuePair<String, Speaker> member in targetSpeaker.room.members)
                     {
                         member.Value.onSpeaking = false;
-                        // destroy member.Value.room
                         member.Value.inRoom = false;
                     }
                     DestroyImmediate(targetSpeaker.room.gameObject); // 删除room

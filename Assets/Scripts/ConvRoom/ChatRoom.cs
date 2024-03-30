@@ -299,6 +299,7 @@ public class ChatRoom : MonoBehaviour
 
     public void InitRoom(Vector3 center, float distance, string location, string scene, string topic, bool isDynamic, Dictionary<string, Speaker> members, string starting)
     {
+        
         godsHand = FindObjectOfType<GodsHand>();
         gameObject.layer = LayerMask.NameToLayer("convo"); // chatRoom必须跟soul在同一个层，也就是convo层。
         roomCollider2D = gameObject.AddComponent<CircleCollider2D>();
@@ -312,6 +313,7 @@ public class ChatRoom : MonoBehaviour
         this.members = members;
         foreach (Speaker sp in members.Values)
         {
+            sp.npcState.position = this.location;
             sp.inRoom = true;
             sp.room = this;
         }
@@ -331,10 +333,10 @@ public class ChatRoom : MonoBehaviour
         members.Add(speaker.name, speaker);
         speaker.npcState.position = location;
         speaker.inRoom = true;
-        Debug.Log($"{this.location}增加一个成员：{speaker.name}");
         speaker.room = this;
         isChatting = false;
         requireConversation();
+        Debug.Log($"{this.location}增加一个成员：{speaker.name}");
     }
 
     // 当一个对象离开该聊天室的触发器区域时调用。

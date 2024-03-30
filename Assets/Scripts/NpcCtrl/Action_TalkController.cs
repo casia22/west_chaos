@@ -74,6 +74,7 @@ public class Action_TalkController : MonoBehaviour
         Speaker otherSpeaker = actionObject.GetComponentInChildren<Speaker>();
         if (otherSpeaker.inRoom)
         {
+            Debug.Log("join the room");
             // todo join the room
         }
         else
@@ -84,9 +85,9 @@ public class Action_TalkController : MonoBehaviour
             float distance = Vector3.Distance(this_pos, other_pos); // 计算当前Speaker与对话对象的距禂
             Vector3 center = (this_pos + other_pos) / 2f; // 计算对话室的中心位置
             // 实例化prefab ChatRoom
-            chatRoomPrefab = Instantiate(chatRoomPrefab, center, Quaternion.identity);
-            chatRoomPrefab.name = $"{speaker.name}创建的对话房间";
-            ChatRoom chatRoom = chatRoomPrefab.GetComponent<ChatRoom>();
+            GameObject chatRoomObj = Instantiate(chatRoomPrefab, center, Quaternion.identity);
+            chatRoomObj.name = $"{speaker.name}创建的对话房间";
+            ChatRoom chatRoom = chatRoomObj.GetComponent<ChatRoom>();
             // engine还不能支持npc starting
             // talkContent
             chatRoom.InitRoom(center, distance, "", speaker.scene, "", true, new Dictionary<string, Speaker> { { speaker.name, speaker }, { otherSpeaker.name, otherSpeaker } }, ""); 
