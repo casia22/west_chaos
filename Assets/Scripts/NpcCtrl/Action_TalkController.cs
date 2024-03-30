@@ -53,7 +53,7 @@ public class Action_TalkController : MonoBehaviour
             }
         }
     }
-
+    
     void HandleTalkAction()
     {
         GameObject actionObject = GameObject.Find(targetName);
