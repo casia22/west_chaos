@@ -302426,11 +302426,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6924742337854255160, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 19.61
+      value: 11.93
       objectReference: {fileID: 0}
     - target: {fileID: 6924742337854255160, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.53
+      value: -4.16
       objectReference: {fileID: 0}
     - target: {fileID: 6924742337854255160, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
       propertyPath: m_LocalPosition.z
@@ -302471,6 +302471,22 @@ PrefabInstance:
     - target: {fileID: 6924742338665811613, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
       propertyPath: m_Name
       value: Animation
+      objectReference: {fileID: 0}
+    - target: {fileID: 6924742338978850215, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
+      propertyPath: action
+      value: talk
+      objectReference: {fileID: 0}
+    - target: {fileID: 6924742338978850215, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
+      propertyPath: actionObject
+      value: "\u8B66\u957FWoody"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6924742338978850215, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
+      propertyPath: actionArgs.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6924742338978850215, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
+      propertyPath: actionArgs.Array.data[0]
+      value: "\u594B\u6597\u594B\u6597"
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}

@@ -67,7 +67,7 @@ public class PlayerTextInput : MonoBehaviour
                         // destroy member.Value.room
                         member.Value.inRoom = false;
                     }
-                    DestroyImmediate(targetSpeaker.room); // 删除room
+                    DestroyImmediate(targetSpeaker.room.gameObject); // 删除room
                 }
                 godsHand.Talk2Npc(playerSpeaker.gameObject.transform.parent.name, targetName, sceneName, inputField.text, playerSpeaker.npcState.backpack, playerSpeaker.currentState);
                 CloseInput();

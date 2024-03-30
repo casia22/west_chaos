@@ -32,6 +32,12 @@ public class PlayerConvModule : MonoBehaviour
 
     void Update()
     {
+        if (chatRoom == null)
+        {
+            // 如果外部导致chatRoom为null，隐藏TButton
+            Debug.Log("chatRoom is null");
+            tButton.SetActive(false);
+        }
         
         // If the player presses the 'T' key within range of an NPC, start the conversation
         if (chatRoom is not null && Input.GetKeyDown(KeyCode.T) && !playerKey.isPaused)

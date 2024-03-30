@@ -54,6 +54,20 @@ public class Action_TalkController : MonoBehaviour
         }
     }
     
+    // 如果已经在碰撞中
+    private void OnTriggerStay2D(Collider2D other)
+    {
+        if (other.GetComponent<Action_TalkController>() is not null)
+        {
+            Debug.Log("make a talk");
+            if (talkContent != "" && other.transform.parent.parent.name == targetName)
+            {
+                seekctrl.stop();
+                HandleTalkAction();
+            }
+        }
+    }
+    
     void HandleTalkAction()
     {
         GameObject actionObject = GameObject.Find(targetName);
