@@ -62,6 +62,9 @@ public class PlayerTextInput : MonoBehaviour
                     // 对于room中每一个角色，inRoom都要设置为false
                     foreach (KeyValuePair<String, Speaker> member in targetSpeaker.room.members)
                     {
+                        member.Value.onSpeaking = false;
+                        // destroy member.Value.room
+                        Destroy(member.Value.room);
                         member.Value.inRoom = false;
                     }
                     DestroyImmediate(targetSpeaker.room); // 删除room

@@ -114,7 +114,15 @@ public class Speaker : MonoBehaviour
     {
         this.convID = this.npcState.position; //temp
         if (action == "" || action == null) actionStatus = "nothing to do";
-        if ((pre_action != action) || (pre_object != actionObject) || (pre_args != actionArgs)) flag_GetAction = true;//手工修改时
+        if ((pre_action != action) || (pre_object != actionObject))
+        {
+            pre_action = action;
+            pre_object = actionObject;
+            pre_args = actionArgs;
+            
+            Debug.Log($"{name} action: {action}, object: {actionObject}, args: {string.Join(",", actionArgs)}");
+            flag_GetAction = true;//手工修改时
+        }
         else flag_GetAction = false;
         //if (wanaChat && pre_wanaChat != wanaChat && room) room.delayed_request(0f); //向房间发送一个启动对话包//先不考虑这个旁听后又插话的情况。可能后面专门放一个函数
         if (tx.text != preWords) // 当文字发生修改的时候
