@@ -10,7 +10,9 @@ GameObject:
   m_Component:
   - component: {fileID: 4409493092136168114}
   - component: {fileID: 7256901506787947452}
-  m_Layer: 0
+  - component: {fileID: -1085206918878357196}
+  - component: {fileID: 5014071210477745793}
+  m_Layer: 6
   m_Name: ChatRoom
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25,7 +27,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4283332902568254152}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 10.510748, y: -4.340664, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -44,15 +46,47 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0946b6fc919533745979e4e9a93b8f44, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  roomCollider2D: {fileID: 0}
-  location: 
+  roomCollider2D: {fileID: 5014071210477745793}
+  location: ChatRoom
   minimumNumber: 2
-  scene: 
+  scene: "\u8352\u91CE\u5C0F\u9547"
   topic: 
   allowedWaitingTimeForConv: 60
   interruptSpeech: 
-  isDynamic: 0
+  isDynamic: 1
   membersName: []
   chatRequest: 0
   isChatting: 0
-  getConv: 0
+  getConv: 1
+--- !u!58 &-1085206918878357196
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4283332902568254152}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  serializedVersion: 2
+  m_Radius: 3.3640418
+--- !u!58 &5014071210477745793
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4283332902568254152}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  serializedVersion: 2
+  m_Radius: 3.3640418

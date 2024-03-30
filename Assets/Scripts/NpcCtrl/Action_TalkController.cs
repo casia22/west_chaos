@@ -29,30 +29,15 @@ public class Action_TalkController : MonoBehaviour
     {
         if (speaker.flag_GetAction)
         {
-            switch (speaker.action)
+            if (speaker.action == "talk" && speaker.actionObject != "" && speaker.actionArgs.Count > 0)
             {
-                case "对话":
-                case "chat":
-                case "talk":
+                    Debug.Log($"{speaker.name} want to talk to {targetName}: {talkContent}");
                     targetName = speaker.actionObject;
+                    
+                    
                     talkContent = speaker.actionArgs[0];
-                    HandleMoveAction();
-                    break;
-                case "移动":
-                case "move":
-                case "mov":
-                    HandleMoveAction();
-                    break;
-                default:
-                    seekctrl.stop();
-                    break;
+                    MoveToPerson(targetName);
             }
-        }
-
-        if (talkContent is not null && targetName is not null) // For Dubug
-        {
-            Debug.Log($"talkContent: {talkContent}, targetName: {targetName}");
-            HandleMoveAction();
         }
     }
 
@@ -63,17 +48,33 @@ public class Action_TalkController : MonoBehaviour
             Debug.Log("make a talk");
             if (talkContent != "" && other.transform.parent.parent.name == targetName)
             {
+                seekctrl.stop();
                 HandleTalkAction();
             }
         }
     }
-
+    
+    // 如果已经在碰撞中
+    private void OnTriggerStay2D(Collider2D other)
+    {
+        if (other.GetComponent<Action_TalkController>() is not null)
+        {
+            Debug.Log("make a talk");
+            if (talkContent != "" && other.transform.parent.parent.name == targetName)
+            {
+                seekctrl.stop();
+                HandleTalkAction();
+            }
+        }
+    }
+    
     void HandleTalkAction()
     {
         GameObject actionObject = GameObject.Find(targetName);
         Speaker otherSpeaker = actionObject.GetComponentInChildren<Speaker>();
         if (otherSpeaker.inRoom)
         {
+            Debug.Log("join the room");
             // todo join the room
         }
         else
@@ -84,9 +85,9 @@ public class Action_TalkController : MonoBehaviour
             float distance = Vector3.Distance(this_pos, other_pos); // 计算当前Speaker与对话对象的距禂
             Vector3 center = (this_pos + other_pos) / 2f; // 计算对话室的中心位置
             // 实例化prefab ChatRoom
-            chatRoomPrefab = Instantiate(chatRoomPrefab, center, Quaternion.identity);
-            chatRoomPrefab.name = $"{speaker.name}创建的对话房间";
-            ChatRoom chatRoom = chatRoomPrefab.GetComponent<ChatRoom>();
+            GameObject chatRoomObj = Instantiate(chatRoomPrefab, center, Quaternion.identity);
+            chatRoomObj.name = $"{speaker.name}创建的对话房间";
+            ChatRoom chatRoom = chatRoomObj.GetComponent<ChatRoom>();
             // engine还不能支持npc starting
             // talkContent
             chatRoom.InitRoom(center, distance, "", speaker.scene, "", true, new Dictionary<string, Speaker> { { speaker.name, speaker }, { otherSpeaker.name, otherSpeaker } }, ""); 
@@ -94,16 +95,23 @@ public class Action_TalkController : MonoBehaviour
         }
     }
 
-    void HandleMoveAction()
+    void MoveToPerson(string targetName)
     {
-        foreach (Anchor anchor in anchors) // Find target for move action.
-        {
-            if (anchor is not null && anchor.name == targetName)
-            {
-                List<GameObject> path = sceneLanguagePathFinder.FindPath(speaker.scene_obj, anchor.realPoint);
-                seekctrl.start_moving_one_by_one(path);
-                break;
-            }
-        }
+        // 根据targetName，找到object
+        GameObject person = GameObject.Find(targetName);
+
+        seekctrl.start_moving(targetName, person.transform);
+        Debug.Log($"Move to {targetName}");
+        
+        // foreach (Anchor anchor in anchors) // Find name for move action.
+        // {
+        //     if (anchor is not null && anchor.name == name)
+        //     {
+        //         // List<GameObject> path = sceneLanguagePathFinder.FindPath(speaker.scene_obj, anchor.realPoint);
+        //         // seekctrl.start_moving_one_by_one(path);
+        //         // 向人移动不需要路径规划
+        //         break;
+        //     }
+        // }
     }
 }

@@ -55,6 +55,7 @@ public class PlayerTextInput : MonoBehaviour
             Invoke("hide_dialog_frame", 1f); // 设定时间后隐藏对话框
             string sceneName = GetSceneName();
             
+            
             if (mode == ModeType.TalkMode) // 如果是单独对话模式
             {
                 if (targetSpeaker.inRoom) // 如果目标在房间内
@@ -62,9 +63,10 @@ public class PlayerTextInput : MonoBehaviour
                     // 对于room中每一个角色，inRoom都要设置为false
                     foreach (KeyValuePair<String, Speaker> member in targetSpeaker.room.members)
                     {
+                        member.Value.onSpeaking = false;
                         member.Value.inRoom = false;
                     }
-                    DestroyImmediate(targetSpeaker.room); // 删除room
+                    DestroyImmediate(targetSpeaker.room.gameObject); // 删除room
                 }
                 godsHand.Talk2Npc(playerSpeaker.gameObject.transform.parent.name, targetName, sceneName, inputField.text, playerSpeaker.npcState.backpack, playerSpeaker.currentState);
                 CloseInput();

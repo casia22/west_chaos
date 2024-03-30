@@ -302426,11 +302426,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6924742337854255160, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 11.03
+      value: 11.93
       objectReference: {fileID: 0}
     - target: {fileID: 6924742337854255160, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.45
+      value: -4.16
       objectReference: {fileID: 0}
     - target: {fileID: 6924742337854255160, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
       propertyPath: m_LocalPosition.z
@@ -302471,6 +302471,22 @@ PrefabInstance:
     - target: {fileID: 6924742338665811613, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
       propertyPath: m_Name
       value: Animation
+      objectReference: {fileID: 0}
+    - target: {fileID: 6924742338978850215, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
+      propertyPath: action
+      value: talk
+      objectReference: {fileID: 0}
+    - target: {fileID: 6924742338978850215, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
+      propertyPath: actionObject
+      value: "\u8B66\u957FWoody"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6924742338978850215, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
+      propertyPath: actionArgs.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6924742338978850215, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
+      propertyPath: actionArgs.Array.data[0]
+      value: "\u594B\u6597\u594B\u6597"
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 488ce6aff019e4492a4366c3d7dadf0a, type: 3}
@@ -304053,6 +304069,7 @@ MonoBehaviour:
   anim: {fileID: 4218297221700984043}
   nameTxt: {fileID: 4218297221081867759}
   lookDirection: {x: 0, y: 0}
+  moveValue: {x: 0, y: 0}
 --- !u!1 &8280388511216845711 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1880399404530135891, guid: 3cb69eaaf2a294f2f9ed37f93e97d569, type: 3}
