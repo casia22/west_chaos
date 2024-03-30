@@ -335,6 +335,18 @@ public class ChatRoom : MonoBehaviour
         speaker.inRoom = true;
         speaker.room = this;
         isChatting = false;
+        foreach (Speaker sp in members.Values)
+        {
+            sp.onSpeaking = false;
+        }
+        if (godsHand.useStream)
+        {
+            StopCoroutine("LineWordsOneByOne");
+        }
+        else
+        {
+            StopCoroutine("PrintWordsOneByOne");
+        }
         requireConversation();
         Debug.Log($"{this.location}增加一个成员：{speaker.name}");
     }
