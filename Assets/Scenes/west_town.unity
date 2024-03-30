@@ -300658,7 +300658,6 @@ GameObject:
   - component: {fileID: 2568269876942031611}
   - component: {fileID: 5981675227560172248}
   - component: {fileID: 8280388511041663704}
-  - component: {fileID: 8280388511041663705}
   m_Layer: 0
   m_Name: "\u8B66\u957FWoody"
   m_TagString: human
@@ -303441,7 +303440,6 @@ GameObject:
   - component: {fileID: 278344741860722713}
   - component: {fileID: 7766435959823550425}
   - component: {fileID: 1972737640987318266}
-  - component: {fileID: 8280388510374628728}
   m_Layer: 0
   m_Name: "\u725B\u4ED4John"
   m_TagString: Player
@@ -303486,21 +303484,6 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 18
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &8280388510374628728
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8280388510374628719}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6e708634b4b79e04e92e300bfd41ed70, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  name: 
-  childrenObjs: []
-  realPoint: {fileID: 0}
 --- !u!224 &8280388510384287920
 RectTransform:
   m_ObjectHideFlags: 0
@@ -304070,21 +304053,7 @@ MonoBehaviour:
   anim: {fileID: 4218297221700984043}
   nameTxt: {fileID: 4218297221081867759}
   lookDirection: {x: 0, y: 0}
---- !u!114 &8280388511041663705
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4218297222656557133}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6e708634b4b79e04e92e300bfd41ed70, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  name: 
-  childrenObjs: []
-  realPoint: {fileID: 0}
+  moveValue: {x: 0, y: 0}
 --- !u!1 &8280388511216845711 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1880399404530135891, guid: 3cb69eaaf2a294f2f9ed37f93e97d569, type: 3}

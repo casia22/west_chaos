@@ -33,7 +33,7 @@ public class PlayerConvModule : MonoBehaviour
     void Update()
     {
         
-        // If the player presses the 'F' key within range of an NPC, start the conversation
+        // If the player presses the 'T' key within range of an NPC, start the conversation
         if (chatRoom is not null && Input.GetKeyDown(KeyCode.T) && !playerKey.isPaused)
         {
             playerKey.isPaused = true;

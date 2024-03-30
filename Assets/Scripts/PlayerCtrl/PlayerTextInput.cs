@@ -55,6 +55,7 @@ public class PlayerTextInput : MonoBehaviour
             Invoke("hide_dialog_frame", 1f); // 设定时间后隐藏对话框
             string sceneName = GetSceneName();
             
+            
             if (mode == ModeType.TalkMode) // 如果是单独对话模式
             {
                 if (targetSpeaker.inRoom) // 如果目标在房间内
@@ -64,7 +65,6 @@ public class PlayerTextInput : MonoBehaviour
                     {
                         member.Value.onSpeaking = false;
                         // destroy member.Value.room
-                        Destroy(member.Value.room);
                         member.Value.inRoom = false;
                     }
                     DestroyImmediate(targetSpeaker.room); // 删除room

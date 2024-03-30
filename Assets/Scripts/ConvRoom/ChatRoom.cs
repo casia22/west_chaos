@@ -310,6 +310,11 @@ public class ChatRoom : MonoBehaviour
         this.topic = topic;
         this.isDynamic = isDynamic;
         this.members = members;
+        foreach (Speaker sp in members.Values)
+        {
+            sp.inRoom = true;
+            sp.room = this;
+        }
         this.interruptSpeech = starting;
         chatRequest = true;
         if (location == "") this.location = gameObject.name;
