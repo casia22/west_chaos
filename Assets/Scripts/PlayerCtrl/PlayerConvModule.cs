@@ -32,7 +32,7 @@ public class PlayerConvModule : MonoBehaviour
 
     void Update()
     {
-        if (chatRoom == null)
+        if (chatRoom == null && tButton.activeSelf)
         {
             // 如果外部导致chatRoom为null，隐藏TButton
             Debug.Log("chatRoom is null");

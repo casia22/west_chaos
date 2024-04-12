@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7256901506787947452}
   - component: {fileID: -1085206918878357196}
   - component: {fileID: 5014071210477745793}
+  - component: {fileID: -1245722149612729374}
   m_Layer: 6
   m_Name: ChatRoom
   m_TagString: Untagged
@@ -46,7 +47,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0946b6fc919533745979e4e9a93b8f44, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  roomCollider2D: {fileID: 5014071210477745793}
+  roomCollider2D: {fileID: -1245722149612729374}
   location: ChatRoom
   minimumNumber: 2
   scene: "\u8352\u91CE\u5C0F\u9547"
@@ -75,6 +76,22 @@ CircleCollider2D:
   serializedVersion: 2
   m_Radius: 3.3640418
 --- !u!58 &5014071210477745793
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4283332902568254152}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  serializedVersion: 2
+  m_Radius: 3.3640418
+--- !u!58 &-1245722149612729374
 CircleCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

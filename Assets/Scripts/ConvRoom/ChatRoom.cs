@@ -328,7 +328,6 @@ public class ChatRoom : MonoBehaviour
 
     public void AddMember(Speaker speaker, string starting)
     {
-        // delayed_request();
         this.interruptSpeech = starting;
         members.Add(speaker.name, speaker);
         speaker.npcState.position = location;
@@ -339,6 +338,7 @@ public class ChatRoom : MonoBehaviour
         {
             sp.onSpeaking = false;
         }
+        // todo, 有成员加入，将对话停下来，再重新生成对话
         if (godsHand.useStream)
         {
             StopCoroutine("LineWordsOneByOne");
