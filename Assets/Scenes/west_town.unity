@@ -4120,6 +4120,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: "\u8349\u6CE5\u9A6C"
       objectReference: {fileID: 0}
+    - target: {fileID: 4677418115272515767, guid: d0e507775cc894352b927f567d2d33c0, type: 3}
+      propertyPath: godsHand
+      value: 
+      objectReference: {fileID: 1488848537}
+    - target: {fileID: 4677418115272515767, guid: d0e507775cc894352b927f567d2d33c0, type: 3}
+      propertyPath: sceneLanguagePathFinder
+      value: 
+      objectReference: {fileID: 1267890497}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d0e507775cc894352b927f567d2d33c0, type: 3}
 --- !u!1 &31425331
@@ -232220,6 +232228,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: "\u5927\u53F8\u9A6C"
       objectReference: {fileID: 0}
+    - target: {fileID: 4677418115272515767, guid: d0e507775cc894352b927f567d2d33c0, type: 3}
+      propertyPath: godsHand
+      value: 
+      objectReference: {fileID: 1488848537}
+    - target: {fileID: 4677418115272515767, guid: d0e507775cc894352b927f567d2d33c0, type: 3}
+      propertyPath: sceneLanguagePathFinder
+      value: 
+      objectReference: {fileID: 1267890497}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d0e507775cc894352b927f567d2d33c0, type: 3}
 --- !u!1001 &358577819
