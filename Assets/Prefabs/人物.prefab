@@ -123,6 +123,7 @@ MonoBehaviour:
   godsHand: {fileID: 0}
   targetName: 
   mode: 0
+  playerKey: {fileID: 0}
 --- !u!1 &1522788958909972235
 GameObject:
   m_ObjectHideFlags: 0
@@ -1860,7 +1861,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   speaker: {fileID: 8280388511602121649}
-  seekctrl: {fileID: 0}
   seekctrl: {fileID: 4648593834139064752}
   timeoutWakeUpEnable: 0
   sceneLanguagePathFinder: {fileID: 0}
@@ -2125,10 +2125,10 @@ MonoBehaviour:
   isPlayer: 0
   nameTxt: {fileID: 8280388512009477346}
   bag: {fileID: 0}
-  lookDirection: {x: 0, y: 0}
+  inventoryManager: {fileID: 0}
+  plk: {fileID: 0}
   anim: {fileID: 8280388510852572646}
-  redbox_canOpen: 0
-  sword_canCollect: 0
+  lookDirection: {x: 0, y: 0}
 --- !u!114 &2402427866856901234
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2702,6 +2702,12 @@ MonoBehaviour:
   - item
   locationTags: []
   coneVision: {fileID: 7664096757019036021}
+  bag: {fileID: 0}
+  personInSight: []
+  itemInSight: []
+  itemInBag: []
+  objectInSight: []
+  locationInSight: []
 --- !u!114 &7664096757019036021
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2877,24 +2883,27 @@ MonoBehaviour:
   isPlayer: 0
   name: 
   tx: {fileID: 8280388510315245877}
+  action_SpeakController: {fileID: 0}
+  bubbleSound: {fileID: 0}
   preWords: 
   scene: 
   scene_obj: {fileID: 0}
-  location: 
   convID: 
   currentState: 
-  observation:
-    people: []
-    items: []
-    locations: []
   speakPriority: 0
   stuckTime: 0
+  npcState:
+    position: 
+    observation:
+      people: []
+      items: []
+      locations: []
+    backpack: []
   wanaChat: 1
   allowActDirectly: 1
   inRoom: 0
   room: {fileID: 0}
   onSpeaking: 0
-  action_SpeakController: {fileID: 0}
   needWakeUp: 1
   flag_GetAction: 0
   action: 
@@ -2902,7 +2911,6 @@ MonoBehaviour:
   actionArgs: []
   actionStatus: 
   actionFeedback: 
-  bubbleSound: {fileID: 0}
 --- !u!1 &8280388512009218340
 GameObject:
   m_ObjectHideFlags: 0
