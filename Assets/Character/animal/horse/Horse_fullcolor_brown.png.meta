@@ -1,0 +1,2905 @@
+fileFormatVersion: 2
+guid: 7cd0f8ecdf3c9bf4fb9e9afb205d3391
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1088
+        width: 57
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94f324ef46313b84997b8341f9c515da
+      internalID: -424303189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_1
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1088
+        width: 57
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 904cac74d5558524c8e71def69d0439a
+      internalID: 922995106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_2
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 1088
+        width: 55
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5372b5ed8712e2240a6d81c00dd12f1a
+      internalID: 1766849473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_3
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 1088
+        width: 54
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e81f675a0c82b3e4081ebcc76fdfe913
+      internalID: 1408931088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_4
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1088
+        width: 54
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a18502ea4924240489823cdbc703eb15
+      internalID: 1649875426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_5
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 1088
+        width: 55
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d38743a7d82be5c419316df854912d22
+      internalID: -780337580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_6
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 1088
+        width: 56
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08f043b274932364184cd69198b59362
+      internalID: 1084773339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_7
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 1088
+        width: 56
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0680a762a147da6469a1d3734dfce01a
+      internalID: -1323058432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_8
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1088
+        width: 57
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fba8870bc8a385488b61207863efe29
+      internalID: -679872362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_9
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1024
+        width: 57
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a7821cd7d562674482646585fb8a584
+      internalID: 1085474989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_10
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1024
+        width: 59
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c60dcad67120dad4390109bf9b8df989
+      internalID: -89123083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_11
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 1024
+        width: 61
+        height: 34
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d02ba65a8acec874295919a71917b329
+      internalID: 954867714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_12
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1024
+        width: 58
+        height: 34
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0db15bf60d75bff438d32874569dfc00
+      internalID: 1068499714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_13
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1024
+        width: 58
+        height: 34
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b8e5fd62636d5b44b18e7937fc225ef
+      internalID: 231478449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_14
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 1024
+        width: 58
+        height: 34
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60253e95918d57144b369835e81e429d
+      internalID: -368062243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_15
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 1024
+        width: 61
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39345f7d81dda3245942f9bce873d6e0
+      internalID: -1040019664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_16
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1024
+        width: 59
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 497025fb296b65b47971cdc0bbabf22a
+      internalID: 1476371918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_17
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 960
+        width: 57
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da3126940e7569c438ab92c5ce827597
+      internalID: -1118064526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_18
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 960
+        width: 61
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87fe14f56fd22c84b806f6d84849429e
+      internalID: 1417106685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_19
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 960
+        width: 63
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f878556354f91345b838e708432ab9a
+      internalID: 455700879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_20
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 960
+        width: 66
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da854c72927ee404bbfec561277a8af0
+      internalID: -156543379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_21
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 960
+        width: 65
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e2f1cce832c7ae48bdea916a83d6402
+      internalID: 1709221017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_22
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 960
+        width: 64
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0458f53562b34b4ab8b10815212005a
+      internalID: -1649385461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_23
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 960
+        width: 62
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44348fa76b1a0d544a235c6611eea4dd
+      internalID: 1592888439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_24
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 960
+        width: 61
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c3f1686e446d4b499168f8aa096a9fd
+      internalID: -638024343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_25
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 960
+        width: 59
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 527db49d5d3e3354da37d4baaea2a504
+      internalID: 195201951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 898
+        width: 72
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d288b1d1b2caebc42a031d6493ca5e8d
+      internalID: 525844929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_27
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 896
+        width: 71
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ebfb181491731643b470682d1b1a7e3
+      internalID: 67446413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_28
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 896
+        width: 71
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5aec35ee462a6845b18f34ea56501fb
+      internalID: -432653946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_29
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 897
+        width: 72
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 446a960c44949264d9eb64908370fa37
+      internalID: -1352170831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_30
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 899
+        width: 71
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08aa4113d90708d428530186998f7c7c
+      internalID: 1289528102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_31
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 896
+        width: 68
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba046f1ba8667ef47a553e7b38340419
+      internalID: -1322159091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_32
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 896
+        width: 72
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cad94d49e6875a4fa02804d3bf1d147
+      internalID: 267873857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_33
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 896
+        width: 73
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1664273411fdee84eb778113de52bf5d
+      internalID: -2042266969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 72
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 349e7879ad07da744819fa9210df3b13
+      internalID: -396679432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_35
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 832
+        width: 71
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ce9d3b2424a9a4409e11104d2969a10
+      internalID: 1373224881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_36
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 832
+        width: 70
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d0ccec39b80a9d4dab85d4ac4c3f40d
+      internalID: 1285031774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_37
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 836
+        width: 70
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88de4f4a675d7044d9001aa4da8578d4
+      internalID: -596391950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_38
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 832
+        width: 70
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e4f43218ff36ba42a2a337391e3e0f9
+      internalID: 758115958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_39
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 832
+        width: 71
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b89f8b32b14037c408280dd05c7db218
+      internalID: -902648079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_40
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 768
+        width: 57
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fccddb56d42e85e44a8cfe5ac021dcd5
+      internalID: -1756740570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_41
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 768
+        width: 57
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94c1a11e24b3a7b4f9414e0be5c964d9
+      internalID: 1682077018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_42
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 768
+        width: 55
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a24b43e094e7cb45ad9fb68fc094ed5
+      internalID: -1910435389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_43
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 768
+        width: 54
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b47e1b29137b4ce459b2ab96170a77cb
+      internalID: -1478383450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_44
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 768
+        width: 54
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90c4332a9fd40f44a809655cfe52d9a0
+      internalID: 1165264369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_45
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 768
+        width: 55
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e618c2a70ca418b48a1af631ccadc609
+      internalID: -1168594254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_46
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 768
+        width: 56
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00bc1b8f1cdbd2b46b7c9b9885c6d8c9
+      internalID: -187931801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_47
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 768
+        width: 56
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e308e651ed1958a4bab8e9a1c86782aa
+      internalID: 1890286491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_48
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 768
+        width: 57
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30c073fb94c2e904f807ea6dd60dda42
+      internalID: -1518234072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_49
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 704
+        width: 57
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f102f5e0a6c5a2b429d6577b3f009e3c
+      internalID: 635160504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_50
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 704
+        width: 59
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e3809478c347ba4c98b357c8514a962
+      internalID: 1257182209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_51
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 704
+        width: 61
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 872067d834d6e0440a3ee38c0b574911
+      internalID: 1914335363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_52
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 704
+        width: 58
+        height: 34
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4488bd221cc2074eb8b5f255b56659b
+      internalID: 873756210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_53
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 704
+        width: 58
+        height: 34
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ee8e40d4c0f27643a4aa856a64fc8f0
+      internalID: -2116525863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_54
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 704
+        width: 58
+        height: 34
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 800b473bd8f2e704887a2745b6087ed6
+      internalID: 214966142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_55
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 704
+        width: 61
+        height: 36
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f2bb8e3256e56a4fac04f732fff70ad
+      internalID: -459204135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_56
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 704
+        width: 59
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aed5a4d85022c7b488c737dd01d27e06
+      internalID: -838044281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_57
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 640
+        width: 57
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c0032639ac723b4991a77f894547dd8
+      internalID: -1296620482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_58
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 640
+        width: 61
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df421f7c75684d34593feeb855cbd3bb
+      internalID: 922699282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_59
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 640
+        width: 63
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c6ecbdc94f8f2544b333122b9cb2e11
+      internalID: 705619331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_60
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 640
+        width: 66
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a5736a15fbd84e41aeb12c04e004a99
+      internalID: 1172047326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_61
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 640
+        width: 65
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23a7617b777849c4bb2be2115c17e990
+      internalID: 302823871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_62
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 640
+        width: 64
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf329f33f095aac4e94b0dedf5548298
+      internalID: -32681655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_63
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 640
+        width: 62
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96a84ec63384ea84f9dbc6a26b407e78
+      internalID: -1099104181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_64
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 640
+        width: 61
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bae781d56fa32734492088673e95d5be
+      internalID: -49268546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_65
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 640
+        width: 59
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11790c5cf1f1e114b8eb0ee74794871b
+      internalID: 1686674281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_66
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 578
+        width: 72
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8163c7f49e9a82742ba8563e7e9f3ef1
+      internalID: 1016058500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_67
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 576
+        width: 71
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5e55dc6ea4e63942a88bdc29527ccbb
+      internalID: 1627237889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_68
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 576
+        width: 71
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2785ca767b049c419a8c9ce6d0a12d3
+      internalID: 1376208726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_69
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 577
+        width: 72
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae94c7dc785225844ad781d64dc53acd
+      internalID: -640679403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_70
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 579
+        width: 71
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8845411a70d5d441b2a0d56474303e4
+      internalID: -1187508249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_71
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 576
+        width: 68
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b98ff6d3ed4deae43bd39ff1d3e86cf9
+      internalID: -1124280933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_72
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 576
+        width: 72
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 586bdb103048b474f853dfd8a7cbbcac
+      internalID: 2062857515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_73
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 576
+        width: 73
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cb98f0308d85814a945482c13d3ac22
+      internalID: -975585636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_74
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 512
+        width: 72
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12db1b7fb634fbe4d8dcf32d01c3f471
+      internalID: -80362825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_75
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 512
+        width: 71
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c27a6ad452338e14ba9558faba04287c
+      internalID: -1592178371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_76
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 512
+        width: 70
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 987886829de53334c9953a1d451b6bd0
+      internalID: -714471692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_77
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 516
+        width: 70
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab0878f49111fc849910b50880111c02
+      internalID: -1458508554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_78
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 512
+        width: 70
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 063c897b50960e5478f8d551ed6e5cf9
+      internalID: -349782608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_79
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 512
+        width: 71
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53c9f41895d08e1459683f05bce92646
+      internalID: -1753030030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_80
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 448
+        width: 18
+        height: 52
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6691c2009caa1e4f872716e4f69dfb9
+      internalID: -1109521479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_81
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 448
+        width: 18
+        height: 52
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daf0be18558e4dd43b72f42bff1a7f7b
+      internalID: 285493036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_82
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 386
+        width: 18
+        height: 51
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ede98986b0e3ac4bbd7124de006a255
+      internalID: 878477865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_83
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 387
+        width: 18
+        height: 49
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98a4d953e7487124fad0c86315c64495
+      internalID: -686286223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_84
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 384
+        width: 18
+        height: 52
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 257c39bf64f4e474b995d6d36e7c9574
+      internalID: -1863166755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_85
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 385
+        width: 18
+        height: 51
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8ba204785623c5409c31b8e3fce6851
+      internalID: 2042213690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_86
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 387
+        width: 18
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86fbbe08a51f2ed46808cbe9636eca58
+      internalID: -150366902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_87
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 388
+        width: 18
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d78abd323c507c34e858f7baf94be17a
+      internalID: 461231795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_88
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 387
+        width: 18
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 374859703fb00264ab2aebe161bc2ba6
+      internalID: -2098882304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_89
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 384
+        width: 18
+        height: 54
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75e86e7d148ebbd46bba6ff933dc6c0c
+      internalID: -1969245641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_90
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 320
+        width: 18
+        height: 53
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc246ac91565cae4cb44c92d0f46b2dd
+      internalID: -1071557663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_91
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 323
+        width: 19
+        height: 51
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b8e68c7678df5b44b097a8702381bfb
+      internalID: 964374471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_92
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 320
+        width: 18
+        height: 54
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c829e6e10e3f7624a96c8ef72bcb0798
+      internalID: 1521601004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_93
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 320
+        width: 18
+        height: 53
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a6ed3184d587bf49b3aec95a1ac3eda
+      internalID: -1113834881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_94
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 323
+        width: 19
+        height: 51
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0461d0835c82258418b06846c6e45118
+      internalID: 180666284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_95
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 325
+        width: 19
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 356efc65f3192ca48ace9c1c46c2435b
+      internalID: 112694308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_96
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 324
+        width: 18
+        height: 51
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0edc8fc3856fa747ac3a6c8574ca15c
+      internalID: 629435991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_97
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 320
+        width: 18
+        height: 54
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 004779d3b192a9e468ea5b5f4a339cfa
+      internalID: -701094495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_98
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 256
+        width: 18
+        height: 63
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ebddb8548927794180d5dccacab92c7
+      internalID: -1938631538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_99
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 256
+        width: 18
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70d837e6c1b6f1346a6e8c8df9b9f8b7
+      internalID: -297780474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_100
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 259
+        width: 18
+        height: 61
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f0c8ac0699fde648bf211231fb257f4
+      internalID: -2145349504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_101
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 263
+        width: 18
+        height: 57
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4667861dc1f66614fbbc6f4f78aafa6a
+      internalID: -995774228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_102
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 260
+        width: 18
+        height: 60
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2722b85d7a228d14dba1b9057c8bfd5a
+      internalID: -615522589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_103
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 258
+        width: 18
+        height: 61
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a03325792f097dc41ad50c0c99a6774a
+      internalID: 872231620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_104
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 192
+        width: 18
+        height: 62
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1606a2ddbd70c2d42b963e1bb4e10fb1
+      internalID: -1934827177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_105
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 129
+        width: 18
+        height: 62
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9df33f84e0c2678458d9f53049186952
+      internalID: 1089997590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_106
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 129
+        width: 18
+        height: 61
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48e23524e59bc8f49a3933a44e222802
+      internalID: -708238165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_107
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 128
+        width: 18
+        height: 61
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97a2163648fe18444962bb5fa66c8ca5
+      internalID: -1924613233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_108
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 129
+        width: 18
+        height: 59
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bddc576a31900f54f91fa1c9654ce87a
+      internalID: 376819313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_109
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 131
+        width: 18
+        height: 58
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4515b7c35c7f9234684ef421f4e39161
+      internalID: -1629321792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_110
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 131
+        width: 18
+        height: 59
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 102dec4648cbd2e43ac5cfdff95150b4
+      internalID: -1308750655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_111
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 129
+        width: 18
+        height: 63
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05f07bdc351cb3245919871b05658288
+      internalID: 1758923418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_112
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 66
+        width: 18
+        height: 61
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c228605f5669f7419bb53e80454ab25
+      internalID: -827499942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_113
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 68
+        width: 18
+        height: 58
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b98a3e4774694d47a705e3bd652518d
+      internalID: -1956334836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_114
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 66
+        width: 18
+        height: 61
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b9c96d75f489e14894aa8860466e98d
+      internalID: -959112657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_115
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 64
+        width: 18
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb8129744a1da0f408198293cfb8acaf
+      internalID: 95227091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_116
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 66
+        width: 18
+        height: 61
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a2e2cc43c5031b4889cc7942d1efd99
+      internalID: -1179564450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_117
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 68
+        width: 18
+        height: 58
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 059f393a8eca19745959ff81f6e36f1e
+      internalID: 1256267334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_118
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 66
+        width: 18
+        height: 61
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 218539b6089f84e42a69b7faaeec94fb
+      internalID: -98126038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_119
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 18
+        height: 62
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f06196e923cf16d44892c9a32497954e
+      internalID: 123993767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_120
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 2
+        width: 18
+        height: 61
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0a0fcdcb927296428f867bd838b63e1
+      internalID: -1079046109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_121
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 4
+        width: 18
+        height: 60
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 128e80e952260b245b58b4081c427f1a
+      internalID: 630079096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_122
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 4
+        width: 18
+        height: 59
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2d026e59de8ffa46b0c75b813c4a34c
+      internalID: -1930489792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_123
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 4
+        width: 18
+        height: 58
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ce4c94a53adb504dbf54f5884146d5c
+      internalID: -887088324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_124
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 1
+        width: 18
+        height: 60
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24304c4448f4ab642a0108f05c1478a3
+      internalID: 888527441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_125
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 129
+        width: 18
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee9feed93fccf4c459932918aa85b641
+      internalID: -1682035826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_126
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 64
+        width: 18
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf86148e772369e499e71c62464bdd6b
+      internalID: 1525842841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: c9783175b9a26574987a688311c19c40
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Horse_fullcolor_brown_0: -424303189
+      Horse_fullcolor_brown_1: 922995106
+      Horse_fullcolor_brown_10: -89123083
+      Horse_fullcolor_brown_100: -2145349504
+      Horse_fullcolor_brown_101: -995774228
+      Horse_fullcolor_brown_102: -615522589
+      Horse_fullcolor_brown_103: 872231620
+      Horse_fullcolor_brown_104: -1934827177
+      Horse_fullcolor_brown_105: 1089997590
+      Horse_fullcolor_brown_106: -708238165
+      Horse_fullcolor_brown_107: -1924613233
+      Horse_fullcolor_brown_108: 376819313
+      Horse_fullcolor_brown_109: -1629321792
+      Horse_fullcolor_brown_11: 954867714
+      Horse_fullcolor_brown_110: -1308750655
+      Horse_fullcolor_brown_111: 1758923418
+      Horse_fullcolor_brown_112: -827499942
+      Horse_fullcolor_brown_113: -1956334836
+      Horse_fullcolor_brown_114: -959112657
+      Horse_fullcolor_brown_115: 95227091
+      Horse_fullcolor_brown_116: -1179564450
+      Horse_fullcolor_brown_117: 1256267334
+      Horse_fullcolor_brown_118: -98126038
+      Horse_fullcolor_brown_119: 123993767
+      Horse_fullcolor_brown_12: 1068499714
+      Horse_fullcolor_brown_120: -1079046109
+      Horse_fullcolor_brown_121: 630079096
+      Horse_fullcolor_brown_122: -1930489792
+      Horse_fullcolor_brown_123: -887088324
+      Horse_fullcolor_brown_124: 888527441
+      Horse_fullcolor_brown_125: -1682035826
+      Horse_fullcolor_brown_126: 1525842841
+      Horse_fullcolor_brown_13: 231478449
+      Horse_fullcolor_brown_14: -368062243
+      Horse_fullcolor_brown_15: -1040019664
+      Horse_fullcolor_brown_16: 1476371918
+      Horse_fullcolor_brown_17: -1118064526
+      Horse_fullcolor_brown_18: 1417106685
+      Horse_fullcolor_brown_19: 455700879
+      Horse_fullcolor_brown_2: 1766849473
+      Horse_fullcolor_brown_20: -156543379
+      Horse_fullcolor_brown_21: 1709221017
+      Horse_fullcolor_brown_22: -1649385461
+      Horse_fullcolor_brown_23: 1592888439
+      Horse_fullcolor_brown_24: -638024343
+      Horse_fullcolor_brown_25: 195201951
+      Horse_fullcolor_brown_26: 525844929
+      Horse_fullcolor_brown_27: 67446413
+      Horse_fullcolor_brown_28: -432653946
+      Horse_fullcolor_brown_29: -1352170831
+      Horse_fullcolor_brown_3: 1408931088
+      Horse_fullcolor_brown_30: 1289528102
+      Horse_fullcolor_brown_31: -1322159091
+      Horse_fullcolor_brown_32: 267873857
+      Horse_fullcolor_brown_33: -2042266969
+      Horse_fullcolor_brown_34: -396679432
+      Horse_fullcolor_brown_35: 1373224881
+      Horse_fullcolor_brown_36: 1285031774
+      Horse_fullcolor_brown_37: -596391950
+      Horse_fullcolor_brown_38: 758115958
+      Horse_fullcolor_brown_39: -902648079
+      Horse_fullcolor_brown_4: 1649875426
+      Horse_fullcolor_brown_40: -1756740570
+      Horse_fullcolor_brown_41: 1682077018
+      Horse_fullcolor_brown_42: -1910435389
+      Horse_fullcolor_brown_43: -1478383450
+      Horse_fullcolor_brown_44: 1165264369
+      Horse_fullcolor_brown_45: -1168594254
+      Horse_fullcolor_brown_46: -187931801
+      Horse_fullcolor_brown_47: 1890286491
+      Horse_fullcolor_brown_48: -1518234072
+      Horse_fullcolor_brown_49: 635160504
+      Horse_fullcolor_brown_5: -780337580
+      Horse_fullcolor_brown_50: 1257182209
+      Horse_fullcolor_brown_51: 1914335363
+      Horse_fullcolor_brown_52: 873756210
+      Horse_fullcolor_brown_53: -2116525863
+      Horse_fullcolor_brown_54: 214966142
+      Horse_fullcolor_brown_55: -459204135
+      Horse_fullcolor_brown_56: -838044281
+      Horse_fullcolor_brown_57: -1296620482
+      Horse_fullcolor_brown_58: 922699282
+      Horse_fullcolor_brown_59: 705619331
+      Horse_fullcolor_brown_6: 1084773339
+      Horse_fullcolor_brown_60: 1172047326
+      Horse_fullcolor_brown_61: 302823871
+      Horse_fullcolor_brown_62: -32681655
+      Horse_fullcolor_brown_63: -1099104181
+      Horse_fullcolor_brown_64: -49268546
+      Horse_fullcolor_brown_65: 1686674281
+      Horse_fullcolor_brown_66: 1016058500
+      Horse_fullcolor_brown_67: 1627237889
+      Horse_fullcolor_brown_68: 1376208726
+      Horse_fullcolor_brown_69: -640679403
+      Horse_fullcolor_brown_7: -1323058432
+      Horse_fullcolor_brown_70: -1187508249
+      Horse_fullcolor_brown_71: -1124280933
+      Horse_fullcolor_brown_72: 2062857515
+      Horse_fullcolor_brown_73: -975585636
+      Horse_fullcolor_brown_74: -80362825
+      Horse_fullcolor_brown_75: -1592178371
+      Horse_fullcolor_brown_76: -714471692
+      Horse_fullcolor_brown_77: -1458508554
+      Horse_fullcolor_brown_78: -349782608
+      Horse_fullcolor_brown_79: -1753030030
+      Horse_fullcolor_brown_8: -679872362
+      Horse_fullcolor_brown_80: -1109521479
+      Horse_fullcolor_brown_81: 285493036
+      Horse_fullcolor_brown_82: 878477865
+      Horse_fullcolor_brown_83: -686286223
+      Horse_fullcolor_brown_84: -1863166755
+      Horse_fullcolor_brown_85: 2042213690
+      Horse_fullcolor_brown_86: -150366902
+      Horse_fullcolor_brown_87: 461231795
+      Horse_fullcolor_brown_88: -2098882304
+      Horse_fullcolor_brown_89: -1969245641
+      Horse_fullcolor_brown_9: 1085474989
+      Horse_fullcolor_brown_90: -1071557663
+      Horse_fullcolor_brown_91: 964374471
+      Horse_fullcolor_brown_92: 1521601004
+      Horse_fullcolor_brown_93: -1113834881
+      Horse_fullcolor_brown_94: 180666284
+      Horse_fullcolor_brown_95: 112694308
+      Horse_fullcolor_brown_96: 629435991
+      Horse_fullcolor_brown_97: -701094495
+      Horse_fullcolor_brown_98: -1938631538
+      Horse_fullcolor_brown_99: -297780474
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
