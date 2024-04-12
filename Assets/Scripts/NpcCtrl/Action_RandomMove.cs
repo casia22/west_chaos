@@ -21,7 +21,7 @@ public class Action_RandomMove : MonoBehaviour
         // // 获取当前选中的图层
         // int selectedLayerIndex = EditorGUILayout.Popup("Select Layer", 0, layerNames);
         layer_mask = LayerMask.GetMask("region");
-        InvokeRepeating("goNextPoit",5f,5f);
+        InvokeRepeating("goNextPoit",intervalSeconds,intervalSeconds);
     }
 
     private void goNextPoit()
@@ -46,7 +46,17 @@ public class Action_RandomMove : MonoBehaviour
             seekctrl.start_moving("",newObj.transform);
         }
     }
-    
+
+    public void closeRandom()
+    {
+        CancelInvoke("goNextPoit");
+    }
+
+    public void openRandom()
+    {
+        InvokeRepeating("goNextPoit",intervalSeconds,intervalSeconds);
+    }
+
     // 获取所有图层的名称
     private string[] GetLayerNames()
     {
