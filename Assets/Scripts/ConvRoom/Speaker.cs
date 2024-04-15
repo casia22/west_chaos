@@ -106,6 +106,7 @@ public class Speaker : MonoBehaviour
 
     public void Speak(string words)
     {
+        onSpeaking = true;
         tx.text = words;
         action_SpeakController.StartSpeaking(words);
     }
