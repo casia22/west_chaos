@@ -70,13 +70,17 @@ public class PlayerTextInput : MonoBehaviour
                     DestroyImmediate(targetSpeaker.room.gameObject); // 删除room
                 }
                 godsHand.Talk2Npc(playerSpeaker.gameObject.transform.parent.name, targetName, sceneName, inputField.text, playerSpeaker.npcState.backpack, playerSpeaker.currentState);
-                CloseInput();
+                inputField.text = ""; // 发送消息后清空输入框
+
+                // CloseInput();
             }
             
             else if (mode == ModeType.ConversationMode) //  如果是群体对话模式
             {
                 chatRoom.AddMember(playerSpeaker, inputField.text);
-                CloseInput();
+                inputField.text = ""; // 发送消息后清空输入框
+
+                // CloseInput();
             }
         }
     }

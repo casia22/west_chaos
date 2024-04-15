@@ -51,14 +51,6 @@ public class PlayerConvModule : MonoBehaviour
             talkUI.SetActive(true);
             tButton.SetActive(false); // Optionally hide TButton after activating the conversation
         }
-
-        // Close the talk UI when the escape key is pressed
-        if (Input.GetKeyDown(KeyCode.Escape) && talkUI.activeSelf)
-        {
-            playerKey.isPaused = false;
-            playerKey.showInventory = true; // Re-enable the inventory
-            talkUI.SetActive(false);
-        }
     }
 
     void Start()

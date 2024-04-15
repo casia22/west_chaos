@@ -86,6 +86,11 @@ public class TalkModule : MonoBehaviour
             playerTextInput.SetMode(PlayerTextInput.ModeType.TalkMode);
             talkUI.SetActive(true);
             closestNpc.transform.Find("Canvas").Find("EButton").gameObject.SetActive(false);
+            // 目标停止移动
+            Speaker sp = closestNpc.GetComponentInChildren<Speaker>();
+            // get player position
+            Vector3 playerPos = transform.position;
+            sp.StopAndSpeak(playerPos);
         }
 
         // 如果玩家按下esc键，关闭聊天框
@@ -95,6 +100,10 @@ public class TalkModule : MonoBehaviour
             playerKey.showInventory = true;
             talkUI.SetActive(false);
             closestNpc.transform.Find("Canvas").Find("EButton").gameObject.SetActive(true);
+            // todo 发送结束对话的消息
+            // 目标继续移动
+            Speaker sp = closestNpc.GetComponentInChildren<Speaker>();
+            sp.ContinueMove();
         }
         
         if (!talkUI.activeSelf)

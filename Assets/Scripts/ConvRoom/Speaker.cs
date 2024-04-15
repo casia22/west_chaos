@@ -13,8 +13,9 @@ public class Speaker : MonoBehaviour
 
     [Tooltip("[optional] The sound of speaking.")]
     public AudioSource bubbleSound; // 气泡声音的AudioSource组件引用
+
     public Action_RandomMove randomMove;
-    
+
     [DisplayOnly] public string preWords;
     [DisplayOnly] public string scene;
     [DisplayOnly] public GameObject scene_obj;
@@ -115,22 +116,7 @@ public class Speaker : MonoBehaviour
         if (action == "" || action == null) actionStatus = "nothing to do";
         if ((pre_action != action) || (pre_object != actionObject))
         {
-            pre_action = action;
-            pre_object = actionObject;
-            pre_args = actionArgs;
-
-            Debug.Log($"{name} action: {action}, object: {actionObject}, args: {string.Join(",", actionArgs)}");
-            flag_GetAction = true; //手工修改时
-            
-            // 如果有动作，就停止随机移动；如果没有动作，就继续随机移动
-            if (action != "")
-            {
-                randomMove.Stop();
-            }
-            else
-            {
-                randomMove.Start();
-            }
+            ChangeAction();
         }
         else flag_GetAction = false;
 
@@ -141,7 +127,7 @@ public class Speaker : MonoBehaviour
             CancelInvoke("close_speaking_state");
             Invoke("close_speaking_state", 2f);
         }
-        
+
 
         pre_action = action;
         pre_object = actionObject;
@@ -149,4 +135,56 @@ public class Speaker : MonoBehaviour
         pre_wanaChat = wanaChat;
         preWords = tx.text;
     }
+
+    private void ChangeAction()
+    {
+        pre_action = action;
+        pre_object = actionObject;
+        pre_args = actionArgs;
+
+        Debug.Log($"{name} action: {action}, object: {actionObject}, args: {string.Join(",", actionArgs)}");
+        flag_GetAction = true; //手工修改时
+        if (action != "")
+        {
+            randomMove.Stop();
+        }
+        else
+        {
+            randomMove.Start();
+        }
+    }
+
+    // 定义一个列表存储中文开场白
+    private List<string> greetings = new List<string>
+    {
+        "你好，欢迎来到我们的世界！",
+        "你好，请问你是谁？",
+        "嗨！准备好开始冒险了吗？",
+        "一个人类！",
+        "啊，一个新面孔！很高兴见到你。"
+    };
+
+    public void StopAndSpeak(Vector3 position)
+    {
+        // 随机选择一个开场白
+        string words = greetings[Random.Range(0, greetings.Count)];
+
+        // 停止移动
+        randomMove.Stop();
+        
+        // 发言
+        Speak(words);
+
+        // 使角色朝向指定位置
+        // 确保角色不会改变其垂直方向的朝向
+        Vector3 lookDirection = new Vector3(position.x, transform.position.y, position.z);
+        // dodo 实现各个方向静止动画，朝向目标
+        // transform.LookAt(lookDirection);
+    }
+    
+    public void ContinueMove()
+    {
+        randomMove.Start();
+    }
+    
 }

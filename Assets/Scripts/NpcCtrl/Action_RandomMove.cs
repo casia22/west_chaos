@@ -60,6 +60,7 @@ public class Action_RandomMove : MonoBehaviour
     
     public void Stop()
     {
+        seekctrl.stop();
         CancelInvoke("goNextPoit");
     }
 }
