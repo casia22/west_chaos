@@ -158,11 +158,8 @@ public class Speaker : MonoBehaviour
     // 定义一个列表存储中文开场白
     private List<string> greetings = new List<string>
     {
-        "你好，欢迎来到我们的世界！",
         "你好，请问你是谁？",
-        "嗨！准备好开始冒险了吗？",
         "一个人类！",
-        "啊，一个新面孔！很高兴见到你。"
     };
 
     public void StopAndSpeak(Vector3 position)
