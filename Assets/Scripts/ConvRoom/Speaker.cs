@@ -10,8 +10,11 @@ public class Speaker : MonoBehaviour
     public string name = "";
     public Text tx = null;
     public Action_SpeakController action_SpeakController;
+
     [Tooltip("[optional] The sound of speaking.")]
     public AudioSource bubbleSound; // 气泡声音的AudioSource组件引用
+    public Action_RandomMove randomMove;
+    
     [DisplayOnly] public string preWords;
     [DisplayOnly] public string scene;
     [DisplayOnly] public GameObject scene_obj;
@@ -33,40 +36,28 @@ public class Speaker : MonoBehaviour
     };
 
     //信号变量(状态变量)
-    [DisplayOnly] public bool wanaChat=true;//控制是否可以碰撞生成动态房间
-    [DisplayOnly] public bool allowActDirectly=true;//控制是否接收action方面传来的动作
+    [DisplayOnly] public bool wanaChat = true; //控制是否可以碰撞生成动态房间
+    [DisplayOnly] public bool allowActDirectly = true; //控制是否接收action方面传来的动作
     [DisplayOnly] public bool inRoom;
     [DisplayOnly] public ChatRoom room = null;
     [DisplayOnly] public bool onSpeaking;
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
+
+
     //动作
     public bool needWakeUp = false;
-    
-    
-    
-    
-    
-    
-    
+
+
     [DisplayOnly] public bool flag_GetAction = false;
+
     //[DisplayOnly]
-    public string action="";
+    public string action = "";
+
     //[DisplayOnly]
-    public string actionObject;//作用的目标(单一)
-    public List<string> actionArgs;//动作的参数
-    [DisplayOnly] public string actionStatus;//动作完成状态: nothing to do, acting, fail, done
-    [DisplayOnly] public string actionFeedback;//动作完成反馈(原因)
-    
+    public string actionObject; //作用的目标(单一)
+    public List<string> actionArgs; //动作的参数
+    [DisplayOnly] public string actionStatus; //动作完成状态: nothing to do, acting, fail, done
+    [DisplayOnly] public string actionFeedback; //动作完成反馈(原因)
+
     private bool pre_wanaChat;
     private string pre_action;
     private string pre_object;
@@ -95,7 +86,7 @@ public class Speaker : MonoBehaviour
         // actionArgs = actionTemp.parameters;
         // Speak("我要去找牛仔John");
         // preWords = tx.text;
-        
+
         needWakeUp = false;
     }
 
@@ -103,6 +94,7 @@ public class Speaker : MonoBehaviour
     {
         onSpeaking = false;
     }
+
     void PlayBubbleSound()
     {
         if (bubbleSound != null)
@@ -110,6 +102,13 @@ public class Speaker : MonoBehaviour
             bubbleSound.Play(); // 播放绑定的气泡声音
         }
     }
+
+    public void Speak(string words)
+    {
+        tx.text = words;
+        action_SpeakController.StartSpeaking(words);
+    }
+
     private void Update()
     {
         this.convID = this.npcState.position; //temp
@@ -119,29 +118,35 @@ public class Speaker : MonoBehaviour
             pre_action = action;
             pre_object = actionObject;
             pre_args = actionArgs;
-            
+
             Debug.Log($"{name} action: {action}, object: {actionObject}, args: {string.Join(",", actionArgs)}");
-            flag_GetAction = true;//手工修改时
+            flag_GetAction = true; //手工修改时
+            
+            // 如果有动作，就停止随机移动；如果没有动作，就继续随机移动
+            if (action != "")
+            {
+                randomMove.Stop();
+            }
+            else
+            {
+                randomMove.Start();
+            }
         }
         else flag_GetAction = false;
+
         //if (wanaChat && pre_wanaChat != wanaChat && room) room.delayed_request(0f); //向房间发送一个启动对话包//先不考虑这个旁听后又插话的情况。可能后面专门放一个函数
         if (tx.text != preWords) // 当文字发生修改的时候
         {
-            PlayBubbleSound();  // 播放气泡声音
+            PlayBubbleSound(); // 播放气泡声音
             CancelInvoke("close_speaking_state");
             Invoke("close_speaking_state", 2f);
         }
+        
+
         pre_action = action;
         pre_object = actionObject;
         pre_args = actionArgs;
         pre_wanaChat = wanaChat;
         preWords = tx.text;
     }
-    
-    public void Speak(string words)
-    {
-        tx.text = words;
-        action_SpeakController.StartSpeaking(words);
-    }
-    
 }

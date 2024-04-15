@@ -128,6 +128,7 @@ MonoBehaviour:
   tx: {fileID: 6217043490743777499}
   action_SpeakController: {fileID: 6217043492372533110}
   bubbleSound: {fileID: 0}
+  randomMove: {fileID: 558883593}
   preWords: 
   scene: 
   scene_obj: {fileID: 0}
@@ -149,9 +150,10 @@ MonoBehaviour:
   onSpeaking: 0
   needWakeUp: 1
   flag_GetAction: 0
-  action: 
-  actionObject: 
-  actionArgs: []
+  action: follow
+  actionObject: "\u5927\u53F8\u9A6C"
+  actionArgs:
+  - "\u6211\u60F3\u53BB\u5403\u8349"
   actionStatus: 
   actionFeedback: 
 --- !u!1 &6217043490693342953
@@ -997,7 +999,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6217043491737516900}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 17.94, y: -0.78, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -1305,6 +1307,7 @@ MonoBehaviour:
   anim: {fileID: 6217043491492103625}
   nameTxt: {fileID: 6217043491403169112}
   lookDirection: {x: 0, y: 0}
+  moveValue: {x: 0, y: 0}
 --- !u!1 &6217043492284620649
 GameObject:
   m_ObjectHideFlags: 0
@@ -1393,6 +1396,8 @@ GameObject:
   - component: {fileID: 6217043492372533107}
   - component: {fileID: 6217043492372533104}
   - component: {fileID: 6217043492372533110}
+  - component: {fileID: 558883588}
+  - component: {fileID: 558883593}
   m_Layer: 0
   m_Name: ActionController
   m_TagString: Untagged
@@ -1462,6 +1467,37 @@ MonoBehaviour:
   talkUI: {fileID: 6217043492538019667}
   speaker: {fileID: 6217043490647518966}
   canvas: {fileID: 6217043491619917566}
+--- !u!114 &558883588
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6217043492372533108}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce351a5a4eb78497680848824d94e098, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  speaker: {fileID: 6217043490647518966}
+  seekctrl: {fileID: 6217043491737516896}
+--- !u!114 &558883593
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6217043492372533108}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 521eba1a7e4f1814aae258bf68a80bf1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  seekctrl: {fileID: 6217043491737516896}
+  anchors: []
+  region: '"region"'
+  intervalSeconds: 5
+  enable: 1
 --- !u!1 &6217043492538019667
 GameObject:
   m_ObjectHideFlags: 0

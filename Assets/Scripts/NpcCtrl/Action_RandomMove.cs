@@ -57,4 +57,9 @@ public class Action_RandomMove : MonoBehaviour
         }
         return layerNames;
     }
+    
+    public void Stop()
+    {
+        CancelInvoke("goNextPoit");
+    }
 }
