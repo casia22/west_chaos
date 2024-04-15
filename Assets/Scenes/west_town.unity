@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.37311947, g: 0.38074014, b: 0.3587274, a: 1}
+  m_IndirectSpecularColor: {r: 0.37311953, g: 0.38074014, b: 0.3587274, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -229598,17 +229598,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7052931102974356981, guid: 981ea55c95cda6744805d8f19fe9ca22, type: 3}
   m_PrefabInstance: {fileID: 982947577}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &350559993 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6217043490647518966, guid: 2186e807963ae10499e0c3eaa33314e6, type: 3}
-  m_PrefabInstance: {fileID: 3647909101190730337}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ae67ba0d7c36774479c15a92ec3ae2b6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &351204152
 GameObject:
   m_ObjectHideFlags: 0
@@ -484514,7 +484503,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   seekctrl: {fileID: 1621113704}
   anchors: []
-  region: '"region"'
+  region: 
   intervalSeconds: 5
   enable: 1
 --- !u!114 &1621113704 stripped
@@ -490137,25 +490126,6 @@ Transform:
   m_Father: {fileID: 740246247}
   m_RootOrder: 183
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1653493345 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6217043492372533108, guid: 2186e807963ae10499e0c3eaa33314e6, type: 3}
-  m_PrefabInstance: {fileID: 2033706023}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1653493347
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1653493345}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ce351a5a4eb78497680848824d94e098, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  speaker: {fileID: 2140710360}
-  seekctrl: {fileID: 1621113704}
 --- !u!1001 &1653721258
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -502359,25 +502329,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 886dc1f85008f4fadbdbe210a028619b, type: 3}
---- !u!1 &1971574858 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6217043492372533108, guid: 2186e807963ae10499e0c3eaa33314e6, type: 3}
-  m_PrefabInstance: {fileID: 3647909101190730337}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1971574860
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1971574858}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ce351a5a4eb78497680848824d94e098, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  speaker: {fileID: 350559993}
-  seekctrl: {fileID: 2030851960}
 --- !u!1001 &1974634185
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -646961,7 +646912,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   seekctrl: {fileID: 2030851960}
   anchors: []
-  region: '"region"'
+  region: 
   intervalSeconds: 5
   enable: 1
 --- !u!1001 &2033706023
@@ -650153,17 +650104,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6583524879254677049, guid: 7d3cf04fb37db426599bdf02465d1c26, type: 3}
   m_PrefabInstance: {fileID: 887551036}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &2140710360 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6217043490647518966, guid: 2186e807963ae10499e0c3eaa33314e6, type: 3}
-  m_PrefabInstance: {fileID: 2033706023}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ae67ba0d7c36774479c15a92ec3ae2b6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &2140951855
 GameObject:
   m_ObjectHideFlags: 0
