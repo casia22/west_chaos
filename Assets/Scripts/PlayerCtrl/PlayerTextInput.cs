@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using TMPro;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -10,7 +11,7 @@ public class PlayerTextInput : MonoBehaviour
 {
     public GameObject showObject; // 玩家游戏对话框对象
     public Text textObject; // 显示文本对象
-    public InputField inputField; // 玩家输入文本框
+    public TMP_InputField inputField; // 玩家输入文本框
     public Speaker playerSpeaker; // 玩家发言者
     public Speaker targetSpeaker;
     public GodsHand godsHand;
